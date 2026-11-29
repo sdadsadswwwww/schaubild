@@ -1,8 +1,8 @@
 {
-  "stand": "2026-11-28T06:35",
+  "stand": "2026-11-29T06:35",
   "konto": {
     "follower": 5,
-    "beitraege": 27
+    "beitraege": 29
   },
   "medien": [
     {
@@ -57,7 +57,7 @@
       "post": "004-arbeitslose",
       "art": "carousel",
       "datum": "2026-11-17",
-      "likes": 2,
+      "likes": 3,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
     },
@@ -218,6 +218,22 @@
       "art": "carousel",
       "datum": "2026-11-27",
       "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "015-lebenserwartung",
+      "art": "reel",
+      "datum": "2026-11-28",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "015-lebenserwartung",
+      "art": "carousel",
+      "datum": "2026-11-28",
+      "likes": 1,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
     }
