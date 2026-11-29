@@ -1,0 +1,268 @@
+{
+ "nr": "023",
+ "titel": "Elektroautos seit 2005",
+ "reel": {
+  "frage": "Welcher Anteil neuer Pkw fährt rein elektrisch?",
+  "unter": "rein elektrisch",
+  "lauf": {
+   "was": "neue Elektro-Pkw im Jahr"
+  },
+  "figur": {
+   "marken": [
+    {
+     "jahr": 2019,
+     "text": "2019: 63 281",
+     "anker": "end",
+     "seite": "oben"
+    },
+    {
+     "jahr": 2025,
+     "text": "2025: 545 142",
+     "anker": "end"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Elektroautos in Deutschland",
+   "zahl": "19,1 %",
+   "headline": "der neuen Pkw fahren rein elektrisch",
+   "text": [
+    "Das sind <em>545 142</em> von 2,86 Millionen neu zugelassenen Pkw im Jahr 2025."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 580000,
+    "reihen": [
+     {
+      "von": 2005,
+      "werte": [
+       47,
+       19,
+       8,
+       36,
+       162,
+       541,
+       2154,
+       2956,
+       6051,
+       8522,
+       12363,
+       11410,
+       25056,
+       36062,
+       63281,
+       194163,
+       355961,
+       470559,
+       524219,
+       380609,
+       545142
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2005,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2005,
+      "text": "47",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "545 142",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Neue Elektro-Pkw · 2005 bis 2025",
+   "headline": "43 Prozent mehr als 2024",
+   "text": [
+    "2005 werden 47 Elektro-Pkw neu zugelassen. 2024 sind es 380 609, 2025 dann <em>545 142</em>, so viele wie nie seit 2005."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 580000,
+    "reihen": [
+     {
+      "von": 2005,
+      "werte": [
+       47,
+       19,
+       8,
+       36,
+       162,
+       541,
+       2154,
+       2956,
+       6051,
+       8522,
+       12363,
+       11410,
+       25056,
+       36062,
+       63281,
+       194163,
+       355961,
+       470559,
+       524219,
+       380609,
+       545142
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2005,
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 200000,
+      "text": "200 000"
+     },
+     {
+      "wert": 400000,
+      "text": "400 000"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2019,
+      "text": "2019: 63 281",
+      "anker": "end",
+      "seite": "oben"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 545 142",
+      "anker": "end",
+      "seite": "oben"
+     }
+    ]
+   },
+   "fuss": "545 142 : 2 857 591 neue Pkw = 19,1 %. Nur reine Elektroautos (BEV)."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Neue Pkw 2025 nach Antrieb",
+   "headline": "Elektro vor Diesel",
+   "text": [
+    "816 111 neue Pkw sind Hybride ohne Stecker, 777 641 reine Benziner. Elektro-Pkw liegen mit <em>545 142</em> vor Diesel."
+   ],
+   "balken": [
+    {
+     "wert": 816111,
+     "anzeige": "816 111",
+     "name": "Hybrid ohne Plug-in",
+     "akzent": false
+    },
+    {
+     "wert": 777641,
+     "anzeige": "777 641",
+     "name": "Benzin",
+     "akzent": false
+    },
+    {
+     "wert": 545142,
+     "anzeige": "545 142",
+     "name": "Elektro",
+     "akzent": true
+    },
+    {
+     "wert": 395022,
+     "anzeige": "395 022",
+     "name": "Diesel",
+     "akzent": false
+    },
+    {
+     "wert": 311398,
+     "anzeige": "311 398",
+     "name": "Plug-in-Hybrid",
+     "akzent": false
+    }
+   ],
+   "fuss": "Neuzulassungen von Pkw 2025. Hybrid ohne Plug-in: davon 139 287 Voll-Hybride."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Neue Elektro-Pkw im Jahr 2025",
+   "headline": "Das Elektroauto in drei Zahlen",
+   "punkte": [
+    {
+     "wert": "+43 %",
+     "name": "mehr als 2024",
+     "zusatz": "2024: 380 609 · 2025: 545 142"
+    },
+    {
+     "wert": "35,8 %",
+     "name": "privat zugelassen",
+     "zusatz": "195 304 neue Elektro-Pkw"
+    },
+    {
+     "wert": "10,9 %",
+     "name": "Plug-in-Hybride",
+     "zusatz": "311 398 neue Pkw mit Stecker"
+    }
+   ],
+   "fuss": "Knapp zwei Drittel der neuen Elektro-Pkw sind gewerblich zugelassen."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Kraftfahrt-Bundesamt (KBA): Neuzulassungen von Kraftfahrzeugen nach Umwelt-Merkmalen, Jahr 2025 (FZ 14), Tabellen FZ 14.2.1 und FZ 14.4, Stand 22.5.2026",
+  "KBA: Neuzulassungen von Kraftfahrzeugen mit alternativem Antrieb, Dezember 2025 (FZ 28), Tabelle FZ 28.1",
+  "KBA: Pressemitteilung Nr. 01/2026 vom 6.1.2026",
+  "Abruf 11/2026"
+ ],
+ "caption": [
+  "545 142 neue Pkw mit reinem Elektroantrieb werden 2025 in Deutschland zugelassen. Das sind 19,1 Prozent aller Neuzulassungen und 43 Prozent mehr als 2024.",
+  "2005 waren es 47. Inzwischen kommen mehr neue Elektroautos auf die Straße als neue Diesel.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "deutschland",
+  "statistik",
+  "elektroauto",
+  "elektromobilitaet",
+  "emobilitaet",
+  "neuzulassungen",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
