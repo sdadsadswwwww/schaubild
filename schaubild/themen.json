@@ -31,7 +31,7 @@
   { "thema": "Milchkühe", "bereich": "Landwirtschaft", "quelle": "Destatis 41311" },
   { "thema": "Bruttoinlandsprodukt, reale Veränderung", "bereich": "Wirtschaft", "quelle": "Destatis 81000" },
   { "thema": "Fahrgäste im Linienverkehr", "bereich": "Verkehr", "quelle": "Destatis 46181" },
-  { "thema": "Zigarettenabsatz", "bereich": "Konsum", "quelle": "Destatis 73411" },
+  { "thema": "Zigarettenabsatz", "bereich": "Konsum", "quelle": "Destatis 73411", "post": "024-zigaretten" },
   { "thema": "Bevölkerung ab 65 Jahren", "bereich": "Bevölkerung", "quelle": "Destatis 12411" },
   { "thema": "Sonnenscheindauer", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst" },
   { "thema": "Baugenehmigungen für Wohnungen", "bereich": "Wohnen", "quelle": "Destatis 31111", "post": "019-baugenehmigungen" },

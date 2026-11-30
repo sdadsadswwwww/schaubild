@@ -1,0 +1,232 @@
+{
+ "nr": "024",
+ "titel": "Zigaretten seit 2008",
+ "reel": {
+  "frage": "Wie viele Zigaretten werden am Tag versteuert?",
+  "unter": "Mio. am Tag",
+  "lauf": {
+   "was": "Milliarden Zigaretten im Jahr",
+   "stellen": 1
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Zigaretten in Deutschland",
+   "zahl": "Rund 182",
+   "headline": "Millionen Zigaretten am Tag versteuert",
+   "text": [
+    "Das ist der Schnitt aus <em>66,4 Milliarden</em> versteuerten Zigaretten im Jahr 2025, vorläufig."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 92,
+    "reihen": [
+     {
+      "von": 2008,
+      "werte": [
+       88.0,
+       86.6,
+       83.6,
+       87.6,
+       82.4,
+       80.3,
+       79.5,
+       81.3,
+       75.0,
+       75.8,
+       74.4,
+       74.6,
+       73.8,
+       71.8,
+       65.8,
+       64.0,
+       66.2,
+       66.4
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2008,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2008,
+      "text": "88,0 Mrd.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "66,4 Mrd.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Versteuerte Zigaretten · 2008 bis 2025",
+   "headline": "Knapp ein Viertel weniger",
+   "text": [
+    "2008 werden 88,0 Milliarden Zigaretten versteuert. Am wenigsten sind es 2023 mit <em>64,0 Milliarden</em>, 2025 dann 66,4 Milliarden."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 92,
+    "reihen": [
+     {
+      "von": 2008,
+      "werte": [
+       88.0,
+       86.6,
+       83.6,
+       87.6,
+       82.4,
+       80.3,
+       79.5,
+       81.3,
+       75.0,
+       75.8,
+       74.4,
+       74.6,
+       73.8,
+       71.8,
+       65.8,
+       64.0,
+       66.2,
+       66.4
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2008,
+     2012,
+     2016,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 25,
+      "text": "25 Mrd."
+     },
+     {
+      "wert": 50,
+      "text": "50 Mrd."
+     },
+     {
+      "wert": 75,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2008,
+      "text": "2008: 88,0 Mrd.",
+      "anker": "start"
+     },
+     {
+      "jahr": 2023,
+      "text": "2023: 64,0 Mrd.",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Netto versteuert, 2025 vorläufig. 66,4 Mrd. : 365 Tage = 181,9 Mio. am Tag."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Versteuerte Zigaretten je Einwohner",
+   "headline": "Pro Kopf weniger als die Hälfte",
+   "text": [
+    "1991 kommen auf jeden Einwohner 1 831 versteuerte Zigaretten im Jahr. 2025 sind es <em>795</em>."
+   ],
+   "balken": [
+    {
+     "wert": 1831,
+     "anzeige": "1 831",
+     "name": "1991",
+     "akzent": false
+    },
+    {
+     "wert": 795,
+     "anzeige": "795",
+     "name": "2025",
+     "akzent": true
+    }
+   ],
+   "fuss": "Rechnerischer Wert je Einwohner. 2025 vorläufig."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Tabaksteuer im Jahr 2025",
+   "headline": "Der Absatz in drei Zahlen",
+   "punkte": [
+    {
+     "wert": "+0,2 %",
+     "name": "Zigaretten mehr als 2024",
+     "zusatz": "2024: 66,2 · 2025: 66,4 Mrd."
+    },
+    {
+     "wert": "−55 %",
+     "name": "weniger als 1991",
+     "zusatz": "1991: 146,5 · 2025: 66,4 Mrd."
+    },
+    {
+     "wert": "+18,2 %",
+     "name": "Tabak-Ersatz mehr als 2024",
+     "zusatz": "1,5 Mio. Liter, etwa Liquids"
+    }
+   ],
+   "fuss": "Liquids für E-Zigaretten sind erst seit Juli 2022 tabaksteuerpflichtig."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Fachserie 14, Reihe 9.1.1, Absatz von Tabakwaren, Jahresausgaben 2013, 2014, 2018 und 2022, Übersicht Versteuerte Tabakwaren (Netto-Bezug)",
+  "Destatis: Pressemitteilung Nr. 026 vom 23.1.2026 mit Datentabelle Absatz von Zigaretten 2015 bis 2025 (Tabaksteuerstatistik 73411, 2025 vorläufig)",
+  "Abruf 11/2026"
+ ],
+ "caption": [
+  "66,4 Milliarden Zigaretten werden 2025 in Deutschland versteuert, vorläufig 0,2 Prozent mehr als 2024. Im Schnitt sind das rund 182 Millionen am Tag.",
+  "2008 waren es 88,0 Milliarden, 1991 sogar 146,5 Milliarden. Am wenigsten seit 2008 waren es 2023 mit 64,0 Milliarden.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "zigaretten",
+  "rauchen",
+  "tabak",
+  "tabaksteuer",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
