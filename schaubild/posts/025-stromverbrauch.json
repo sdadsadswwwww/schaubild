@@ -1,0 +1,280 @@
+{
+ "nr": "025",
+ "titel": "Stromverbrauch seit 1990",
+ "reel": {
+  "frage": "Wie viel weniger Strom als 2007 wird verbraucht?",
+  "unter": "weniger als 2007",
+  "lauf": {
+   "was": "Mrd. kWh Strom im Jahr",
+   "stellen": 1
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Stromverbrauch in Deutschland",
+   "zahl": "15,5 %",
+   "headline": "weniger Strom als im Jahr 2007",
+   "text": [
+    "2025 verbraucht Deutschland <em>522,4 Mrd. kWh</em>, 2007 waren es 617,9 Mrd. – so viel wie nie seit 1990."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 650,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       550.7,
+       536.0,
+       529.1,
+       523.3,
+       525.9,
+       536.2,
+       542.0,
+       545.4,
+       551.4,
+       553.4,
+       575.1,
+       580.6,
+       582.6,
+       601.2,
+       609.4,
+       611.5,
+       616.2,
+       617.9,
+       615.5,
+       578.8,
+       612.5,
+       604.6,
+       604.1,
+       601.4,
+       588.7,
+       594.7,
+       595.0,
+       595.9,
+       588.1,
+       571.6,
+       551.4,
+       569.0,
+       545.7,
+       515.0,
+       523.1,
+       522.4
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1990,
+      "text": "550,7 Mrd.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "522,4 Mrd.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Bruttostromverbrauch · 1990 bis 2025",
+   "headline": "Der Gipfel liegt im Jahr 2007",
+   "text": [
+    "1990 werden 550,7 Mrd. kWh verbraucht, 2007 dann 617,9 Mrd. – so viel wie nie seit 1990. 2025 sind es <em>522,4 Mrd.</em>"
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 650,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       550.7,
+       536.0,
+       529.1,
+       523.3,
+       525.9,
+       536.2,
+       542.0,
+       545.4,
+       551.4,
+       553.4,
+       575.1,
+       580.6,
+       582.6,
+       601.2,
+       609.4,
+       611.5,
+       616.2,
+       617.9,
+       615.5,
+       578.8,
+       612.5,
+       604.6,
+       604.1,
+       601.4,
+       588.7,
+       594.7,
+       595.0,
+       595.9,
+       588.1,
+       571.6,
+       551.4,
+       569.0,
+       545.7,
+       515.0,
+       523.1,
+       522.4
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 200,
+      "text": "200"
+     },
+     {
+      "wert": 400,
+      "text": "400 Mrd. kWh"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2007,
+      "text": "2007: 617,9"
+     },
+     {
+      "jahr": 2023,
+      "text": "2023: 515,0",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Bruttostromverbrauch ohne Pumpspeicher, in Mrd. kWh. 522,4 : 617,9 = 0,845."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Stromerzeugung 2025 nach Quelle",
+   "headline": "Wind an Land liegt vorn",
+   "text": [
+    "2025 werden 509,8 Mrd. kWh Strom erzeugt. Mehr als die Hälfte, <em>57,2 Prozent</em>, stammt aus erneuerbaren Energien."
+   ],
+   "balken": [
+    {
+     "wert": 107.6,
+     "anzeige": "107,6",
+     "name": "Wind an Land",
+     "akzent": true
+    },
+    {
+     "wert": 92.2,
+     "anzeige": "92,2",
+     "name": "Photovoltaik",
+     "akzent": false
+    },
+    {
+     "wert": 87.3,
+     "anzeige": "87,3",
+     "name": "Erdgas",
+     "akzent": false
+    },
+    {
+     "wert": 74.1,
+     "anzeige": "74,1",
+     "name": "Braunkohle",
+     "akzent": false
+    },
+    {
+     "wert": 42.3,
+     "anzeige": "42,3",
+     "name": "Biomasse",
+     "akzent": false
+    }
+   ],
+   "fuss": "Bruttostromerzeugung in Mrd. kWh. Steinkohle: 29,4, Wind auf See: 26,6."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Der Strom im Jahr 2025",
+   "headline": "Der Strom in drei Zahlen",
+   "punkte": [
+    {
+     "wert": "−0,1 %",
+     "name": "weniger als 2024",
+     "zusatz": "2024: 523,1 · 2025: 522,4 Mrd."
+    },
+    {
+     "wert": "55,1 %",
+     "name": "aus erneuerbaren Energien",
+     "zusatz": "Anteil am Bruttostromverbrauch"
+    },
+    {
+     "wert": "3,7 %",
+     "name": "aus dem Ausland, netto",
+     "zusatz": "Importsaldo: 19,5 Mrd. kWh"
+    }
+   ],
+   "fuss": "Am wenigsten seit 1990: 2023 mit 515,0 Mrd. kWh."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Arbeitsgemeinschaft Energiebilanzen (AGEB): Bruttostromerzeugung in Deutschland nach Energieträgern 1990 bis 2025, Tabelle STRERZ (brutto), Stand 9/2026",
+  "Umweltbundesamt: Daten zur Umwelt, Stromverbrauch, Stand 15.5.2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "522,4 Milliarden Kilowattstunden Strom verbraucht Deutschland 2025, 15,5 Prozent weniger als im Jahr 2007 mit 617,9 Milliarden.",
+  "Am wenigsten seit 1990 war es 2023 mit 515,0 Milliarden. 55,1 Prozent des Verbrauchs decken 2025 erneuerbare Energien.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "stromverbrauch",
+  "strom",
+  "energiewende",
+  "energie",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

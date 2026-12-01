@@ -25,6 +25,7 @@
     { "datum": "2026-12-04", "post": "021-exporte", "freigabe": true, "erstellt": "2026-11-27T05:52" },
     { "datum": "2026-12-05", "post": "022-alleinlebende", "freigabe": true, "erstellt": "2026-11-28T05:44" },
     { "datum": "2026-12-06", "post": "023-elektroautos", "freigabe": true, "erstellt": "2026-11-29T05:47" },
-    { "datum": "2026-12-07", "post": "024-zigaretten", "freigabe": true, "erstellt": "2026-11-30T05:46" }
+    { "datum": "2026-12-07", "post": "024-zigaretten", "freigabe": true, "erstellt": "2026-11-30T05:46" },
+    { "datum": "2026-12-08", "post": "025-stromverbrauch", "freigabe": true, "erstellt": "2026-12-01T05:52" }
   ]
 }
