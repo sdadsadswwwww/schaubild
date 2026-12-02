@@ -8,6 +8,7 @@ Der Betreiber des Kanals `@das.schaubild` („Deutschland in Grafiken") hat am 1
 
 - **Jeden Tag** erscheint ein Thema, Montag bis Sonntag, ohne Enddatum, in drei Formen: um 12:45 Uhr das **Reel** (die Kurve zeichnet sich), um 18:30 Uhr der **Post** (Carousel), fünf Minuten später die **Story** (Schlussbild des Reels mit Hinweis auf den Post).
 - **Vorrat:** Für die nächsten **7 Tage** ab morgen soll immer ein fertiger Post im Plan stehen. **Jeder Lauf prüft beim Start, ob der Vorrat bei 7 Tagen steht, und erstellt im selben Lauf alles, was fehlt** (Regel des Betreibers vom 14.11.2026; keine Obergrenze je Lauf).
+- **Befristet bis 14.01.2027 (Vorlauf zum Jahreswechsel, Regel des Betreibers vom 03.12.2026):** Der Vorrat reicht nicht 7 Tage, sondern **bis einschließlich 14.01.2027**, mindestens aber 7 Tage. Je Lauf entstehen höchstens **5 Posts**, die frühesten freien Tage zuerst; den Rest füllen die nächsten Läufe. Diese Regel geht der 7-Tage-Regel vor, wo immer sie steht. Die Durchsicht jedes Posts bleibt unverändert; lieber ein Tag weniger als ein fehlerhafter Post. Ab dem 07.01.2027 gelten von selbst wieder 7 Tage.
 - Sinkt der Vorrat unter 3 Tage, steht das als Warnung im Bericht. Ist er leer, wiederholt der Zeitplan von selbst einen älteren Beitrag (`tools/zeitplan.py`); dafür ist hier nichts zu tun.
 - Stil und Aufbau: wie im Abschnitt „Aufbau eines Posts" beschrieben (Format seit 21.11.2026: Titelblatt mit Aussage, bildfüllendes Reel, Mindestschrift). Vorlagen sind die Posts 010 bis 014; die Posts 001 bis 009 haben das frühere Format.
 

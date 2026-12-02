@@ -50,7 +50,11 @@ def berlin_jetzt():
     return utc + dt.timedelta(hours=2 if beginn <= utc < ende else 1)
 
 
-def anfrage(methode, url, token=None, daten=None):
+LIMIT_VERSUCHE = 3      # so oft wird nach "request limit reached" noch einmal versucht
+LIMIT_PAUSE = 15 * 60   # Sekunden dazwischen
+
+
+def anfrage(methode, url, token=None, daten=None, versuch=0):
     kopf = {'Authorization': f'Bearer {token}'} if token else {}
     rumpf = urllib.parse.urlencode(daten).encode() if daten else None
     req = urllib.request.Request(url, data=rumpf, method=methode, headers=kopf)
@@ -63,6 +67,14 @@ def anfrage(methode, url, token=None, daten=None):
             text = json.loads(text)['error']['message']
         except (ValueError, KeyError, TypeError):
             pass
+        # Aufruflimit der Meta-App (seit 11/2026 öfter): Auslastung ins Log schreiben, 15 Minuten warten, höchstens 3-mal.
+        # Meta lehnt den Aufruf dabei ab, es ist also nichts veröffentlicht und die Wiederholung postet nicht doppelt.
+        if 'request limit' in text.lower():
+            auslastung = {k: v for k, v in fehler.headers.items() if 'usage' in k.lower()}
+            print(f'Aufruflimit erreicht ({methode} {url.split("?")[0].rsplit("/", 1)[-1]}). Auslastung laut Meta: {auslastung}', flush=True)
+            if versuch < LIMIT_VERSUCHE:
+                time.sleep(LIMIT_PAUSE)
+                return anfrage(methode, url, token, daten, versuch + 1)
         sys.exit(f'Instagram meldet einen Fehler ({fehler.code}): {text}')
 
 
