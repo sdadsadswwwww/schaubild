@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-01T07:51",
+  "stand": "2026-12-02T07:47",
   "konto": {
     "follower": 5,
-    "beitraege": 33
+    "beitraege": 35
   },
   "medien": [
     {
@@ -265,6 +265,22 @@
       "post": "017-fleischverzehr",
       "art": "carousel",
       "datum": "2026-11-30",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "018-insolvenzen",
+      "art": "reel",
+      "datum": "2026-12-01",
+      "likes": 1,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "018-insolvenzen",
+      "art": "carousel",
+      "datum": "2026-12-01",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
