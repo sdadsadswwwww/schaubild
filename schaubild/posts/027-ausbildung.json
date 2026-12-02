@@ -1,0 +1,234 @@
+{
+ "nr": "027",
+ "titel": "Neue Azubis seit 2010",
+ "reel": {
+  "frage": "Wie viele Menschen starten jeden Tag eine Lehre?",
+  "unter": "Menschen am Tag",
+  "lauf": {
+   "was": "neue Verträge im Jahr"
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Ausbildung in Deutschland",
+   "zahl": "Gut 1 260",
+   "headline": "Menschen beginnen jeden Tag eine Lehre",
+   "text": [
+    "Das ist der Schnitt aus <em>461 919</em> neuen Ausbildungsverträgen 2025 – 16,6 Prozent weniger als 2010."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 580000,
+    "reihen": [
+     {
+      "von": 2010,
+      "werte": [
+       553857,
+       561099,
+       544356,
+       521454,
+       514008,
+       512688,
+       507564,
+       513270,
+       519564,
+       510870,
+       463311,
+       466176,
+       469866,
+       479790,
+       475059,
+       461919
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2010,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2010,
+      "text": "553 857",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "461 919",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Neue Ausbildungsverträge · 2010 bis 2025",
+   "headline": "So wenige wie nie seit 2010",
+   "text": [
+    "2025 sind es <em>461 919</em> neue Verträge. Am meisten sind es 2011 mit 561 099. 2020 sinkt die Zahl um 9,3 Prozent."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 580000,
+    "reihen": [
+     {
+      "von": 2010,
+      "werte": [
+       553857,
+       561099,
+       544356,
+       521454,
+       514008,
+       512688,
+       507564,
+       513270,
+       519564,
+       510870,
+       463311,
+       466176,
+       469866,
+       479790,
+       475059,
+       461919
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 200000,
+      "text": "200 000"
+     },
+     {
+      "wert": 400000,
+      "text": "400 000"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2011,
+      "text": "2011: 561 099",
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 461 919",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Neu abgeschlossene Verträge der dualen Ausbildung. 461 919 : 365 = 1 265,5 am Tag."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Neue Verträge 2025 nach Schulabschluss",
+   "headline": "Meist mit mittlerem Abschluss",
+   "text": [
+    "Gut vier von zehn neuen Azubis haben einen Realschul- oder vergleichbaren Abschluss: <em>43,1 Prozent</em>."
+   ],
+   "balken": [
+    {
+     "wert": 198936,
+     "anzeige": "198 936",
+     "name": "Realschulabschluss o. ä.",
+     "akzent": true
+    },
+    {
+     "wert": 120033,
+     "anzeige": "120 033",
+     "name": "Hochschulreife",
+     "akzent": false
+    },
+    {
+     "wert": 104253,
+     "anzeige": "104 253",
+     "name": "Erster Schulabschluss",
+     "akzent": false
+    },
+    {
+     "wert": 22902,
+     "anzeige": "22 902",
+     "name": "im Ausland erworben",
+     "akzent": false
+    }
+   ],
+   "fuss": "Ohne Schulabschluss: 15 795. Hochschulreife: auch Fachhochschulreife."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Die Ausbildung im Jahr 2025",
+   "headline": "Neue Verträge in drei Zahlen",
+   "punkte": [
+    {
+     "wert": "−16,6 %",
+     "name": "weniger als 2010",
+     "zusatz": "2010: 553 857 · 2025: 461 919"
+    },
+    {
+     "wert": "−13 140",
+     "name": "weniger als 2024",
+     "zusatz": "2024: 475 059 neue Verträge"
+    },
+    {
+     "wert": "36,0 %",
+     "name": "der Verträge mit Frauen",
+     "zusatz": "166 413 neue Verträge"
+    }
+   ],
+   "fuss": "Seit 2020 liegt die Zahl jedes Jahr unter 480 000."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Berufsbildungsstatistik 21211, Neu abgeschlossene Ausbildungsverträge nach Nationalität und Geschlecht, Stand 6.8.2026",
+  "Destatis: GENESIS-Online, Tabelle 21211-0006, Ausbildungsverträge nach Geschlecht und Schulabschluss, Stand 20.11.2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "461 919 neue Ausbildungsverträge werden 2025 in Deutschland abgeschlossen, so wenige wie nie seit 2010. Im Schnitt beginnen jeden Tag gut 1 260 Menschen eine Lehre.",
+  "2011 waren es 561 099. Gut vier von zehn Azubis haben einen Realschul- oder vergleichbaren Abschluss.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "ausbildung",
+  "azubi",
+  "berufsausbildung",
+  "lehrstelle",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
