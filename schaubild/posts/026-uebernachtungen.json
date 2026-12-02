@@ -1,0 +1,253 @@
+{
+ "nr": "026",
+ "titel": "Übernachtungen seit 2004",
+ "reel": {
+  "frage": "Wie viele Gäste übernachten jede Nacht?",
+  "unter": "Gäste pro Nacht",
+  "lauf": {
+   "was": "Mio. Übernachtungen im Jahr",
+   "stellen": 1
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Übernachtungen in Deutschland",
+   "zahl": "1,36 Mio.",
+   "headline": "Gäste übernachten im Schnitt jede Nacht",
+   "text": [
+    "Das ist der Schnitt aus <em>497,4 Mio.</em> Übernachtungen im Jahr 2025 – so viele wie nie seit 2004."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 520,
+    "reihen": [
+     {
+      "von": 2004,
+      "werte": [
+       338.7,
+       343.9,
+       351.2,
+       361.8,
+       369.5,
+       368.7,
+       380.3,
+       393.2,
+       407.2,
+       411.9,
+       424.1,
+       436.2,
+       447.3,
+       459.4,
+       478.0,
+       495.6,
+       302.3,
+       310.2,
+       450.7,
+       487.1,
+       496.0,
+       497.4
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2004,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2004,
+      "text": "338,7 Mio.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "497,4 Mio.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Übernachtungen · 2004 bis 2025",
+   "headline": "Einbruch 2020, Höchststand 2025",
+   "text": [
+    "2019 sind es 495,6 Mio. Übernachtungen, 2020 dann 302,3 Mio. – 39 Prozent weniger. 2025 sind es <em>497,4 Mio.</em>"
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 520,
+    "reihen": [
+     {
+      "von": 2004,
+      "werte": [
+       338.7,
+       343.9,
+       351.2,
+       361.8,
+       369.5,
+       368.7,
+       380.3,
+       393.2,
+       407.2,
+       411.9,
+       424.1,
+       436.2,
+       447.3,
+       459.4,
+       478.0,
+       495.6,
+       302.3,
+       310.2,
+       450.7,
+       487.1,
+       496.0,
+       497.4
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2004,
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 200,
+      "text": "200 Mio."
+     },
+     {
+      "wert": 400,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2019,
+      "text": "2019: 495,6",
+      "anker": "end"
+     },
+     {
+      "jahr": 2020,
+      "text": "2020: 302,3",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Betriebe ab 10 Betten (bis 2010 ab 9), mit Camping. 497,4 Mio. : 365 = 1,36 Mio. pro Nacht."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Übernachtungen 2025 nach Bundesland",
+   "headline": "Gut jede fünfte in Bayern",
+   "text": [
+    "Bayern zählt 102,9 Mio. Übernachtungen, <em>20,7 Prozent</em> aller Übernachtungen in Deutschland."
+   ],
+   "balken": [
+    {
+     "wert": 102.9,
+     "anzeige": "102,9",
+     "name": "Bayern",
+     "akzent": true
+    },
+    {
+     "wert": 58.7,
+     "anzeige": "58,7",
+     "name": "Baden-Württemberg",
+     "akzent": false
+    },
+    {
+     "wert": 55.5,
+     "anzeige": "55,5",
+     "name": "Nordrhein-Westfalen",
+     "akzent": false
+    },
+    {
+     "wert": 46.9,
+     "anzeige": "46,9",
+     "name": "Niedersachsen",
+     "akzent": false
+    },
+    {
+     "wert": 38.6,
+     "anzeige": "38,6",
+     "name": "Schleswig-Holstein",
+     "akzent": false
+    }
+   ],
+   "fuss": "In Mio. Am wenigsten: Bremen mit 3,0 Mio."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Der Tourismus im Jahr 2025",
+   "headline": "Übernachtungen in drei Zahlen",
+   "punkte": [
+    {
+     "wert": "+0,3 %",
+     "name": "mehr als 2024",
+     "zusatz": "2024: 496,0 · 2025: 497,4 Mio."
+    },
+    {
+     "wert": "16,8 %",
+     "name": "von Gästen aus dem Ausland",
+     "zusatz": "83,6 Mio. Übernachtungen"
+    },
+    {
+     "wert": "2,6 Tage",
+     "name": "bleibt ein Gast im Schnitt",
+     "zusatz": "2004 waren es 2,9 Tage"
+    }
+   ],
+   "fuss": "192,0 Mio. Ankünfte zählen die Betriebe im Jahr 2025."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): GENESIS-Online, Monatserhebung im Tourismus, Statistik 45412, Tabellen 45412-0001, 45412-0002 und 45412-0020, Stand 2.12.2026",
+  "Destatis: Pressemitteilung Nr. 046 vom 11. Februar 2026, Gästeübernachtungen im Jahr 2025",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "497,4 Millionen Übernachtungen zählen die Beherbergungsbetriebe in Deutschland 2025, so viele wie nie seit 2004. Im Schnitt sind das 1,36 Millionen Gäste pro Nacht.",
+  "2020 sank die Zahl auf 302,3 Millionen. Gut jede fünfte Übernachtung entfällt 2025 auf Bayern.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "tourismus",
+  "urlaub",
+  "reisen",
+  "urlaubindeutschland",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
