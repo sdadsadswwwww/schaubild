@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-02T07:47",
+  "stand": "2026-12-03T08:05",
   "konto": {
     "follower": 5,
-    "beitraege": 35
+    "beitraege": 37
   },
   "medien": [
     {
@@ -281,6 +281,22 @@
       "post": "018-insolvenzen",
       "art": "carousel",
       "datum": "2026-12-01",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "019-baugenehmigungen",
+      "art": "reel",
+      "datum": "2026-12-02",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "019-baugenehmigungen",
+      "art": "carousel",
+      "datum": "2026-12-02",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
