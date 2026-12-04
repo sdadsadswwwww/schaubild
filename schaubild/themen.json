@@ -19,7 +19,7 @@
   { "thema": "Übernachtungen im Tourismus", "bereich": "Wirtschaft", "quelle": "Destatis 45412", "post": "026-uebernachtungen" },
   { "thema": "Neu zugelassene Elektroautos", "bereich": "Verkehr", "quelle": "Kraftfahrt-Bundesamt, Neuzulassungen", "post": "023-elektroautos" },
   { "thema": "Primärenergieverbrauch", "bereich": "Energie", "quelle": "AG Energiebilanzen", "post": "014-energieverbrauch" },
-  { "thema": "Durchschnittsalter der Bevölkerung", "bereich": "Bevölkerung", "quelle": "Destatis 12411" },
+  { "thema": "Durchschnittsalter der Bevölkerung", "bereich": "Bevölkerung", "quelle": "Destatis 12411", "post": "028-durchschnittsalter" },
   { "thema": "Landwirtschaftliche Betriebe", "bereich": "Landwirtschaft", "quelle": "Destatis 41141" },
   { "thema": "Auszubildende", "bereich": "Bildung", "quelle": "Destatis 21211", "post": "027-ausbildung" },
   { "thema": "Haushaltsabfälle pro Kopf", "bereich": "Umwelt", "quelle": "Destatis 32121" },

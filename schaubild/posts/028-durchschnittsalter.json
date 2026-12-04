@@ -1,0 +1,410 @@
+{
+ "nr": "028",
+ "titel": "Alter im Schnitt seit 1990",
+ "reel": {
+  "frage": "Wie viel älter ist Deutschland als 1990?",
+  "unter": "älter als 1990",
+  "lauf": {
+   "was": "Jahre im Durchschnitt"
+  },
+  "figur": {
+   "ymin": 0,
+   "ymax": 48,
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 20,
+     "text": "20 Jahre"
+    },
+    {
+     "wert": 40,
+     "text": "40 Jahre"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Alter in Deutschland",
+   "zahl": "5,7 Jahre",
+   "headline": "älter ist Deutschland als 1990",
+   "text": [
+    "Die Menschen sind 2025 im Schnitt <em>45,0 Jahre</em> alt, 1990 waren es 39,3 Jahre."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 47,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       39.3,
+       39.4,
+       39.5,
+       39.6,
+       39.8,
+       40.0,
+       40.2,
+       40.4,
+       40.6,
+       40.8,
+       41.1,
+       41.3,
+       41.5,
+       41.8,
+       42.1,
+       42.3,
+       42.6,
+       42.9,
+       43.2,
+       43.4,
+       43.7,
+       43.9,
+       44.1,
+       44.2,
+       44.3,
+       44.2,
+       44.3,
+       44.4,
+       44.4,
+       44.5,
+       44.6,
+       44.7,
+       44.7,
+       44.8,
+       44.9,
+       45.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1990,
+      "text": "39,3",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "45,0",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Durchschnittsalter · 1990 bis 2025",
+   "headline": "So alt wie nie seit 1990",
+   "text": [
+    "1990 sind die Menschen im Schnitt 39,3 Jahre alt. Der Wert steigt in 32 von 35 Jahren, 2025 auf <em>45,0 Jahre</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymin": 38,
+    "ymax": 46,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       39.3,
+       39.4,
+       39.5,
+       39.6,
+       39.8,
+       40.0,
+       40.2,
+       40.4,
+       40.6,
+       40.8,
+       41.1,
+       41.3,
+       41.5,
+       41.8,
+       42.1,
+       42.3,
+       42.6,
+       42.9,
+       43.2,
+       43.4,
+       43.7,
+       43.9,
+       44.1,
+       44.2,
+       44.3,
+       44.2,
+       44.3,
+       44.4,
+       44.4,
+       44.5,
+       44.6,
+       44.7,
+       44.7,
+       44.8,
+       44.9,
+       45.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 38,
+      "text": "38 Jahre"
+     },
+     {
+      "wert": 40,
+      "text": "40"
+     },
+     {
+      "wert": 42,
+      "text": "42"
+     },
+     {
+      "wert": 44,
+      "text": "44"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1990,
+      "text": "1990: 39,3",
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 45,0",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Stand jeweils 31.12., ab 2011 und 2022 auf neuer Zensus-Basis. Die Achse beginnt bei 38 Jahren."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Ost und West · 1990 bis 2025",
+   "headline": "Seit 1995 ist der Osten älter",
+   "text": [
+    "Im Osten steigt das Durchschnittsalter von 38,1 auf <em>47,8 Jahre</em>, im Westen von 39,6 auf 44,6 Jahre."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymin": 36,
+    "ymax": 49,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       38.1,
+       38.5,
+       38.9,
+       39.3,
+       39.7,
+       40.1,
+       40.4,
+       40.8,
+       41.2,
+       41.6,
+       42.1,
+       42.5,
+       43.0,
+       43.4,
+       43.8,
+       44.2,
+       44.6,
+       45.0,
+       45.4,
+       45.7,
+       46.0,
+       46.3,
+       46.6,
+       46.7,
+       46.9,
+       46.8,
+       46.9,
+       47.0,
+       47.1,
+       47.2,
+       47.3,
+       47.4,
+       47.4,
+       47.5,
+       47.6,
+       47.8
+      ],
+      "akzent": true,
+      "name": "Ost",
+      "nameBei": {
+       "jahr": 2008,
+       "dy": -30
+      }
+     },
+     {
+      "von": 1990,
+      "werte": [
+       39.6,
+       39.6,
+       39.6,
+       39.7,
+       39.9,
+       40.0,
+       40.1,
+       40.3,
+       40.5,
+       40.7,
+       40.9,
+       41.0,
+       41.2,
+       41.5,
+       41.7,
+       42.0,
+       42.2,
+       42.5,
+       42.8,
+       43.0,
+       43.3,
+       43.5,
+       43.6,
+       43.8,
+       43.9,
+       43.8,
+       43.9,
+       44.0,
+       44.0,
+       44.1,
+       44.2,
+       44.3,
+       44.3,
+       44.4,
+       44.5,
+       44.6
+      ],
+      "name": "West",
+      "nameBei": {
+       "jahr": 2008,
+       "dy": 56
+      }
+     }
+    ],
+    "jahre": [
+     1990,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 36,
+      "text": "36 Jahre"
+     },
+     {
+      "wert": 40,
+      "text": "40"
+     },
+     {
+      "wert": 44,
+      "text": "44"
+     },
+     {
+      "wert": 48,
+      "text": "48"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2025,
+      "text": "47,8",
+      "anker": "end"
+     },
+     {
+      "reihe": 1,
+      "jahr": 2025,
+      "text": "44,6",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Bis 2000 mit Berlin-Ost bzw. -West, ab 2001 ohne Berlin. Die Achse beginnt bei 36 Jahren."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Das Durchschnittsalter in drei Zahlen",
+   "headline": "Wer wie alt ist",
+   "punkte": [
+    {
+     "wert": "+5,7",
+     "name": "Jahre älter als 1990",
+     "zusatz": "1990: 39,3 · 2025: 45,0 Jahre"
+    },
+    {
+     "wert": "46,3",
+     "name": "Jahre: die Frauen",
+     "zusatz": "Männer: 43,6 Jahre, Ende 2025"
+    },
+    {
+     "wert": "+9,7",
+     "name": "Jahre im Osten seit 1990",
+     "zusatz": "1990: 38,1 · 2025: 47,8 Jahre"
+    }
+   ],
+   "fuss": "Im Westen steigt das Durchschnittsalter seit 1990 um 5,0 Jahre."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Bevölkerungsfortschreibung 12411, Tabelle Bevölkerung nach Gebietsstand, Durchschnittsalter und Ausländeranteil (ab 1990), Stand 16.6.2026",
+  "Destatis: Im Fokus – Der Durchschnittsmensch, Alter 2025",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "45,0 Jahre alt sind die Menschen in Deutschland Ende 2025 im Durchschnitt. 1990 waren es 39,3 Jahre, also 5,7 Jahre weniger.",
+  "Im Osten ist der Anstieg fast doppelt so groß: von 38,1 auf 47,8 Jahre. Im Westen sind es heute 44,6 Jahre.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "demografie",
+  "demografischerwandel",
+  "bevölkerung",
+  "alter",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
