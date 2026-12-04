@@ -44,7 +44,7 @@
   { "thema": "Kinder in Kindertagesbetreuung", "bereich": "Familie", "quelle": "Destatis 22541" },
   { "thema": "Durchschnittliches Heiratsalter", "bereich": "Bevölkerung", "quelle": "Destatis 12611" },
   { "thema": "Bruttomonatsverdienste", "bereich": "Arbeit", "quelle": "Destatis 62111" },
-  { "thema": "Teilzeitquote", "bereich": "Arbeit", "quelle": "Destatis Mikrozensus 12211" },
+  { "thema": "Teilzeitquote", "bereich": "Arbeit", "quelle": "Destatis Mikrozensus 12211", "post": "031-teilzeit" },
   { "thema": "Wasserverbrauch pro Kopf", "bereich": "Umwelt", "quelle": "Destatis 32211" },
   { "thema": "Niederschlag im Jahr", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst", "post": "029-niederschlag" },
   { "thema": "Hitzetage", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst" },

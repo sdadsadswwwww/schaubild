@@ -31,6 +31,7 @@
     { "datum": "2026-12-10", "post": "027-ausbildung", "freigabe": true, "erstellt": "2026-12-03T00:17" },
     { "datum": "2026-12-11", "post": "029-niederschlag", "freigabe": true, "erstellt": "2026-12-04T05:52" },
     { "datum": "2026-12-12", "post": "028-durchschnittsalter", "freigabe": true, "erstellt": "2026-12-04T05:49" },
+    { "datum": "2026-12-13", "post": "031-teilzeit", "freigabe": true, "erstellt": "2026-12-04T05:58" },
     { "datum": "2026-12-15", "post": "030-solarstrom", "freigabe": true, "erstellt": "2026-12-04T05:55" }
   ]
 }
