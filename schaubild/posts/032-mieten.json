@@ -1,0 +1,379 @@
+{
+ "nr": "032",
+ "titel": "Mieten seit 1996",
+ "reel": {
+  "frage": "Wie viel teurer sind Mieten als 1996?",
+  "unter": "teurer als 1996",
+  "lauf": {
+   "was": "Mietindex, 2015 = 100",
+   "stellen": 1
+  },
+  "figur": {
+   "ymin": 0,
+   "ymax": 125,
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 50,
+     "text": "50"
+    },
+    {
+     "wert": 100,
+     "text": "100"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Mieten in Deutschland",
+   "zahl": "48,5 %",
+   "headline": "teurer sind Mieten als 1996",
+   "text": [
+    "Der Mietindex steigt bis 2025 von 79,4 auf <em>117,9</em>. Die Preise insgesamt steigen um 74,2 Prozent."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 125,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       79.4,
+       81.5,
+       82.5,
+       83.3,
+       84.2,
+       85.1,
+       86.3,
+       87.2,
+       88.0,
+       88.8,
+       89.8,
+       90.7,
+       91.7,
+       92.7,
+       93.8,
+       94.9,
+       96.1,
+       97.3,
+       98.8,
+       100.0,
+       101.2,
+       102.9,
+       104.6,
+       106.1,
+       107.6,
+       109.0,
+       110.8,
+       113.1,
+       115.5,
+       117.9
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1996,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1996,
+      "text": "79,4",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "117,9",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Mietindex · 1996 bis 2025",
+   "headline": "Jedes Jahr ein Stück teurer",
+   "text": [
+    "Die Mieten steigen seit 1996 in jedem Jahr, um 0,9 bis 3,3 Prozent. 2025 sind es <em>2,1 Prozent</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymin": 70,
+    "ymax": 122,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       79.4,
+       81.5,
+       82.5,
+       83.3,
+       84.2,
+       85.1,
+       86.3,
+       87.2,
+       88.0,
+       88.8,
+       89.8,
+       90.7,
+       91.7,
+       92.7,
+       93.8,
+       94.9,
+       96.1,
+       97.3,
+       98.8,
+       100.0,
+       101.2,
+       102.9,
+       104.6,
+       106.1,
+       107.6,
+       109.0,
+       110.8,
+       113.1,
+       115.5,
+       117.9
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1996,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 70,
+      "text": "70"
+     },
+     {
+      "wert": 90,
+      "text": "90"
+     },
+     {
+      "wert": 110,
+      "text": "110"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1996,
+      "text": "1996: 79,4",
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 117,9",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Index 2015 = 100. 117,9 : 79,4 = 1,485. Die Achse beginnt bei 70."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Mieten und Preise · 1996 bis 2025",
+   "headline": "Mieten steigen langsamer",
+   "text": [
+    "Seit 1996 steigen die Mieten um 48,5 Prozent, die Verbraucherpreise insgesamt um <em>74,2 Prozent</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymin": 70,
+    "ymax": 136,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       75.7,
+       76.9,
+       77.3,
+       77.8,
+       78.9,
+       80.4,
+       81.5,
+       82.4,
+       83.8,
+       85.5,
+       87.0,
+       89.0,
+       91.4,
+       91.6,
+       92.7,
+       95.0,
+       97.0,
+       98.6,
+       99.3,
+       100.0,
+       100.4,
+       102.1,
+       104.0,
+       105.5,
+       105.8,
+       109.2,
+       118.7,
+       125.9,
+       129.0,
+       131.9
+      ],
+      "name": "Preise insgesamt",
+      "nameBei": {
+       "jahr": 2006,
+       "dy": 85
+      }
+     },
+     {
+      "von": 1996,
+      "werte": [
+       79.4,
+       81.5,
+       82.5,
+       83.3,
+       84.2,
+       85.1,
+       86.3,
+       87.2,
+       88.0,
+       88.8,
+       89.8,
+       90.7,
+       91.7,
+       92.7,
+       93.8,
+       94.9,
+       96.1,
+       97.3,
+       98.8,
+       100.0,
+       101.2,
+       102.9,
+       104.6,
+       106.1,
+       107.6,
+       109.0,
+       110.8,
+       113.1,
+       115.5,
+       117.9
+      ],
+      "akzent": true,
+      "name": "Mieten",
+      "nameBei": {
+       "jahr": 2004,
+       "dy": -30
+      }
+     }
+    ],
+    "jahre": [
+     1996,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 70,
+      "text": "70"
+     },
+     {
+      "wert": 100,
+      "text": "100"
+     },
+     {
+      "wert": 130,
+      "text": "130"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2025,
+      "text": "131,9",
+      "anker": "end"
+     },
+     {
+      "reihe": 1,
+      "jahr": 2025,
+      "text": "117,9",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Harmonisierter Verbraucherpreisindex, 2015 = 100. Die Achse beginnt bei 70."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Die Mieten in drei Zahlen",
+   "headline": "Mieten und Preise im Vergleich",
+   "punkte": [
+    {
+     "wert": "+2,1 %",
+     "name": "Mieten 2025 zum Vorjahr",
+     "zusatz": "Preise insgesamt: +2,3 Prozent"
+    },
+    {
+     "wert": "+25,7 %",
+     "name": "Mieten seit 2010",
+     "zusatz": "Preise insgesamt: +42,3 Prozent"
+    },
+    {
+     "wert": "11 Jahre",
+     "name": "Mieten stärker als Preise",
+     "zusatz": "von 30 Jahren seit 1996, zuletzt 2020"
+    }
+   ],
+   "fuss": "Wohnungsmieten ohne Nebenkosten und Energie, alle Mietverhältnisse."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Harmonisierter Verbraucherpreisindex (HVPI), jährliche Daten, Jahresdurchschnittsindex und Veränderungsrate, Wohnungsmieten (CP041) und Gesamtindex, Deutschland (prc_hicp_aind), Stand 6.2.2026",
+  "Eurostat: HVPI, monatliche Daten, Index 2015 = 100 (prc_hicp_midx)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Wohnungsmieten in Deutschland sind 2025 um 48,5 Prozent teurer als 1996. Der Mietindex steigt von 79,4 auf 117,9 Punkte.",
+  "Die Verbraucherpreise insgesamt steigen im selben Zeitraum um 74,2 Prozent. Seit 2010 sind es bei den Mieten 25,7 Prozent.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "miete",
+  "mieten",
+  "wohnen",
+  "inflation",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

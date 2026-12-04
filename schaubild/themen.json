@@ -39,7 +39,7 @@
   { "thema": "Krankenhausbetten", "bereich": "Gesundheit", "quelle": "Destatis 23111", "post": "020-krankenhausbetten" },
   { "thema": "Waldfläche und Waldbrände", "bereich": "Umwelt", "quelle": "Bundesanstalt für Landwirtschaft und Ernährung" },
   { "thema": "Weinerzeugung", "bereich": "Landwirtschaft", "quelle": "Destatis 41255" },
-  { "thema": "Mieten (Index der Nettokaltmieten)", "bereich": "Wohnen", "quelle": "Destatis 61111" },
+  { "thema": "Mieten (Index der Nettokaltmieten)", "bereich": "Wohnen", "quelle": "Destatis 61111", "post": "032-mieten" },
   { "thema": "Pendler zur Arbeit", "bereich": "Arbeit", "quelle": "Bundesagentur für Arbeit, Pendlerstatistik" },
   { "thema": "Kinder in Kindertagesbetreuung", "bereich": "Familie", "quelle": "Destatis 22541" },
   { "thema": "Durchschnittliches Heiratsalter", "bereich": "Bevölkerung", "quelle": "Destatis 12611" },
