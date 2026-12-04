@@ -1,0 +1,357 @@
+{
+ "nr": "030",
+ "titel": "Solarstrom seit 1990",
+ "reel": {
+  "frage": "Wie viel Solarstrom kommt auf jeden Einwohner?",
+  "unter": "kWh je Einwohner",
+  "lauf": {
+   "was": "Mrd. kWh Solarstrom im Jahr",
+   "teiler": 1000,
+   "stellen": 1
+  },
+  "figur": {
+   "marken": [
+    {
+     "jahr": 2018,
+     "text": "2018: 44,3",
+     "anker": "end"
+    },
+    {
+     "jahr": 2025,
+     "text": "2025: 92,2",
+     "anker": "end"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Solarstrom in Deutschland",
+   "zahl": "Gut 1 100",
+   "headline": "kWh Solarstrom je Einwohner im Jahr",
+   "text": [
+    "Das ist der Schnitt aus <em>92,2 Mrd. kWh</em> Solarstrom im Jahr 2025 und 83,5 Mio. Einwohnern."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 98000,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       1,
+       1,
+       4,
+       3,
+       7,
+       7,
+       12,
+       18,
+       36,
+       31,
+       61,
+       78,
+       166,
+       320,
+       568,
+       1308,
+       2265,
+       3137,
+       4508,
+       6715,
+       11963,
+       19991,
+       26744,
+       30621,
+       35448,
+       38076,
+       37556,
+       38761,
+       44330,
+       45212,
+       49500,
+       50914,
+       62083,
+       65068,
+       75493,
+       92200
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1990,
+      "text": "0,001",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "92,2",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Solarstrom · 1990 bis 2025",
+   "headline": "Gut doppelt so viel wie 2018",
+   "text": [
+    "2018 erzeugen Solaranlagen 44,3 Mrd. kWh Strom. 2025 sind es <em>92,2 Mrd. kWh</em>, 22 Prozent mehr als 2024."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 98000,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       1,
+       1,
+       4,
+       3,
+       7,
+       7,
+       12,
+       18,
+       36,
+       31,
+       61,
+       78,
+       166,
+       320,
+       568,
+       1308,
+       2265,
+       3137,
+       4508,
+       6715,
+       11963,
+       19991,
+       26744,
+       30621,
+       35448,
+       38076,
+       37556,
+       38761,
+       44330,
+       45212,
+       49500,
+       50914,
+       62083,
+       65068,
+       75493,
+       92200
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 30000,
+      "text": "30 Mrd. kWh"
+     },
+     {
+      "wert": 60000,
+      "text": "60"
+     },
+     {
+      "wert": 90000,
+      "text": "90"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2018,
+      "text": "2018: 44,3",
+      "anker": "end"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 92,2",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Bruttostromerzeugung, teils vorläufig. 92 200 GWh : 83 467 117 Einwohner = 1 104,6 kWh."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Installierte Leistung · 1990 bis 2025",
+   "headline": "Knapp verdoppelt seit 2021",
+   "text": [
+    "2025 sind Solaranlagen mit <em>120,4 Gigawatt</em> Leistung am Netz, 2021 waren es 60,2 Gigawatt."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 128000,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       2,
+       2,
+       6,
+       9,
+       12,
+       18,
+       28,
+       42,
+       54,
+       70,
+       114,
+       176,
+       296,
+       435,
+       1105,
+       2056,
+       2899,
+       4170,
+       6120,
+       10566,
+       18006,
+       25916,
+       34077,
+       36710,
+       37900,
+       39224,
+       40679,
+       42293,
+       45207,
+       48864,
+       54504,
+       60235,
+       68003,
+       84122,
+       102440,
+       120386
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 40000,
+      "text": "40 GW"
+     },
+     {
+      "wert": 80000,
+      "text": "80"
+     },
+     {
+      "wert": 120000,
+      "text": "120"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2021,
+      "text": "2021: 60,2",
+      "anker": "end"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 120,4",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Installierte Leistung in Gigawatt, mit geschätzter Leistung der Balkonkraftwerke."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Der Solarstrom in drei Zahlen",
+   "headline": "Was 2025 dazukommt",
+   "punkte": [
+    {
+     "wert": "+22 %",
+     "name": "mehr Solarstrom als 2024",
+     "zusatz": "2024: 75,5 · 2025: 92,2 Mrd. kWh"
+    },
+    {
+     "wert": "17,9 GW",
+     "name": "neue Leistung im Jahr 2025",
+     "zusatz": "2024: 102,4 · 2025: 120,4 GW"
+    },
+    {
+     "wert": "2 MW",
+     "name": "Leistung im Jahr 1990",
+     "zusatz": "2025: 120 386 Megawatt"
+    }
+   ],
+   "fuss": "Ein Gigawatt sind 1 000 Megawatt oder eine Million Kilowatt."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Umweltbundesamt (UBA) / Arbeitsgruppe Erneuerbare Energien-Statistik (AGEE-Stat): Zeitreihen zur Entwicklung der erneuerbaren Energien in Deutschland, Tabellen 3 und 4, Stand September 2026",
+  "UBA: Erneuerbare Energien in Zahlen, Photovoltaik",
+  "Destatis: Bevölkerung nach Gebietsstand, Durchschnittsalter und Ausländeranteil, 31.12.2025: 83 467 117 Einwohner",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "92,2 Milliarden Kilowattstunden Solarstrom erzeugen Anlagen in Deutschland im Jahr 2025, 22 Prozent mehr als 2024. Das sind gut 1 100 kWh je Einwohner.",
+  "Die installierte Leistung hat sich seit 2021 knapp verdoppelt, auf 120,4 Gigawatt.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "photovoltaik",
+  "solarstrom",
+  "solarenergie",
+  "energiewende",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

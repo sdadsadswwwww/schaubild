@@ -70,7 +70,7 @@
   { "thema": "Spargelernte", "bereich": "Landwirtschaft", "quelle": "Destatis 41212" },
   { "thema": "Ökologisch bewirtschaftete Fläche", "bereich": "Landwirtschaft", "quelle": "Destatis 41141" },
   { "thema": "Getreideernte", "bereich": "Landwirtschaft", "quelle": "Destatis 41241" },
-  { "thema": "Photovoltaik-Leistung", "bereich": "Energie", "quelle": "Bundesnetzagentur, Marktstammdatenregister" },
+  { "thema": "Photovoltaik-Leistung", "bereich": "Energie", "quelle": "Bundesnetzagentur, Marktstammdatenregister", "post": "030-solarstrom" },
   { "thema": "Windkraft an Land", "bereich": "Energie", "quelle": "Bundesnetzagentur / AGEE-Stat" },
   { "thema": "Gasverbrauch", "bereich": "Energie", "quelle": "AG Energiebilanzen" },
   { "thema": "Siedlungs- und Verkehrsfläche", "bereich": "Umwelt", "quelle": "Destatis 33111" },
