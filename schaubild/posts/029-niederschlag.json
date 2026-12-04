@@ -1,0 +1,530 @@
+{
+ "nr": "029",
+ "titel": "Niederschlag seit 1881",
+ "reel": {
+  "frage": "Wie viel weniger Niederschlag fiel 2025?",
+  "unter": "unter dem Mittel",
+  "lauf": {
+   "was": "Liter je m² im Jahr",
+   "stellen": 0
+  },
+  "figur": {
+   "ymin": 0,
+   "ymax": 1100,
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 500,
+     "text": "500 Liter"
+    },
+    {
+     "wert": 1000,
+     "text": ""
+    }
+   ],
+   "marken": [
+    {
+     "jahr": 1881,
+     "text": "1881: 694",
+     "anker": "start"
+    },
+    {
+     "jahr": 2025,
+     "text": "2025: 642",
+     "anker": "end",
+     "seite": "unten"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Niederschlag in Deutschland",
+   "zahl": "18,6 %",
+   "headline": "weniger Niederschlag als 1961 bis 1990",
+   "text": [
+    "2025 fallen <em>642 Liter</em> je Quadratmeter. Im Schnitt der Jahre 1961 bis 1990 waren es 789 Liter."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 1100,
+    "reihen": [
+     {
+      "von": 1881,
+      "werte": [
+       693.5,
+       926.7,
+       687.2,
+       732.2,
+       718.4,
+       722.6,
+       601.7,
+       766.2,
+       751.3,
+       744.5,
+       760.4,
+       647.2,
+       675.8,
+       795.2,
+       765.2,
+       779.1,
+       763.3,
+       748.6,
+       733.2,
+       769.5,
+       756.5,
+       726.6,
+       754.9,
+       638.8,
+       811.4,
+       786.9,
+       688.6,
+       668.7,
+       773.5,
+       837.1,
+       556.7,
+       841.3,
+       745.5,
+       823.2,
+       782.5,
+       832.2,
+       697.9,
+       747.2,
+       730.2,
+       677.4,
+       578.4,
+       894.0,
+       789.7,
+       788.7,
+       788.0,
+       885.0,
+       868.3,
+       753.9,
+       591.3,
+       845.4,
+       841.4,
+       735.6,
+       656.2,
+       615.3,
+       811.2,
+       825.8,
+       789.7,
+       741.2,
+       916.3,
+       847.4,
+       866.1,
+       667.7,
+       620.1,
+       852.4,
+       772.5,
+       766.6,
+       688.8,
+       756.4,
+       656.4,
+       829.4,
+       750.8,
+       831.0,
+       591.8,
+       877.1,
+       783.6,
+       844.1,
+       783.6,
+       876.1,
+       551.1,
+       849.0,
+       862.1,
+       701.2,
+       658.7,
+       631.1,
+       989.4,
+       965.1,
+       836.8,
+       842.3,
+       724.6,
+       913.5,
+       601.3,
+       660.0,
+       702.2,
+       885.4,
+       659.5,
+       592.0,
+       825.5,
+       802.3,
+       827.7,
+       839.9,
+       995.3,
+       705.7,
+       785.2,
+       825.7,
+       733.6,
+       865.4,
+       884.7,
+       871.7,
+       688.4,
+       791.6,
+       644.5,
+       796.0,
+       885.7,
+       890.6,
+       877.5,
+       682.9,
+       714.1,
+       919.7,
+       838.0,
+       838.0,
+       928.8,
+       1018.1,
+       608.2,
+       811.9,
+       785.1,
+       750.0,
+       969.5,
+       778.3,
+       812.7,
+       868.5,
+       732.9,
+       767.5,
+       778.7,
+       727.1,
+       701.3,
+       733.1,
+       858.7,
+       586.3,
+       735.0,
+       704.9,
+       801.1,
+       669.1,
+       958.0,
+       901.6,
+       642.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1881,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1881,
+      "text": "694",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "642",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Niederschlag · 1881 bis 2025",
+   "headline": "Trockener zuletzt 2018",
+   "text": [
+    "Am trockensten ist 1959 mit 551 Litern je Quadratmeter. 2025 liegt mit <em>642 Litern</em> auf Platz 15 der trockensten Jahre."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymin": 400,
+    "ymax": 1100,
+    "reihen": [
+     {
+      "von": 1881,
+      "werte": [
+       693.5,
+       926.7,
+       687.2,
+       732.2,
+       718.4,
+       722.6,
+       601.7,
+       766.2,
+       751.3,
+       744.5,
+       760.4,
+       647.2,
+       675.8,
+       795.2,
+       765.2,
+       779.1,
+       763.3,
+       748.6,
+       733.2,
+       769.5,
+       756.5,
+       726.6,
+       754.9,
+       638.8,
+       811.4,
+       786.9,
+       688.6,
+       668.7,
+       773.5,
+       837.1,
+       556.7,
+       841.3,
+       745.5,
+       823.2,
+       782.5,
+       832.2,
+       697.9,
+       747.2,
+       730.2,
+       677.4,
+       578.4,
+       894.0,
+       789.7,
+       788.7,
+       788.0,
+       885.0,
+       868.3,
+       753.9,
+       591.3,
+       845.4,
+       841.4,
+       735.6,
+       656.2,
+       615.3,
+       811.2,
+       825.8,
+       789.7,
+       741.2,
+       916.3,
+       847.4,
+       866.1,
+       667.7,
+       620.1,
+       852.4,
+       772.5,
+       766.6,
+       688.8,
+       756.4,
+       656.4,
+       829.4,
+       750.8,
+       831.0,
+       591.8,
+       877.1,
+       783.6,
+       844.1,
+       783.6,
+       876.1,
+       551.1,
+       849.0,
+       862.1,
+       701.2,
+       658.7,
+       631.1,
+       989.4,
+       965.1,
+       836.8,
+       842.3,
+       724.6,
+       913.5,
+       601.3,
+       660.0,
+       702.2,
+       885.4,
+       659.5,
+       592.0,
+       825.5,
+       802.3,
+       827.7,
+       839.9,
+       995.3,
+       705.7,
+       785.2,
+       825.7,
+       733.6,
+       865.4,
+       884.7,
+       871.7,
+       688.4,
+       791.6,
+       644.5,
+       796.0,
+       885.7,
+       890.6,
+       877.5,
+       682.9,
+       714.1,
+       919.7,
+       838.0,
+       838.0,
+       928.8,
+       1018.1,
+       608.2,
+       811.9,
+       785.1,
+       750.0,
+       969.5,
+       778.3,
+       812.7,
+       868.5,
+       732.9,
+       767.5,
+       778.7,
+       727.1,
+       701.3,
+       733.1,
+       858.7,
+       586.3,
+       735.0,
+       704.9,
+       801.1,
+       669.1,
+       958.0,
+       901.6,
+       642.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1881,
+     1900,
+     1950,
+     2000,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 400,
+      "text": "400 Liter"
+     },
+     {
+      "wert": 600,
+      "text": "600"
+     },
+     {
+      "wert": 800,
+      "text": ""
+     },
+     {
+      "wert": 1000,
+      "text": "1 000"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1959,
+      "text": "1959: 551",
+      "seite": "unten"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 642",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Liter je m². 642,0 : 788,9 = 0,814, also 18,6 % weniger. Die Achse beginnt bei 400 Litern."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Die vier trockensten Länder 2025",
+   "headline": "Am trockensten: Sachsen-Anhalt",
+   "text": [
+    "In Sachsen-Anhalt fallen <em>437 Liter</em> je Quadratmeter, in Baden-Württemberg sind es 865 Liter."
+   ],
+   "balken": [
+    {
+     "wert": 436.7,
+     "anzeige": "437",
+     "name": "Sachsen-Anhalt",
+     "akzent": true
+    },
+    {
+     "wert": 481.9,
+     "anzeige": "482",
+     "name": "Brandenburg",
+     "akzent": false
+    },
+    {
+     "wert": 512.7,
+     "anzeige": "513",
+     "name": "Mecklenburg-Vorpommern",
+     "akzent": false
+    },
+    {
+     "wert": 552.8,
+     "anzeige": "553",
+     "name": "Thüringen",
+     "akzent": false
+    }
+   ],
+   "fuss": "Liter je Quadratmeter, Mittel über das Land."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Der Niederschlag in drei Zahlen",
+   "headline": "Was das Jahr 2025 zeigt",
+   "punkte": [
+    {
+     "wert": "−147",
+     "name": "Liter weniger als üblich",
+     "zusatz": "1961–1990: 789 · 2025: 642 Liter"
+    },
+    {
+     "wert": "−260",
+     "name": "Liter weniger als 2024",
+     "zusatz": "2024 fielen 902 Liter"
+    },
+    {
+     "wert": "Platz 15",
+     "name": "der trockensten Jahre",
+     "zusatz": "seit Beginn der Reihe 1881"
+    }
+   ],
+   "fuss": "Ein Liter je Quadratmeter entspricht einem Millimeter Niederschlag."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Deutscher Wetterdienst (DWD): Climate Data Center, Gebietsmittel Deutschland und Bundesländer, Niederschlag Jahressumme 1881 bis 2025, Stand 2.12.2026",
+  "DWD: Klimastatusbericht Deutschland Jahr 2025",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "642 Liter Niederschlag fallen 2025 im Mittel auf jeden Quadratmeter in Deutschland. Das sind 18,6 Prozent weniger als im Schnitt der Jahre 1961 bis 1990.",
+  "Trockener war es zuletzt 2018. Am wenigsten fällt 2025 in Sachsen-Anhalt mit 437 Litern.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "niederschlag",
+  "wetter",
+  "klima",
+  "trockenheit",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

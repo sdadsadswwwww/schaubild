@@ -46,7 +46,7 @@
   { "thema": "Bruttomonatsverdienste", "bereich": "Arbeit", "quelle": "Destatis 62111" },
   { "thema": "Teilzeitquote", "bereich": "Arbeit", "quelle": "Destatis Mikrozensus 12211" },
   { "thema": "Wasserverbrauch pro Kopf", "bereich": "Umwelt", "quelle": "Destatis 32211" },
-  { "thema": "Niederschlag im Jahr", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst" },
+  { "thema": "Niederschlag im Jahr", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst", "post": "029-niederschlag" },
   { "thema": "Hitzetage", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst" },
   { "thema": "Güterverkehr auf der Schiene", "bereich": "Verkehr", "quelle": "Destatis 46131" },
   { "thema": "Fahrraddiebstähle", "bereich": "Verkehr", "quelle": "Bundeskriminalamt, Polizeiliche Kriminalstatistik" },
