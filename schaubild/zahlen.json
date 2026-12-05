@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-04T06:42",
+  "stand": "2026-12-05T06:34",
   "konto": {
     "follower": 5,
-    "beitraege": 39
+    "beitraege": 41
   },
   "medien": [
     {
@@ -313,6 +313,22 @@
       "post": "020-krankenhausbetten",
       "art": "carousel",
       "datum": "2026-12-03",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "021-exporte",
+      "art": "reel",
+      "datum": "2026-12-04",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "021-exporte",
+      "art": "carousel",
+      "datum": "2026-12-04",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
