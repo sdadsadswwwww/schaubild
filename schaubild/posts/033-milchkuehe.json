@@ -1,0 +1,283 @@
+{
+ "nr": "033",
+ "titel": "Milchkühe seit 1991",
+ "reel": {
+  "frage": "Wie viele Menschen kommen auf eine Milchkuh?",
+  "unter": "Menschen je Kuh",
+  "lauf": {
+   "was": "Milchkühe im Bestand",
+   "teiler": 1000,
+   "stellen": 2,
+   "nach": "Mio."
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Milchkühe in Deutschland",
+   "zahl": "Gut 23",
+   "headline": "Menschen kommen auf eine Milchkuh",
+   "text": [
+    "Das ist der Schnitt aus <em>3,60 Mio.</em> Milchkühen im November 2025 und 83,47 Mio. Einwohnern."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 6000,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       5632.21,
+       5365.18,
+       5301,
+       5273.3,
+       5229.4,
+       5194.7,
+       5026.21,
+       4832.98,
+       4709.6,
+       4563.6,
+       4474.9,
+       4373.39,
+       4337.55,
+       4286.6,
+       4163.58,
+       4054.41,
+       4087.33,
+       4229.14,
+       4169.35,
+       4181.68,
+       4190.1,
+       4190.49,
+       4267.61,
+       4295.68,
+       4284.64,
+       4217.7,
+       4199.01,
+       4100.86,
+       4011.67,
+       3921.41,
+       3832.72,
+       3809.72,
+       3712.82,
+       3589.43,
+       3596.63
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "5,63 Mio.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "3,60 Mio.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Milchkühe · 1991 bis 2025",
+   "headline": "Gut ein Drittel weniger",
+   "text": [
+    "1991 gibt es 5,63 Millionen Milchkühe. 2024 sind es mit <em>3,59 Millionen</em> so wenige wie nie seit 1991, 2025 leicht mehr."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 6000,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       5632.21,
+       5365.18,
+       5301,
+       5273.3,
+       5229.4,
+       5194.7,
+       5026.21,
+       4832.98,
+       4709.6,
+       4563.6,
+       4474.9,
+       4373.39,
+       4337.55,
+       4286.6,
+       4163.58,
+       4054.41,
+       4087.33,
+       4229.14,
+       4169.35,
+       4181.68,
+       4190.1,
+       4190.49,
+       4267.61,
+       4295.68,
+       4284.64,
+       4217.7,
+       4199.01,
+       4100.86,
+       4011.67,
+       3921.41,
+       3832.72,
+       3809.72,
+       3712.82,
+       3589.43,
+       3596.63
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 2000,
+      "text": "2 Mio."
+     },
+     {
+      "wert": 4000,
+      "text": "4 Mio."
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "1991: 5,63 Mio.",
+      "anker": "start"
+     },
+     {
+      "jahr": 2024,
+      "text": "2024: 3,59 Mio.",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Bestand im November. 83 467 117 Einwohner : 3 596 633 Kühe = 23,2."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Rinderbestand im November 2025",
+   "headline": "Gut ein Drittel sind Milchkühe",
+   "text": [
+    "Von 10,42 Millionen Rindern sind <em>3,60 Millionen</em> Milchkühe."
+   ],
+   "balken": [
+    {
+     "wert": 3596633,
+     "anzeige": "3,60 Mio.",
+     "name": "Milchkühe",
+     "akzent": true
+    },
+    {
+     "wert": 2394974,
+     "anzeige": "2,39 Mio.",
+     "name": "Rinder 1 bis 2 Jahre",
+     "akzent": false
+    },
+    {
+     "wert": 2161926,
+     "anzeige": "2,16 Mio.",
+     "name": "Kälber bis 8 Monate",
+     "akzent": false
+    },
+    {
+     "wert": 961856,
+     "anzeige": "0,96 Mio.",
+     "name": "Jungrinder bis 1 Jahr",
+     "akzent": false
+    },
+    {
+     "wert": 618088,
+     "anzeige": "0,62 Mio.",
+     "name": "sonstige Kühe",
+     "akzent": false
+    }
+   ],
+   "fuss": "Ohne 0,69 Mio. Rinder ab 2 Jahren (ohne Kühe)."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Milchkühe in drei Zahlen",
+   "headline": "Was sich seit 1991 tut",
+   "punkte": [
+    {
+     "wert": "−36,1 %",
+     "name": "weniger als 1991",
+     "zusatz": "1991: 5,63 · 2025: 3,60 Mio."
+    },
+    {
+     "wert": "76",
+     "name": "Kühe je Haltung im Schnitt",
+     "zusatz": "3,60 Mio. Kühe in 47 157 Haltungen"
+    },
+    {
+     "wert": "+7 200",
+     "name": "mehr als im November 2024",
+     "zusatz": "erster Anstieg seit 2014"
+    }
+   ],
+   "fuss": "Den Tiefstand der Reihe gibt es im November 2024 mit 3,59 Millionen Milchkühen."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Rinderbestand nach Kategorien, Milchkühe, Erhebung November/Dezember, Deutschland (apro_mt_lscatl), Stand 18.11.2026",
+  "Statistisches Bundesamt (Destatis): Viehbestandserhebung 41311, Tabelle Haltungen mit Rindern und Rinderbestand, November 2025, Stand 31.8.2026",
+  "Destatis: Bevölkerung nach Gebietsstand, Durchschnittsalter und Ausländeranteil, 31.12.2025: 83 467 117 Einwohner",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "3,60 Millionen Milchkühe gibt es im November 2025 in Deutschland. Rechnerisch kommen damit gut 23 Einwohner auf eine Kuh.",
+  "1991 waren es 5,63 Millionen, seitdem ist der Bestand um gut ein Drittel gesunken. Eine Haltung hat im Schnitt 76 Milchkühe.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "deutschland",
+  "statistik",
+  "milchkuh",
+  "landwirtschaft",
+  "milch",
+  "kühe",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
