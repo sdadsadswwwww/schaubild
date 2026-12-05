@@ -1,0 +1,273 @@
+{
+ "nr": "034",
+ "titel": "Fluggäste seit 2000",
+ "reel": {
+  "frage": "Um wie viel liegen die Fluggäste unter 2019?",
+  "unter": "weniger als 2019",
+  "lauf": {
+   "was": "Fluggäste im Jahr",
+   "teiler": 1,
+   "stellen": 1,
+   "nach": "Mio."
+  },
+  "figur": {
+   "marken": [
+    {
+     "jahr": 2000,
+     "text": "2000: 119,5 Mio.",
+     "anker": "start",
+     "seite": "unten"
+    },
+    {
+     "jahr": 2019,
+     "text": "2019: 226,7 Mio.",
+     "anker": "end"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Fluggäste in Deutschland",
+   "zahl": "8,6 %",
+   "headline": "weniger Fluggäste als 2019",
+   "text": [
+    "2025 zählen die Flughäfen <em>207,2 Mio.</em> Ein- und Aussteiger, 2019 waren es 226,7 Mio."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 240,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       119.5,
+       117.0,
+       113.3,
+       120.3,
+       135.3,
+       145.5,
+       153.6,
+       163.3,
+       165.4,
+       158.0,
+       166.0,
+       175.2,
+       178.5,
+       180.7,
+       186.4,
+       193.9,
+       200.6,
+       212.3,
+       222.3,
+       226.7,
+       57.8,
+       73.6,
+       155.2,
+       185.2,
+       199.5,
+       207.2
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "119,5 Mio.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "207,2 Mio.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Fluggäste · 2000 bis 2025",
+   "headline": "Seit 2020 jedes Jahr mehr",
+   "text": [
+    "2019 zählen die Flughäfen 226,7 Mio. Fluggäste, 2020 noch 57,8 Mio. Seitdem steigt die Zahl jedes Jahr, 2025 auf <em>207,2 Mio.</em>"
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 240,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       119.5,
+       117.0,
+       113.3,
+       120.3,
+       135.3,
+       145.5,
+       153.6,
+       163.3,
+       165.4,
+       158.0,
+       166.0,
+       175.2,
+       178.5,
+       180.7,
+       186.4,
+       193.9,
+       200.6,
+       212.3,
+       222.3,
+       226.7,
+       57.8,
+       73.6,
+       155.2,
+       185.2,
+       199.5,
+       207.2
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 100,
+      "text": "100 Mio."
+     },
+     {
+      "wert": 200,
+      "text": "200 Mio."
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2019,
+      "text": "2019: 226,7 Mio.",
+      "anker": "end"
+     },
+     {
+      "jahr": 2020,
+      "text": "2020: 57,8 Mio.",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Ein- und Aussteiger in Millionen. 207,2 : 226,7 − 1 = −8,6 %."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Einsteiger nach Zielkontinent 2025",
+   "headline": "Knapp 8 von 10 fliegen in Europa",
+   "text": [
+    "Von 97,3 Mio. einsteigenden Fluggästen fliegen <em>75,9 Mio.</em> zuerst ein Ziel in Europa an."
+   ],
+   "balken": [
+    {
+     "wert": 75899603,
+     "anzeige": "75,9 Mio.",
+     "name": "Europa",
+     "akzent": true
+    },
+    {
+     "wert": 9011998,
+     "anzeige": "9,0 Mio.",
+     "name": "Asien",
+     "akzent": false
+    },
+    {
+     "wert": 7873859,
+     "anzeige": "7,9 Mio.",
+     "name": "Amerika",
+     "akzent": false
+    },
+    {
+     "wert": 4539435,
+     "anzeige": "4,5 Mio.",
+     "name": "Afrika",
+     "akzent": false
+    }
+   ],
+   "fuss": "Einsteigende Fluggäste nach erstem Streckenziel."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Der Luftverkehr 2025 in drei Zahlen",
+   "headline": "Was sich seit 2019 tut",
+   "punkte": [
+    {
+     "wert": "−8,6 %",
+     "name": "weniger als 2019",
+     "zusatz": "2019: 226,7 · 2025: 207,2 Mio."
+    },
+    {
+     "wert": "+3,9 %",
+     "name": "mehr als 2024",
+     "zusatz": "2024: 199,5 Mio. Fluggäste"
+    },
+    {
+     "wert": "−48 %",
+     "name": "Fluggäste im Inland",
+     "zusatz": "2019: 23,2 · 2025: 12,0 Mio."
+    }
+   ],
+   "fuss": "Inland nach Eurostat. Mehr Fluggäste als 2025 gab es nur 2017, 2018 und 2019."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Luftverkehrsstatistik 46421, Grafik Fluggäste auf deutschen Flughäfen (Ein- und Aussteiger) 2000 bis 2025",
+  "Destatis: Tabelle Einsteigende Fluggäste nach erstem Streckenziel aus Deutschland nach Kontinenten, Stand 29.1.2026",
+  "Eurostat: Beförderte Fluggäste nach Meldeland, Deutschland, insgesamt und Inland (avia_paoc), Stand 3.12.2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "207,2 Millionen Fluggäste steigen 2025 auf deutschen Flughäfen ein oder aus, 3,9 Prozent mehr als 2024.",
+  "Das sind 8,6 Prozent weniger als 2019, dem Höchststand seit 2000 mit 226,7 Millionen. Im Inland sind es 48 Prozent weniger.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "deutschland",
+  "statistik",
+  "fliegen",
+  "flughafen",
+  "luftverkehr",
+  "reisen",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

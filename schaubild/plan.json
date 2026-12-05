@@ -34,6 +34,7 @@
     { "datum": "2026-12-13", "post": "031-teilzeit", "freigabe": true, "erstellt": "2026-12-04T05:58" },
     { "datum": "2026-12-14", "post": "032-mieten", "freigabe": true, "erstellt": "2026-12-04T06:00" },
     { "datum": "2026-12-15", "post": "030-solarstrom", "freigabe": true, "erstellt": "2026-12-04T05:55" },
-    { "datum": "2026-12-16", "post": "033-milchkuehe", "freigabe": true, "erstellt": "2026-12-05T05:49" }
+    { "datum": "2026-12-16", "post": "033-milchkuehe", "freigabe": true, "erstellt": "2026-12-05T05:49" },
+    { "datum": "2026-12-19", "post": "034-fluggaeste", "freigabe": true, "erstellt": "2026-12-05T05:53" }
   ]
 }
