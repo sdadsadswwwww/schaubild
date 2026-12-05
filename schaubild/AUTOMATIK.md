@@ -88,13 +88,13 @@ Erlaubte Quellen: Statistisches Bundesamt (destatis.de, GENESIS-Tabellen), Umwel
 
 ## Aufbau eines Posts
 
-Vor dem Schreiben lesen: `posts/013-verkehrstote.json` (Umrechnung auf den Tag, Rangliste, Kennzahlen), `posts/010-studierende.json` (Reihe in Rohwerten, zwei Reihen) und `posts/011-erwerbstaetige.json` (Achse beginnt nicht bei null). `render/charts.js` beschreibt im Kopf jeder Funktion die Optionen der Diagramme.
+Vor dem Schreiben lesen: `posts/013-verkehrstote.json` (Umrechnung auf den Tag, Rangliste, Kennzahlen), `posts/010-studierende.json` (Reihe in Rohwerten, zwei Reihen) und `posts/011-erwerbstaetige.json` (Achse beginnt nicht bei null). Diese Vorlagen zeigen Aufbau und Felder, nicht die Formulierungen: Ihre Sätze sind zu dicht mit Zahlen und zu gleichförmig. Für die Texte gilt der Abschnitt „Schreiben“ (seit 05.12.2026). `render/charts.js` beschreibt im Kopf jeder Funktion die Optionen der Diagramme.
 
 ### Der Aufmacher: Aussage mit Alltagsanker
 
-Titelblatt und Reel sagen, was herauskommt, und zwar so, dass man es auf sich oder seinen Alltag beziehen kann. Ein Etikett wie „Verkehrstote im Jahr 2025" ist kein Aufmacher. Diese Formen der Reihe nach prüfen und die erste nehmen, die die Zahlen tragen:
+Titelblatt und Reel sagen, was herauskommt, und zwar so, dass man es auf sich oder seinen Alltag beziehen kann. Ein Etikett wie „Verkehrstote im Jahr 2025" ist kein Aufmacher. Diese Formen kommen in Frage. Nimm die, die die Zahlen tragen und die man am ehesten jemandem weitererzählen würde, nicht automatisch die erste:
 
-1. **Auf den Alltag gerechnet:** pro Tag, je Einwohner, je Haushalt, „jeder siebte" („Knapp 8 / Menschen sterben jeden Tag im Verkehr").
+1. **Auf den Alltag gerechnet:** pro Tag, je Einwohner, je Haushalt, „jeder siebte" („Knapp 8 / Menschen sterben jeden Tag im Verkehr"). Nur, wenn das Ergebnis anschaulich ist: eine kleine Zahl von Menschen oder Dingen, die man sich vorstellen kann. Nicht: Milliarden Euro am Tag, „Menschen je Bett" oder andere Kehrwerte.
 2. **Die Veränderung:** „28,7 % / weniger Energie als 1990", „7,0 Mio. / mehr Menschen arbeiten als 1991".
 3. **Der Rang in der Reihe:** „so wenige wie nie seit 1950".
 4. Trägt nichts davon: die amtliche Zahl mit einem Verb und dem Menschen als Subjekt („2,86 Mio. / Menschen studieren in Deutschland").
@@ -102,8 +102,8 @@ Titelblatt und Reel sagen, was herauskommt, und zwar so, dass man es auf sich od
 Dafür gilt ohne Ausnahme:
 
 - **Belegt:** Die amtliche Zahl, aus der die Aussage folgt, steht mit Jahr im Satz des Titelblatts, die ganze Reihe auf Blatt 2. Die Aussage ist mit Python nachgerechnet.
-- **Umrechnungen** („pro Tag", „je Einwohner", „jeder siebte", „verdoppelt") sind einfache Rechnungen aus Zahlen des Posts. Ihre Grundlage steht im Satz des Titelblatts („Das ist der Schnitt aus 2 832 Verkehrstoten im Jahr 2025"), der Rechenweg im `fuss` von Blatt 2 („2 832 : 365 Tage = 7,76 am Tag."). Bei einer bloßen Differenz genügen beide Werte im Satz des Titelblatts. Auf ganze Zahlen gerundete Ergebnisse tragen „knapp", „rund", „gut" oder „etwa" und sind nie günstiger gerundet als gerechnet (7,76 ist „knapp 8", nicht „8"). Braucht die Rechnung eine Zahl von außen (Einwohner, Haushalte), stammt sie aus einer erlaubten Quelle und steht mit Wert im Post und in `quellen`.
-- **Sachlich:** keine Wertung, keine Übertreibung, kein „nur noch", „dramatisch", „explodiert", kein „Rekord" ohne Beleg aus der Reihe. „Jeden Tag" steht nur für einen Schnitt, den der Satz darunter als Schnitt benennt. Keine Ursache, die nicht in der Quelle steht.
+- **Umrechnungen** („pro Tag", „je Einwohner", „jeder siebte", „verdoppelt") sind einfache Rechnungen aus Zahlen des Posts. Ihre Grundlage steht im Satz des Titelblatts („2025 starben <em>2 832</em> Menschen auf deutschen Straßen."), der Rechenweg im `fuss` von Blatt 2 („2 832 : 365 Tage = 7,76 am Tag."). Bei einer bloßen Differenz genügen beide Werte im Satz des Titelblatts. Auf ganze Zahlen gerundete Ergebnisse tragen „knapp", „rund", „gut" oder „etwa" und sind nie günstiger gerundet als gerechnet (7,76 ist „knapp 8", nicht „8"). Braucht die Rechnung eine Zahl von außen (Einwohner, Haushalte), stammt sie aus einer erlaubten Quelle und steht mit Wert im Post und in `quellen`.
+- **Sachlich:** keine Wertung, keine Übertreibung, kein „nur noch", „dramatisch", „explodiert", kein „Rekord" ohne Beleg aus der Reihe. „Jeden Tag" steht nur für einen Schnitt, der als Schnitt erkennbar ist (Satz des Titelblatts oder `fuss` von Blatt 2). Keine Ursache, die nicht in der Quelle steht; zur erlaubten Einordnung siehe „Schreiben".
 - Titelblatt, Reel und Blatt 2 nennen dieselbe Zahl in derselben Rundung.
 
 ### Felder
@@ -120,11 +120,11 @@ Dafür gilt ohne Ausnahme:
      - `kicker`: das Thema, höchstens 30 Zeichen („Verkehrstote in Deutschland"), nie „Schaubild Nr. …".
      - `zahl`: die Kernzahl der Aussage, höchstens 9 Zeichen, eine Zeile („Knapp 8", „28,7 %", „1,15 Mio.").
      - `headline`: setzt die Zahl zur Aussage fort, höchstens 40 Zeichen und 6 Wörter, zwei Zeilen („Menschen sterben jeden Tag im Verkehr").
-     - `text`: genau ein Satz, höchstens 110 Zeichen. Er nennt die amtliche Zahl mit Jahr (in `<em>`) und die Grundlage der Aussage: „Das ist der Schnitt aus <em>2 832</em> Verkehrstoten im Jahr 2025 – drei Viertel weniger als 1991."
+     - `text`: genau ein Satz, höchstens 110 Zeichen. Er nennt die amtliche Zahl mit Jahr (in `<em>`) und die Grundlage der Aussage, in eigenen Worten und jedes Mal anders gebaut: „2025 starben <em>2 832</em> Menschen auf deutschen Straßen, viermal weniger als 1991." Nicht „Das ist der Schnitt aus …".
      - `figur`: die Reihe als `linie`, `jahre` nur Anfangs- und Endjahr, `achse` nur die Grundlinie, und genau zwei `marken`: Anfangs- und Endjahr mit `"gross": true` und dem Wert als `text` („11 300", „2 832"), die zweite zusätzlich mit `"akzent": true`.
   2. `diagramm`: die ganze Reihe mit Achse, Jahren und zwei bis drei Marken; `headline` sagt die Entwicklung, `text` ein Absatz (höchstens 160 Zeichen), `fuss` nennt, was genau gemessen wird.
   3. `balken` oder ein zweites `diagramm`: Rangliste, Vergleich oder zweite Reihe, nicht noch einmal die Reihe von Blatt 2.
-  4. `punkte`: drei Kennzahlen (`wert` höchstens 8 Zeichen, `name` höchstens 26, `zusatz` höchstens 31 Zeichen für eine Zeile und höchstens 60 für zwei), `fuss` ein Satz.
+  4. `punkte`: drei Kennzahlen, die sonst nirgends im Post stehen (keine Wiederholung von Titelblatt oder Blatt 2), `headline` mit einer eigenen Aussage statt „… in drei Zahlen" (`wert` höchstens 8 Zeichen, `name` höchstens 26, `zusatz` höchstens 31 Zeichen für eine Zeile und höchstens 60 für zwei), `fuss` ein Satz.
   5. `outro`, immer genau: `{ "typ": "outro", "headline": "Deutschland in Grafiken", "text": ["Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."] }`
 - **Mindestschrift:** Kein Text ist im Blatt kleiner als 30 px und im Reel kleiner als 40 px; das erledigt die Vorlage. Sie macht nichts kleiner: Was zu lang ist, läuft über oder entfällt, und `tools/pruefen.py` meldet es. Dann den Text kürzen. Längen: `kicker` der Blätter 2 bis 4 höchstens 44 Zeichen, `fuss` höchstens 52 Zeichen für eine Zeile und höchstens 100 für zwei.
 - **Achse:** Die Werteachse beginnt bei null. Nur wenn die Kurve sonst nicht zu lesen ist (Reihe fern der Null), `ymin` setzen. Dann trägt **jedes** Blatt mit dieser Achse, auch das Titelblatt, im `fuss` den Hinweis („Die Achse beginnt bei 35 Millionen.") und in `achse` die Grundlinie mit Beschriftung (`{ "wert": 35000, "text": "35 Mio." }`). Titelblatt und Reel zeichnen die Reihe möglichst ab null (im Reel über `reel.figur` mit eigenem `ymin`, `ymax` und `achse`); der Ausschnitt gehört auf Blatt 2. `ymax` liegt knapp über dem Höchstwert; den Platz für Marken schafft die Zeichnung selbst.
@@ -132,7 +132,40 @@ Dafür gilt ohne Ausnahme:
 - Pro Blatt höchstens eine Hervorhebung mit `<em>…</em>` (erscheint golden).
 - `caption`: zwei kurze Absätze mit dem Kern (der erste nennt die amtliche Zahl) und zuletzt genau die Frage `Welche Zahl sollen wir als Nächstes zeichnen?`, zusammen 200 bis 320 Zeichen, keine Emojis. Quellen und Hashtags hängt das Veröffentlichungsskript selbst an.
 - `hashtags`: genau 10, klein geschrieben, ohne `#`: immer `deutschland`, `statistik`, `datenvisualisierung`, `infografik`, `zahlen`, `wissen`, dazu vier zum Thema. Veröffentlicht werden nur 5 (Instagram erlaubt seit 18.12.2025 höchstens 5 je Beitrag): die ersten drei Themen-Tags, dazu `statistik` und `deutschland`. Die genauesten Themen-Tags deshalb zuerst, so wie Menschen danach suchen.
-- **Ton:** Präsens, kurze Hauptsätze, konkrete Zahlen, keine Wertung, keine Ausrufezeichen, keine Emojis, keine Ursachenbehauptung, die nicht in der Quelle steht („sinkt seit 1993" ja, „weil die Jugend …" nein).
+- **Ton:** kurze Hauptsätze, Zeitform nach dem Abschnitt „Schreiben", keine Wertung, keine Ausrufezeichen, keine Emojis, keine Ursachenbehauptung, die nicht in der Quelle steht („sinkt seit 1993" ja, „weil die Jugend …" nein).
+
+## Schreiben (seit 05.12.2026)
+
+Der Betreiber fand die Texte trocken, zu voll mit Zahlen, gleichförmig und holprig. Diese Regeln gelten für alle Texte eines Posts und gehen den Beispielsätzen in älteren Posts vor. Die Regeln für Zahlen und Quellen bleiben unberührt.
+
+**Weniger Zahlen**
+
+- Im Fließtext (`text`) eines Blatts stehen höchstens **zwei Zahlen**, Jahreszahlen nicht mitgezählt.
+- Den **genauen Wert** (etwa 238 063) gibt es im Text nur einmal: im Satz des Titelblatts. Sonst rund und greifbar: „knapp 240 000“, „viermal so viele“, „ein Drittel weniger“. Die Rundung folgt den Regeln oben (nie günstiger als gerechnet).
+- **Jede Aussage nur an einer Stelle.** Was das Titelblatt sagt, sagt Blatt 2 nicht noch einmal mit anderen Worten; Blatt 4 bringt drei neue Kennzahlen.
+- Genaue Werte, Rechenwege und Abgrenzungen stehen im `fuss` und im Diagramm, nicht im Text.
+
+**Nicht jedes Mal gleich**
+
+- Verboten sind die festen Wendungen „Das ist der Schnitt aus …“, „… in drei Zahlen“, „Was sich seit … tut“, „Das … in drei Zahlen“.
+- Vor dem Schreiben die `cover`-Texte und alle Überschriften der **letzten sieben Posts** in `posts/` lesen. Kein Satzbau davon wird wiederholt (gleicher Anfang, gleiche Reihenfolge „Wert – Vergleichsjahr“, gleiche Überschrift mit anderem Thema).
+- Die Aufmacherform wechselt: nicht dreimal hintereinander „pro Tag“, nicht dreimal hintereinander „mehr/weniger als 1991“.
+
+**Flüssige Sprache**
+
+- **Zeitform:** Vergangenes in der Vergangenheit („1991 starben …“, „2010 aß jeder …“), nur das Heute und Dauerhaftes im Präsens („Heute leben …“, „Seit 2021 steigt …“).
+- **Ein Gedanke pro Satz**, höchstens 15 Wörter. Subjekt sind Menschen oder Dinge, das Verb ist aktiv. Keine Wortketten aus der Amtssprache, wenn es ein Alltagswort gibt („Firmenpleiten“ statt „Unternehmensinsolvenzen“ im Text; der genaue Begriff steht im `fuss`).
+- **Vorlese-Probe:** Zahl und Überschrift des Titelblatts zusammen sind ein natürlicher Satz, den man so jemandem erzählen würde. Überschriften der Blätter 2 bis 4 sind Aussagen, keine Etiketten.
+
+**Einordnen, warum (erlaubt seit 05.12.2026)**
+
+- Auf Blatt 2 oder 3 darf **ein** Satz sagen, warum sich eine Zahl ändert, wenn die Behörde, von der die Zahl stammt, den Grund selbst nennt (Pressemitteilung, Statistischer Bericht, Themenseite). Der Satz nennt die Behörde („Laut Destatis lag das vor allem an …“), die Fundstelle steht in `quellen`.
+- Nicht erlaubt: Gründe aus Zeitungen, Verbänden ohne amtliche Zahl oder eigenem Wissen, Wertungen, Prognosen. Findet sich kein Grund bei der Behörde, bleibt es bei der Entwicklung.
+
+**Vorher und nachher (Blatt 2, Verkehrstote)**
+
+- Vorher: „1991 sterben 11 300 Menschen im Straßenverkehr. Am wenigsten sind es 2021 mit 2 562. Seit 2022 liegt die Zahl zwischen 2 770 und 2 839.“
+- Nachher: „1991 starben viermal so viele Menschen auf deutschen Straßen. Seit 2022 ändert sich die Zahl kaum.“ Die genauen Werte stehen im Diagramm und im `fuss`.
 
 ## Durchsicht
 
@@ -148,7 +181,8 @@ Ein Blatt, das nur den dunklen Grund zeigt, bedeutet einen Fehler im Post (meist
    Story: Im Bild `story.jpg` steht „Neu im Profil" vollständig über der roten Linie und überdeckt nichts.
 7. Jede Zahl auf den Blättern, im Reel und in der Bildunterschrift stimmt mit der Reihe überein; Zahlen widersprechen sich nicht. Die Aussage des Titelblatts und die Frage des Reels sind nachgerechnet, ihre Grundlage steht im Satz des Titelblatts, und sie sind nicht schärfer als die Zahlen.
 8. Rechtschreibung, Umlaute, Gedankenstriche (–) stimmen.
-9. Wer nur die Überschriften liest, versteht die Aussage. Kein Kleintext ist abgeschnitten: Fußzeilen, Zusätze und Quellen stehen vollständig da.
+9. Die Regeln aus „Schreiben“ sind eingehalten: höchstens zwei Zahlen je Fließtext, keine verbotene Wendung, kein Satzbau aus den letzten sieben Posts, richtige Zeitform, Vorlese-Probe bestanden, eine Einordnung nur mit Fundstelle der Behörde.
+10. Wer nur die Überschriften liest, versteht die Aussage. Kein Kleintext ist abgeschnitten: Fußzeilen, Zusätze und Quellen stehen vollständig da.
 
 Nach drei Runden ohne sauberes Ergebnis das betroffene Blatt einfacher aufbauen statt weiter zu flicken.
 
