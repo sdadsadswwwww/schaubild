@@ -1,0 +1,412 @@
+{
+ "nr": "035",
+ "titel": "Ehescheidungen seit 1950",
+ "reel": {
+  "frage": "Wie viele Ehen werden jeden Tag geschieden?",
+  "unter": "Ehen am Tag",
+  "lauf": {
+   "was": "Ehescheidungen im Jahr"
+  },
+  "stimmung": "ernst"
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Ehescheidungen in Deutschland",
+   "zahl": "Rund 356",
+   "headline": "Ehen werden jeden Tag geschieden",
+   "text": [
+    "Das ist der Schnitt aus <em>130 053</em> Scheidungen im Jahr 2025 – 39 Prozent weniger als 2003."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 225000,
+    "reihen": [
+     {
+      "von": 1950,
+      "werte": [
+       134600,
+       102119,
+       90255,
+       84846,
+       78884,
+       74013,
+       69450,
+       69650,
+       71217,
+       73121,
+       73418,
+       75394,
+       74421,
+       75489,
+       83196,
+       85304,
+       86693,
+       91158,
+       93985,
+       101200,
+       103927,
+       111275,
+       121380,
+       128708,
+       140199,
+       148461,
+       153061,
+       117795,
+       75758,
+       124225,
+       141016,
+       158087,
+       168348,
+       170941,
+       181064,
+       179364,
+       174882,
+       180490,
+       178109,
+       176691,
+       154786,
+       136317,
+       135010,
+       156425,
+       166052,
+       169425,
+       175550,
+       187802,
+       192416,
+       190590,
+       194408,
+       197498,
+       204214,
+       213975,
+       213691,
+       201693,
+       190928,
+       187072,
+       191948,
+       185817,
+       187027,
+       187640,
+       179147,
+       169833,
+       166199,
+       163335,
+       162397,
+       153501,
+       148066,
+       149010,
+       143801,
+       142751,
+       137353,
+       129008,
+       129337,
+       130053
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1950,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1950,
+      "text": "134 600",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "130 053",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Ehescheidungen · 1950 bis 2025",
+   "headline": "39 Prozent weniger als 2003",
+   "text": [
+    "2003 werden 213 975 Ehen geschieden, so viele wie nie seit 1950. 2025 sind es <em>130 053</em>, 716 mehr als 2024."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 225000,
+    "reihen": [
+     {
+      "von": 1950,
+      "werte": [
+       134600,
+       102119,
+       90255,
+       84846,
+       78884,
+       74013,
+       69450,
+       69650,
+       71217,
+       73121,
+       73418,
+       75394,
+       74421,
+       75489,
+       83196,
+       85304,
+       86693,
+       91158,
+       93985,
+       101200,
+       103927,
+       111275,
+       121380,
+       128708,
+       140199,
+       148461,
+       153061,
+       117795,
+       75758,
+       124225,
+       141016,
+       158087,
+       168348,
+       170941,
+       181064,
+       179364,
+       174882,
+       180490,
+       178109,
+       176691,
+       154786,
+       136317,
+       135010,
+       156425,
+       166052,
+       169425,
+       175550,
+       187802,
+       192416,
+       190590,
+       194408,
+       197498,
+       204214,
+       213975,
+       213691,
+       201693,
+       190928,
+       187072,
+       191948,
+       185817,
+       187027,
+       187640,
+       179147,
+       169833,
+       166199,
+       163335,
+       162397,
+       153501,
+       148066,
+       149010,
+       143801,
+       142751,
+       137353,
+       129008,
+       129337,
+       130053
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1950,
+     1970,
+     1990,
+     2010,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 100000,
+      "text": "100 000"
+     },
+     {
+      "wert": 200000,
+      "text": "200 000"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2003,
+      "text": "2003: 213 975",
+      "anker": "end"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 130 053",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Gerichtliche Ehescheidungen. 130 053 : 365 Tage = 356,3 am Tag."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Scheidungsziffer · 1990 bis 2025",
+   "headline": "Rechnerisch 28 von 100 Ehen",
+   "text": [
+    "Bleibt es beim Scheidungsverhalten von 2025, werden <em>284 von 1 000</em> Ehen geschieden. 2004 sind es 425."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 450,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       273.8,
+       240.1,
+       239.3,
+       278.4,
+       299.0,
+       308.6,
+       323.8,
+       350.4,
+       362.5,
+       362.1,
+       373.1,
+       383.6,
+       401.2,
+       424.1,
+       424.9,
+       403.7,
+       384.9,
+       379.4,
+       391.0,
+       380.9,
+       389.0,
+       391.0,
+       374.9,
+       357.1,
+       353.6,
+       347.1,
+       346.3,
+       328.6,
+       318.5,
+       320.4,
+       308.3,
+       309.0,
+       292.5,
+       277.0,
+       280.0,
+       284.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2000,
+     2010,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 200,
+      "text": "200"
+     },
+     {
+      "wert": 400,
+      "text": "400"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2004,
+      "text": "2004: 425",
+      "anker": "middle"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 284",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Zusammengefasste Scheidungsziffer je 1 000 Ehen, Ehedauer bis 25 Jahre."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Die Scheidungen 2025 in drei Zahlen",
+   "headline": "Was sich seit 2003 tut",
+   "punkte": [
+    {
+     "wert": "−39,2 %",
+     "name": "weniger als 2003",
+     "zusatz": "2003: 213 975 · 2025: 130 053"
+    },
+    {
+     "wert": "113 400",
+     "name": "betroffene Kinder",
+     "zusatz": "minderjährige Kinder, gerundet"
+    },
+    {
+     "wert": "+716",
+     "name": "mehr als 2024",
+     "zusatz": "2024: 129 337 Scheidungen"
+    }
+   ],
+   "fuss": "Weniger Scheidungen als 2025 gab es seit 1980 nur 2023 und 2024."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Statistischer Bericht Ehescheidungen, Eheschließungen, Geborene und Gestorbene – Zeitreihen 1841 bis 2025, Statistiken 12611 und 12631, Tabelle 126xx-b01, Stand 3.9.2026",
+  "Destatis: Pressemitteilung Nr. 220 vom 26. Juni 2026, Ehescheidungen 2025",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "130 053 Ehen werden 2025 in Deutschland geschieden, im Schnitt rund 356 am Tag. Das sind 716 mehr als 2024.",
+  "2003 waren es 213 975, so viele wie nie seit 1950. Seitdem ist die Zahl um 39 Prozent gesunken.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "deutschland",
+  "statistik",
+  "scheidung",
+  "ehe",
+  "familie",
+  "ehescheidung",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

@@ -15,7 +15,7 @@
   { "thema": "Jahresmitteltemperatur", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst", "post": "016-temperatur" },
   { "thema": "Staatsschulden", "bereich": "Finanzen", "quelle": "Destatis 71321 / Bundesbank", "post": "012-staatsschulden" },
   { "thema": "Fluggäste", "bereich": "Verkehr", "quelle": "Destatis 46421", "post": "034-fluggaeste", "anlass": "19.12.2026: fester Tag aus dem Ideen-Pool" },
-  { "thema": "Ehescheidungen", "bereich": "Bevölkerung", "quelle": "Destatis 12631" },
+  { "thema": "Ehescheidungen", "bereich": "Bevölkerung", "quelle": "Destatis 12631", "post": "035-scheidungen" },
   { "thema": "Übernachtungen im Tourismus", "bereich": "Wirtschaft", "quelle": "Destatis 45412", "post": "026-uebernachtungen" },
   { "thema": "Neu zugelassene Elektroautos", "bereich": "Verkehr", "quelle": "Kraftfahrt-Bundesamt, Neuzulassungen", "post": "023-elektroautos" },
   { "thema": "Primärenergieverbrauch", "bereich": "Energie", "quelle": "AG Energiebilanzen", "post": "014-energieverbrauch" },
