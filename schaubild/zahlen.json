@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-05T06:34",
+  "stand": "2026-12-06T06:35",
   "konto": {
     "follower": 5,
-    "beitraege": 41
+    "beitraege": 43
   },
   "medien": [
     {
@@ -305,8 +305,8 @@
       "post": "020-krankenhausbetten",
       "art": "reel",
       "datum": "2026-12-03",
-      "likes": 0,
-      "kommentare": 0,
+      "likes": 1,
+      "kommentare": 1,
       "fehler": "(#10) Application does not have permission for this action"
     },
     {
@@ -329,6 +329,22 @@
       "post": "021-exporte",
       "art": "carousel",
       "datum": "2026-12-04",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "022-alleinlebende",
+      "art": "reel",
+      "datum": "2026-12-05",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "022-alleinlebende",
+      "art": "carousel",
+      "datum": "2026-12-05",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
