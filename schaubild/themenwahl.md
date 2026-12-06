@@ -31,12 +31,11 @@ Stand 06.12.2026 04:21. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook 
 Ist die Reihe abgearbeitet, gilt wieder die Themenliste.
 <!-- ideen-pool ende -->
 
-Stand: 29.11.2026 (Wochenbericht)
+Stand: 06.12.2026 (Wochenbericht)
 
 Noch keine belastbaren Hinweise für die Themenwahl.
 
-- Grundlage: 15 Themen (001 bis 015), 15 Reels und 14 Karussells, 5 Follower (wie am 22.11.2026). Reichweite, gespeichert und geteilt fehlen weiter.
-- Likes je Beitrag 0 bis 4. Ältere Beiträge haben nachträglich Likes bekommen, die seit 011 (24.11.2026) je 0 bis 1; das hängt eher am Alter der Beiträge und an der geringen Ausspielung als am Thema.
-- Das neue Titelblatt (Aussage mit Alltagsanker, ab 010) lässt sich ohne Reichweite nicht beurteilen.
-- Themen mit festem Tag: noch keines erschienen; das erste ist 19.12.2026 (Fluggäste), Vergleich aktuell gegen zeitlos danach.
+- Grundlage: 22 Themen (001 bis 022), 5 Follower (unverändert seit 22.11.2026). Reichweite, gespeichert und geteilt fehlen weiter („Application does not have permission“); verfügbar sind nur Likes und Kommentare.
+- Likes 016 bis 022 (14 Beiträge): 2 Likes und 1 Kommentar insgesamt (018 Insolvenzen und 020 Klinikbetten je 1 Like beim Reel, 020 dazu 1 Kommentar). Zu wenig, um Themen oder Aufmacher zu vergleichen.
+- Themen mit festem Tag: noch keines erschienen; das erste ist 19.12.2026 (Fluggäste), danach 30.12.2026 (Sonnenscheindauer); Vergleich aktuell gegen zeitlos danach.
 - Bis auf Weiteres: Reihenfolge aus dem Ideen-Pool, danach die Themenliste; Bereiche mischen, neue amtliche Zahlen auf ihren Tag legen, unter gleichwertigen Themen das mit Alltagsbezug wählen.
