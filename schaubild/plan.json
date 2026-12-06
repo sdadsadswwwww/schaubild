@@ -38,6 +38,7 @@
     { "datum": "2026-12-17", "post": "036-aerzte", "freigabe": true, "erstellt": "2026-12-06T05:47" },
     { "datum": "2026-12-18", "post": "037-kino", "freigabe": true, "erstellt": "2026-12-06T05:54" },
     { "datum": "2026-12-19", "post": "034-fluggaeste", "freigabe": true, "erstellt": "2026-12-05T05:53" },
-    { "datum": "2026-12-20", "post": "035-scheidungen", "freigabe": true, "erstellt": "2026-12-05T05:54" }
+    { "datum": "2026-12-20", "post": "035-scheidungen", "freigabe": true, "erstellt": "2026-12-05T05:54" },
+    { "datum": "2026-12-21", "post": "038-auslandsgaeste", "freigabe": true, "erstellt": "2026-12-06T05:57" }
   ]
 }

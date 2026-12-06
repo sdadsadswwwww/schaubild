@@ -1,0 +1,294 @@
+{
+ "nr": "038",
+ "titel": "Auslandsgäste seit 1991",
+ "reel": {
+  "frage": "Um wie viel stieg die Zahl der Auslandsgäste?",
+  "unter": "mehr als 1991",
+  "lauf": {
+   "was": "Ankünfte aus dem Ausland",
+   "teiler": 1000000,
+   "stellen": 1,
+   "nach": "Mio."
+  },
+  "figur": {
+   "ymin": 0,
+   "ymax": 41000000,
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 20000000,
+     "text": ""
+    },
+    {
+     "wert": 40000000,
+     "text": ""
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Gäste aus dem Ausland",
+   "zahl": "21,5 Mio.",
+   "headline": "mehr Auslandsgäste als 1991",
+   "text": [
+    "2025 zählten die Unterkünfte <em>37,1 Mio.</em> Ankünfte aus dem Ausland, 1991 waren es 15,6 Mio."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 41000000,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       15647617,
+       15913214,
+       14347703,
+       14493812,
+       14836203,
+       15194117,
+       15825371,
+       16498127,
+       17102995,
+       18938847,
+       17945317,
+       17893501,
+       18381538,
+       20136979,
+       21500067,
+       23569145,
+       24393108,
+       24857752,
+       24125057,
+       26764892,
+       28264456,
+       30299258,
+       31407471,
+       32859540,
+       34831012,
+       35404924,
+       37307331,
+       38747698,
+       39441607,
+       12410850,
+       11652076,
+       28382919,
+       34711761,
+       37419799,
+       37134349
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "15,6 Mio.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "37,1 Mio.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Ankünfte aus dem Ausland · 1991 bis 2025",
+   "headline": "2019 kamen so viele wie nie",
+   "text": [
+    "2020 und 2021 kam weniger als ein Drittel davon. 2025 lag die Zahl <em>knapp unter 2024</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 41000000,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       15647617,
+       15913214,
+       14347703,
+       14493812,
+       14836203,
+       15194117,
+       15825371,
+       16498127,
+       17102995,
+       18938847,
+       17945317,
+       17893501,
+       18381538,
+       20136979,
+       21500067,
+       23569145,
+       24393108,
+       24857752,
+       24125057,
+       26764892,
+       28264456,
+       30299258,
+       31407471,
+       32859540,
+       34831012,
+       35404924,
+       37307331,
+       38747698,
+       39441607,
+       12410850,
+       11652076,
+       28382919,
+       34711761,
+       37419799,
+       37134349
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 20000000,
+      "text": "20 Mio."
+     },
+     {
+      "wert": 40000000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2019,
+      "text": "2019: 39,4 Mio.",
+      "anker": "end"
+     },
+     {
+      "jahr": 2021,
+      "text": "2021: 11,7 Mio.",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Ankünfte in Hotels, Ferienunterkünften und auf Campingplätzen; ein Gast kann mehrfach zählen."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Ankünfte 2025 nach Herkunftsland",
+   "headline": "Die meisten aus den Niederlanden",
+   "text": [
+    "Knapp jeder siebte Gast aus dem Ausland kam aus den <em>Niederlanden</em>."
+   ],
+   "balken": [
+    {
+     "wert": 5200894,
+     "anzeige": "5,2 Mio.",
+     "name": "Niederlande",
+     "akzent": true
+    },
+    {
+     "wert": 3201964,
+     "anzeige": "3,2 Mio.",
+     "name": "Schweiz",
+     "akzent": false
+    },
+    {
+     "wert": 3149603,
+     "anzeige": "3,1 Mio.",
+     "name": "USA",
+     "akzent": false
+    },
+    {
+     "wert": 2140838,
+     "anzeige": "2,1 Mio.",
+     "name": "Österreich",
+     "akzent": false
+    }
+   ],
+   "fuss": "Nach Wohnsitz der Gäste, vorläufige Werte."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Gäste aus dem Ausland 2025",
+   "headline": "Im Schnitt gut zwei Nächte",
+   "punkte": [
+    {
+     "wert": "2,2",
+     "name": "Nächte bleibt ein Gast",
+     "zusatz": "Übernachtungen je Ankunft"
+    },
+    {
+     "wert": "−5,8 %",
+     "name": "weniger als 2019",
+     "zusatz": "Rekordjahr vor Corona"
+    },
+    {
+     "wert": "3,4 Mio.",
+     "name": "Ankünfte aus Asien",
+     "zusatz": "3,0 % mehr als 2024, vorläufig"
+    }
+   ],
+   "fuss": "83,1 Mio. Übernachtungen geteilt durch 37,1 Mio. Ankünfte."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Ankünfte und Übernachtungen in Beherbergungsbetrieben für Touristen, Gäste aus dem Ausland, Hotels, Ferienunterkünfte und Campingplätze, Deutschland (tour_occ_arnat, tour_occ_ninat), Stand 12.10.2026",
+  "Statistisches Bundesamt (Destatis): Statistischer Bericht Monatserhebung im Tourismus Dezember 2025, Statistik 45412, Tabelle 45412-01, vorläufige Jahresergebnisse",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "2025 zählten die Unterkünfte in Deutschland 37,1 Millionen Ankünfte von Gästen aus dem Ausland, 21,5 Millionen mehr als 1991.",
+  "Den Höchststand gab es 2019 mit 39,4 Millionen. Die meisten Gäste kamen aus den Niederlanden.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "deutschland",
+  "statistik",
+  "tourismus",
+  "reisen",
+  "urlaub",
+  "gäste",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

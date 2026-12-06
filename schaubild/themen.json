@@ -59,7 +59,7 @@
   { "thema": "Promotionen", "bereich": "Bildung", "quelle": "Destatis 21352" },
   { "thema": "Kinobesuche", "bereich": "Kultur", "quelle": "Filmförderungsanstalt", "post": "037-kino" },
   { "thema": "Bibliotheksausleihen", "bereich": "Kultur", "quelle": "Deutsche Bibliotheksstatistik" },
-  { "thema": "Gästeankünfte aus dem Ausland", "bereich": "Wirtschaft", "quelle": "Destatis 45412" },
+  { "thema": "Gästeankünfte aus dem Ausland", "bereich": "Wirtschaft", "quelle": "Destatis 45412", "post": "038-auslandsgaeste" },
   { "thema": "Unternehmensgründungen", "bereich": "Wirtschaft", "quelle": "Destatis 52311" },
   { "thema": "Paketsendungen", "bereich": "Wirtschaft", "quelle": "Bundesnetzagentur" },
   { "thema": "Bargeldumlauf", "bereich": "Finanzen", "quelle": "Deutsche Bundesbank" },
