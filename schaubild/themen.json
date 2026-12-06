@@ -51,7 +51,7 @@
   { "thema": "Güterverkehr auf der Schiene", "bereich": "Verkehr", "quelle": "Destatis 46131" },
   { "thema": "Fahrraddiebstähle", "bereich": "Verkehr", "quelle": "Bundeskriminalamt, Polizeiliche Kriminalstatistik" },
   { "thema": "Verkaufte Neuwagen nach Antrieb", "bereich": "Verkehr", "quelle": "Kraftfahrt-Bundesamt, Neuzulassungen" },
-  { "thema": "Ärztinnen und Ärzte je Einwohner", "bereich": "Gesundheit", "quelle": "Destatis 23621" },
+  { "thema": "Ärztinnen und Ärzte je Einwohner", "bereich": "Gesundheit", "quelle": "Destatis 23621", "post": "036-aerzte" },
   { "thema": "Pflegebedürftige", "bereich": "Gesundheit", "quelle": "Destatis 22421" },
   { "thema": "Organspenden", "bereich": "Gesundheit", "quelle": "Deutsche Stiftung Organtransplantation" },
   { "thema": "Schulabgänger ohne Abschluss", "bereich": "Bildung", "quelle": "Destatis 21111" },

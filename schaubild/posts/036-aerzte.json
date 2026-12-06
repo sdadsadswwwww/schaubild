@@ -1,0 +1,375 @@
+{
+ "nr": "036",
+ "titel": "Ärztedichte seit 1991",
+ "reel": {
+  "frage": "Wie viele Ärzte kommen auf 1 000 Menschen?",
+  "unter": "Ärzte je 1 000",
+  "lauf": {
+   "was": "Ärzte je 100 000 Einwohner",
+   "stellen": 0
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Ärztedichte in Deutschland",
+   "zahl": "Knapp 5",
+   "headline": "Ärzte kommen auf 1 000 Menschen",
+   "text": [
+    "2024 praktizierten <em>397 042</em> Ärztinnen und Ärzte, das sind 475 je 100 000 Einwohner."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 500,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       275.51,
+       282.64,
+       291.55,
+       298.88,
+       305.42,
+       310.05,
+       311.64,
+       316.21,
+       319.61,
+       324.61,
+       329.27,
+       332.12,
+       335.19,
+       337.44,
+       339.53,
+       343.67,
+       348.63,
+       354.06,
+       361.89,
+       374.81,
+       387.7,
+       394.64,
+       403.5,
+       410.82,
+       413.93,
+       418.65,
+       424.88,
+       431.09,
+       439.39,
+       446.79,
+       452.97,
+       458.35,
+       466.27,
+       475.4
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2024
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "276",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2024,
+      "text": "475",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Ärzte je 100 000 Einwohner · 1991 bis 2024",
+   "headline": "Gut 70 Prozent mehr als 1991",
+   "text": [
+    "1991 kamen 276 Ärztinnen und Ärzte auf 100 000 Einwohner. Seitdem stieg der Wert <em>in jedem Jahr</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 500,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       275.51,
+       282.64,
+       291.55,
+       298.88,
+       305.42,
+       310.05,
+       311.64,
+       316.21,
+       319.61,
+       324.61,
+       329.27,
+       332.12,
+       335.19,
+       337.44,
+       339.53,
+       343.67,
+       348.63,
+       354.06,
+       361.89,
+       374.81,
+       387.7,
+       394.64,
+       403.5,
+       410.82,
+       413.93,
+       418.65,
+       424.88,
+       431.09,
+       439.39,
+       446.79,
+       452.97,
+       458.35,
+       466.27,
+       475.4
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2020,
+     2024
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 200,
+      "text": "200"
+     },
+     {
+      "wert": 400,
+      "text": "400"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "1991: 276",
+      "anker": "start"
+     },
+     {
+      "jahr": 2024,
+      "text": "2024: 475",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Praktizierende Ärzte je 100 000 Einwohner. 475,4 : 100 = 4,75 je 1 000."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Ärztinnen und Ärzte · 1991 bis 2024",
+   "headline": "Ärztinnen fast gleichauf",
+   "text": [
+    "1991 war knapp ein Drittel der Ärzteschaft weiblich. 2024 lagen die Männer mit <em>412</em> Personen vorn."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 210000,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       71716,
+       75050,
+       79685,
+       83309,
+       86235,
+       88529,
+       89197,
+       91433,
+       93370,
+       96102,
+       98891,
+       101144,
+       103056,
+       105101,
+       107271,
+       110735,
+       114358,
+       118508,
+       123138,
+       128919,
+       134579,
+       139239,
+       145334,
+       150421,
+       154568,
+       159433,
+       163810,
+       168169,
+       173703,
+       178566,
+       182346,
+       186415,
+       191969,
+       198315
+      ],
+      "akzent": true,
+      "name": "Ärztinnen",
+      "nameBei": {
+       "jahr": 2016,
+       "dy": 60
+      }
+     },
+     {
+      "von": 1991,
+      "werte": [
+       148729,
+       152831,
+       156923,
+       160096,
+       163223,
+       165445,
+       166458,
+       168008,
+       169030,
+       170767,
+       172266,
+       172817,
+       173587,
+       173343,
+       172741,
+       172367,
+       172445,
+       172215,
+       173262,
+       174726,
+       176644,
+       178151,
+       180073,
+       182274,
+       183561,
+       185322,
+       187385,
+       189232,
+       191397,
+       192990,
+       194506,
+       194834,
+       196374,
+       198727
+      ],
+      "name": "Ärzte",
+      "nameBei": {
+       "jahr": 2004,
+       "dy": -30
+      }
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2020,
+     2024
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 100000,
+      "text": "100 000"
+     },
+     {
+      "wert": 200000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "71 716",
+      "anker": "start",
+      "seite": "unten"
+     },
+     {
+      "reihe": 1,
+      "jahr": 1991,
+      "text": "148 729",
+      "anker": "start"
+     }
+    ]
+   },
+   "fuss": "Praktizierende Ärztinnen und Ärzte. 2024: 198 315 Frauen und 198 727 Männer."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Weitere Gesundheitsberufe 2024",
+   "headline": "Physiotherapie legt stark zu",
+   "punkte": [
+    {
+     "wert": "245",
+     "name": "Physiotherapeuten",
+     "zusatz": "je 100 000 Einwohner, 2000: 95"
+    },
+    {
+     "wert": "86",
+     "name": "Zahnärztinnen und -ärzte",
+     "zusatz": "je 100 000 Einwohner, 1992: 66"
+    },
+    {
+     "wert": "34",
+     "name": "Hebammen",
+     "zusatz": "je 100 000 Einwohner, 2000: 21"
+    }
+   ],
+   "fuss": "Alle Werte zählen praktizierende Fachkräfte je 100 000 Einwohner."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Beschäftigte im Gesundheitswesen, praktizierende Ärzte, Zahnärzte, Hebammen und Physiotherapeuten, Anzahl und je 100 000 Einwohner, Deutschland (hlth_rs_prs2), Stand 13.7.2026",
+  "Eurostat: Ärzte nach Geschlecht und Alter, praktizierende Ärzte, Deutschland (hlth_rs_phys), Stand 13.7.2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "2024 praktizierten in Deutschland 397 042 Ärztinnen und Ärzte. Auf 1 000 Einwohner kommen damit knapp 5, 1991 waren es knapp 3.",
+  "Die Ärztedichte stieg seit 1991 in jedem Jahr. Ärztinnen und Ärzte sind heute fast gleich viele.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "deutschland",
+  "statistik",
+  "ärzte",
+  "gesundheit",
+  "gesundheitswesen",
+  "arzt",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
