@@ -1,0 +1,294 @@
+{
+ "nr": "037",
+ "titel": "Kinotickets seit 1991",
+ "reel": {
+  "frage": "Wie viele Kinotickets löst jeder im Schnitt?",
+  "unter": "Tickets pro Kopf",
+  "lauf": {
+   "was": "Kinotickets im Jahr",
+   "stellen": 1,
+   "nach": "Mio."
+  },
+  "figur": {
+   "marken": [
+    {
+     "jahr": 1991,
+     "text": "120,0",
+     "anker": "start"
+    },
+    {
+     "jahr": 2025,
+     "text": "91,9",
+     "anker": "end"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Kino in Deutschland",
+   "zahl": "1,1",
+   "headline": "Kinotickets pro Kopf im Jahr",
+   "text": [
+    "Bei 83,5 Mio. Einwohnern verkauften die Kinos 2025 <em>91,9 Mio.</em> Tickets."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 185,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       120.0,
+       105.9,
+       130.5,
+       132.8,
+       124.5,
+       132.9,
+       143.1,
+       148.9,
+       149.0,
+       152.5,
+       177.9,
+       163.9,
+       149.0,
+       156.7,
+       127.3,
+       136.7,
+       125.4,
+       129.4,
+       146.3,
+       126.6,
+       129.6,
+       135.1,
+       129.7,
+       121.7,
+       139.2,
+       121.1,
+       122.3,
+       105.4,
+       118.6,
+       38.1,
+       42.1,
+       78.0,
+       95.7,
+       90.1,
+       91.9
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "120,0 Mio.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "91,9 Mio.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Verkaufte Kinotickets · 1991 bis 2025",
+   "headline": "Gut halb so viele wie 2001",
+   "text": [
+    "2001 verkauften die Kinos so viele Tickets wie nie seit 1991. 2020 brach die Zahl um <em>gut zwei Drittel</em> ein."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 185,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       120.0,
+       105.9,
+       130.5,
+       132.8,
+       124.5,
+       132.9,
+       143.1,
+       148.9,
+       149.0,
+       152.5,
+       177.9,
+       163.9,
+       149.0,
+       156.7,
+       127.3,
+       136.7,
+       125.4,
+       129.4,
+       146.3,
+       126.6,
+       129.6,
+       135.1,
+       129.7,
+       121.7,
+       139.2,
+       121.1,
+       122.3,
+       105.4,
+       118.6,
+       38.1,
+       42.1,
+       78.0,
+       95.7,
+       90.1,
+       91.9
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 50,
+      "text": "50 Mio."
+     },
+     {
+      "wert": 100,
+      "text": "100 Mio."
+     },
+     {
+      "wert": 150,
+      "text": "150 Mio."
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2001,
+      "text": "2001: 177,9 Mio.",
+      "anker": "middle"
+     },
+     {
+      "jahr": 2020,
+      "text": "2020: 38,1 Mio.",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Verkaufte Kinotickets. 91,9 Mio. : 83,5 Mio. Einwohner = 1,1 je Kopf."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Kinotickets je Einwohner 2025 nach Ländern",
+   "headline": "Berlin geht am meisten ins Kino",
+   "text": [
+    "In Berlin kamen auf jeden Einwohner rechnerisch <em>2,2 Tickets</em>."
+   ],
+   "balken": [
+    {
+     "wert": 2.182,
+     "anzeige": "2,2",
+     "name": "Berlin",
+     "akzent": true
+    },
+    {
+     "wert": 1.752,
+     "anzeige": "1,8",
+     "name": "Hamburg",
+     "akzent": false
+    },
+    {
+     "wert": 1.101,
+     "anzeige": "1,1",
+     "name": "Deutschland",
+     "akzent": false
+    },
+    {
+     "wert": 0.753,
+     "anzeige": "0,8",
+     "name": "Saarland",
+     "akzent": false
+    }
+   ],
+   "fuss": "Tickets je Einwohner, gerechnet aus FFA-Zahlen."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Das Kinojahr 2025",
+   "headline": "Ein Ticket kostet rund 10 Euro",
+   "punkte": [
+    {
+     "wert": "10,05",
+     "name": "Euro Eintritt im Schnitt",
+     "zusatz": "2024: 9,64 Euro"
+    },
+    {
+     "wert": "27,4 %",
+     "name": "für deutsche Filme",
+     "zusatz": "Anteil an allen Tickets, 2024: 20,6 %"
+    },
+    {
+     "wert": "4 757",
+     "name": "Kinosäle",
+     "zusatz": "ohne Autokinos und Open Airs"
+    }
+   ],
+   "fuss": "Eintritt brutto, deutsche Filme einschließlich Koproduktionen."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Filmförderungsanstalt (FFA): Kino- und Filmergebnisse 2025 sowie Kinoergebnisse 2000 bis 2020, Stand 2026",
+  "FFA: Kinoergebnisse nach Bundesländern 2025 (Tickets 91 938 547, Einwohner 83 497 147 nach Destatis)",
+  "FFA: Leinwände, Besucher, Umsatz und Eintrittspreise 1967 bis 2000",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "2025 verkauften die Kinos in Deutschland 91,9 Millionen Tickets. Auf jeden Einwohner kommen damit rechnerisch 1,1 Kinobesuche im Jahr.",
+  "2001 waren es 177,9 Millionen, so viele wie nie seit 1991. In Berlin geht man am häufigsten ins Kino.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "deutschland",
+  "statistik",
+  "kino",
+  "film",
+  "kinotickets",
+  "kultur",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
