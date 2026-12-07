@@ -1,0 +1,372 @@
+{
+ "nr": "040",
+ "titel": "Verdienste seit 1991",
+ "reel": {
+  "frage": "Was bringt ein Vollzeitjob im Monat brutto?",
+  "unter": "brutto im Monat",
+  "lauf": {
+   "was": "Euro brutto im Monat",
+   "teiler": 1,
+   "stellen": 0
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Verdienste in Deutschland",
+   "zahl": "4 851 €",
+   "headline": "brutto bringt ein Vollzeitjob im Monat",
+   "text": [
+    "Im Schnitt verdienten Vollzeitbeschäftigte 2025 <em>4 851 Euro</em> im Monat, ohne Sonderzahlungen."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 5000,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       1832,
+       2003,
+       2103,
+       2185,
+       2281,
+       2344,
+       2389,
+       2447,
+       2518,
+       2551,
+       2617,
+       2701,
+       2783,
+       2846,
+       2901,
+       2950,
+       3023,
+       3103,
+       3141,
+       3227,
+       3311,
+       3391,
+       3449,
+       3527,
+       3612,
+       3703,
+       3771,
+       3880,
+       3994,
+       3975,
+       4100,
+       4234,
+       4468,
+       4691,
+       4851
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "1 832 €",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "4 851 €",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Bruttomonatsverdienst · 1991 bis 2025",
+   "headline": "Nur 2020 gab es weniger",
+   "text": [
+    "1991 waren es 1 832 Euro. Seit 2020 kamen <em>gut 20 Prozent</em> dazu."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 5000,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       1832,
+       2003,
+       2103,
+       2185,
+       2281,
+       2344,
+       2389,
+       2447,
+       2518,
+       2551,
+       2617,
+       2701,
+       2783,
+       2846,
+       2901,
+       2950,
+       3023,
+       3103,
+       3141,
+       3227,
+       3311,
+       3391,
+       3449,
+       3527,
+       3612,
+       3703,
+       3771,
+       3880,
+       3994,
+       3975,
+       4100,
+       4234,
+       4468,
+       4691,
+       4851
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 2000,
+      "text": "2 000 €"
+     },
+     {
+      "wert": 4000,
+      "text": "4 000 €"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2020,
+      "text": "2020: 3 975 €",
+      "anker": "end",
+      "seite": "unten"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 4 851 €",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Vollzeit, ohne Sonderzahlungen. Bruch in der Reihe zwischen 2021 und 2022."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Verdienste und Preise · 1996 bis 2025",
+   "headline": "Lohn wächst schneller als Preise",
+   "text": [
+    "Seit 1996 haben sich die Verdienste <em>gut verdoppelt</em>. Die Preise stiegen um knapp drei Viertel."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 215,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       100.0,
+       101.9,
+       104.4,
+       107.4,
+       108.8,
+       111.6,
+       115.2,
+       118.7,
+       121.4,
+       123.8,
+       125.9,
+       129.0,
+       132.4,
+       134.0,
+       137.7,
+       141.3,
+       144.7,
+       147.1,
+       150.5,
+       154.1,
+       158.0,
+       160.9,
+       165.5,
+       170.4,
+       169.6,
+       174.9,
+       180.6,
+       190.6,
+       200.1,
+       207.0
+      ],
+      "akzent": true,
+      "name": "Verdienst",
+      "nameBei": {
+       "jahr": 2008,
+       "dy": -30
+      }
+     },
+     {
+      "von": 1996,
+      "werte": [
+       100.0,
+       101.6,
+       102.1,
+       102.8,
+       104.2,
+       106.2,
+       107.7,
+       108.9,
+       110.7,
+       112.9,
+       114.9,
+       117.6,
+       120.7,
+       121.0,
+       122.5,
+       125.5,
+       128.1,
+       130.3,
+       131.2,
+       132.1,
+       132.6,
+       134.9,
+       137.4,
+       139.4,
+       139.8,
+       144.3,
+       156.8,
+       166.3,
+       170.4,
+       174.2
+      ],
+      "name": "Preise",
+      "nameBei": {
+       "jahr": 2012,
+       "dy": 40
+      }
+     }
+    ],
+    "jahre": [
+     1996,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 100,
+      "text": "100"
+     },
+     {
+      "wert": 200,
+      "text": "200"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2025,
+      "text": "207",
+      "anker": "end"
+     },
+     {
+      "reihe": 1,
+      "jahr": 2025,
+      "text": "174",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Index 1996 = 100, eigene Umrechnung. Preise: HVPI von Eurostat."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Verdienste 2025",
+   "headline": "Männer liegen vorn",
+   "punkte": [
+    {
+     "wert": "611 €",
+     "name": "mehr bei Männern",
+     "zusatz": "Männer 5 046 €, Frauen 4 435 €"
+    },
+    {
+     "wert": "+3,4 %",
+     "name": "mehr als 2024",
+     "zusatz": "Preise (HVPI): +2,2 %"
+    },
+    {
+     "wert": "+18,8 %",
+     "name": "mehr Kaufkraft als 1996",
+     "zusatz": "Verdienst-Index : Preis-Index"
+    }
+   ],
+   "fuss": "Vollzeit, brutto, ohne Sonderzahlungen."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Verdiensterhebung 62111 (bis 2021 Vierteljährliche Verdiensterhebung), Tabelle Durchschnittliche Bruttomonatsverdienste, Zeitreihe, Deutschland, Stand 1.4.2026",
+  "Destatis: Tabellen Entwicklung der Bruttomonatsverdienste in Deutschland und Index der Bruttomonatsverdienste nach Jahren",
+  "Eurostat: Harmonisierter Verbraucherpreisindex (HVPI), jährliche Daten, Gesamtindex, Deutschland (prc_hicp_aind), Stand 6.2.2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Vollzeitbeschäftigte verdienten 2025 im Schnitt 4 851 Euro brutto im Monat, ohne Sonderzahlungen. Das waren 3,4 Prozent mehr als 2024.",
+  "Seit 1996 haben sich die Verdienste gut verdoppelt, die Preise stiegen um knapp drei Viertel.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "gehalt",
+  "lohn",
+  "verdienst",
+  "inflation",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
