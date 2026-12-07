@@ -3,7 +3,7 @@
 <!-- ideen-pool anfang: wird von ideen.py geschrieben, nicht von Hand ändern -->
 ## Reihenfolge aus dem Ideen-Pool
 
-Stand 07.12.2026 04:21. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
+Stand 07.12.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
 
 **Feste Tage** (an diesem Tag dieses Thema):
 
@@ -18,6 +18,7 @@ Stand 07.12.2026 04:21. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook 
 5. **Kinder in Kindertagesbetreuung**: Wie viele Kinder unter drei Jahren gehen heute in eine Kita, verglichen mit 2006?
 6. **Pflegebedürftige**: Wie viele Menschen in Deutschland Pflege brauchen, und wie stark die Zahl seit 1999 gestiegen ist
 7. **Bruttomonatsverdienste**: Was Vollzeitbeschäftigte im Monat verdienen, verglichen mit den Preisen
+8. **Windkraft an Land**: Wie viele Windräder stehen in Deutschland, und wie viel Leistung kam in den letzten 15 Jahren dazu?
 
 **Jetzt nicht nehmen** (auch nicht, wenn die Liste sie vorschlägt):
 
