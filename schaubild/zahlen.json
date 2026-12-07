@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-06T06:35",
+  "stand": "2026-12-07T06:51",
   "konto": {
     "follower": 5,
-    "beitraege": 43
+    "beitraege": 45
   },
   "medien": [
     {
@@ -345,6 +345,22 @@
       "post": "022-alleinlebende",
       "art": "carousel",
       "datum": "2026-12-05",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "023-elektroautos",
+      "art": "reel",
+      "datum": "2026-12-06",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "023-elektroautos",
+      "art": "carousel",
+      "datum": "2026-12-06",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
