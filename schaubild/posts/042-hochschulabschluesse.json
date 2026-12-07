@@ -1,0 +1,276 @@
+{
+ "nr": "042",
+ "titel": "Hochschulabschlüsse",
+ "reel": {
+  "frage": "Wie viele Studienabschlüsse gab es 2025?",
+  "unter": "so viele wie nie",
+  "lauf": {
+   "was": "bestandene Prüfungen",
+   "teiler": 1,
+   "stellen": 0
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Hochschulen in Deutschland",
+   "zahl": "527 626",
+   "headline": "Studienabschlüsse, so viele wie nie",
+   "text": [
+    "Im Prüfungsjahr 2025 bestanden Studierende <em>527 626</em> Abschlussprüfungen an Hochschulen."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 560000,
+    "reihen": [
+     {
+      "von": 1993,
+      "werte": [
+       201723,
+       219477,
+       229920,
+       236848,
+       237144,
+       227525,
+       221696,
+       214473,
+       208123,
+       208606,
+       218146,
+       230940,
+       252482,
+       265704,
+       286391,
+       309364,
+       338656,
+       361697,
+       392171,
+       413338,
+       436420,
+       460503,
+       481588,
+       491678,
+       501734,
+       498675,
+       512285,
+       476913,
+       517944,
+       505650,
+       501925,
+       511606,
+       527626
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1993,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1993,
+      "text": "201 723",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "527 626",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Bestandene Prüfungen · 1993 bis 2025",
+   "headline": "Mehr als doppelt so viele",
+   "text": [
+    "1993 waren es rund 200 000 Prüfungen. Bis 2001 kam kaum etwas dazu, dann stieg die Zahl <em>in den meisten Jahren</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 560000,
+    "reihen": [
+     {
+      "von": 1993,
+      "werte": [
+       201723,
+       219477,
+       229920,
+       236848,
+       237144,
+       227525,
+       221696,
+       214473,
+       208123,
+       208606,
+       218146,
+       230940,
+       252482,
+       265704,
+       286391,
+       309364,
+       338656,
+       361697,
+       392171,
+       413338,
+       436420,
+       460503,
+       481588,
+       491678,
+       501734,
+       498675,
+       512285,
+       476913,
+       517944,
+       505650,
+       501925,
+       511606,
+       527626
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1993,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 200000,
+      "text": "200 000"
+     },
+     {
+      "wert": 400000,
+      "text": "400 000"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2001,
+      "text": "2001: 208 123",
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 527 626",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Bestandene Abschlussprüfungen je Prüfungsjahr. 527 626 : 201 723 = 2,6."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Prüfungen 2025 nach Abschlussart",
+   "headline": "Fast jeder zweite ein Bachelor",
+   "text": [
+    "Promotionen machten <em>gut 5 Prozent</em> der Abschlüsse aus."
+   ],
+   "balken": [
+    {
+     "wert": 256002,
+     "anzeige": "256 002",
+     "name": "Bachelor",
+     "akzent": true
+    },
+    {
+     "wert": 150821,
+     "anzeige": "150 821",
+     "name": "Master",
+     "akzent": false
+    },
+    {
+     "wert": 51660,
+     "anzeige": "51 660",
+     "name": "Lehramt",
+     "akzent": false
+    },
+    {
+     "wert": 32118,
+     "anzeige": "32 118",
+     "name": "Uni-Abschluss (Diplom u. a.)",
+     "akzent": false
+    },
+    {
+     "wert": 28837,
+     "anzeige": "28 837",
+     "name": "Promotion",
+     "akzent": false
+    }
+   ],
+   "fuss": "Dazu 8 188 FH-Diplome (ohne Bachelor)."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Abschlüsse 2025",
+   "headline": "Frauen schließen öfter ab",
+   "punkte": [
+    {
+     "wert": "53,2 %",
+     "name": "der Abschlüsse von Frauen",
+     "zusatz": "1993: 38,9 %"
+    },
+    {
+     "wert": "46,9 %",
+     "name": "der Promotionen von Frauen",
+     "zusatz": "1993: 30,6 %"
+    },
+    {
+     "wert": "25,0",
+     "name": "Jahre alt beim Abschluss",
+     "zusatz": "Median aller Prüfungen 2025"
+    }
+   ],
+   "fuss": "Prüfungsjahr: Sommersemester und Wintersemester davor."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Prüfungsstatistik 21321, Lange Reihe Bestandene Prüfungen nach Abschlussarten, insgesamt und weibliche Studierende, Deutschland ab 1993",
+  "Destatis: Tabelle Zusammengefasste Abschlussprüfungen, Geschlecht und Durchschnittsalter, Prüfungsjahre 2023 bis 2025",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Im Prüfungsjahr 2025 bestanden Studierende in Deutschland 527 626 Abschlussprüfungen an Hochschulen, so viele wie nie seit 1993.",
+  "Fast die Hälfte davon waren Bachelorabschlüsse. 53 Prozent aller Abschlüsse gingen an Frauen.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "studium",
+  "hochschule",
+  "uni",
+  "bildung",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
