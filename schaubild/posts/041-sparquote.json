@@ -1,0 +1,338 @@
+{
+ "nr": "041",
+ "titel": "Sparquote seit 1991",
+ "reel": {
+  "frage": "Wie viel von 100 Euro sparen die Haushalte?",
+  "unter": "von 100 Euro",
+  "lauf": {
+   "was": "Sparquote der Haushalte",
+   "teiler": 1,
+   "stellen": 1,
+   "nach": "%"
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Sparen in Deutschland",
+   "zahl": "Gut 10 €",
+   "headline": "von 100 Euro legen Haushalte zurück",
+   "text": [
+    "2025 sparten die privaten Haushalte <em>10,1 Prozent</em> ihres verfügbaren Einkommens."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 16.5,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       13.492,
+       13.359,
+       12.762,
+       12.179,
+       11.805,
+       11.393,
+       10.954,
+       10.792,
+       10.119,
+       9.55,
+       10.297,
+       10.181,
+       10.516,
+       10.548,
+       10.527,
+       10.617,
+       10.699,
+       10.938,
+       10.401,
+       10.318,
+       10.125,
+       9.815,
+       9.407,
+       9.998,
+       10.141,
+       9.958,
+       10.333,
+       10.85,
+       10.331,
+       15.751,
+       13.993,
+       10.052,
+       10.171,
+       11.025,
+       10.112
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "13,5 %",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "10,1 %",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Sparquote · 1991 bis 2025",
+   "headline": "2020 sparten sie am meisten",
+   "text": [
+    "Danach sank die Quote schnell wieder. Am wenigsten sparten die Haushalte <em>im Jahr 2013</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 16.5,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       13.492,
+       13.359,
+       12.762,
+       12.179,
+       11.805,
+       11.393,
+       10.954,
+       10.792,
+       10.119,
+       9.55,
+       10.297,
+       10.181,
+       10.516,
+       10.548,
+       10.527,
+       10.617,
+       10.699,
+       10.938,
+       10.401,
+       10.318,
+       10.125,
+       9.815,
+       9.407,
+       9.998,
+       10.141,
+       9.958,
+       10.333,
+       10.85,
+       10.331,
+       15.751,
+       13.993,
+       10.052,
+       10.171,
+       11.025,
+       10.112
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 5,
+      "text": "5 %"
+     },
+     {
+      "wert": 10,
+      "text": "10 %"
+     },
+     {
+      "wert": 15,
+      "text": "15 %"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2020,
+      "text": "2020: 15,8 %",
+      "anker": "end"
+     },
+     {
+      "jahr": 2013,
+      "text": "2013: 9,4 %",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Sparen in Prozent des verfügbaren Einkommens, 2025 vorläufig."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Gespartes in Milliarden Euro · 1991 bis 2025",
+   "headline": "Rund doppelt so viel wie 1991",
+   "text": [
+    "2025 legten die Haushalte rund 276 Milliarden Euro zurück. Das waren <em>knapp 17 Milliarden weniger</em> als 2024."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 350,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       137.685,
+       146.345,
+       144.758,
+       142.387,
+       141.212,
+       138.849,
+       135.566,
+       135.787,
+       131.143,
+       126.893,
+       142.198,
+       141.801,
+       150.714,
+       154.02,
+       157.003,
+       162.723,
+       167.06,
+       174.828,
+       165.673,
+       167.852,
+       169.696,
+       168.437,
+       163.512,
+       178.809,
+       187.072,
+       189.26,
+       204.08,
+       222.964,
+       218.209,
+       333.786,
+       306.596,
+       239.016,
+       257.523,
+       292.328,
+       275.503
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 100,
+      "text": "100 Mrd. €"
+     },
+     {
+      "wert": 200,
+      "text": "200 Mrd. €"
+     },
+     {
+      "wert": 300,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "1991: 137,7",
+      "anker": "start"
+     },
+     {
+      "jahr": 2020,
+      "text": "2020: 333,8",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Sparen der privaten Haushalte in Mrd. Euro. 275,5 : 137,7 = 2,0."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Einkommen und Sparen 2025",
+   "headline": "Weniger gespart als 2024",
+   "punkte": [
+    {
+     "wert": "11,0 %",
+     "name": "Sparquote 2024",
+     "zusatz": "2025 knapp 1 Punkt weniger"
+    },
+    {
+     "wert": "31 886 €",
+     "name": "verfügbar je Einwohner",
+     "zusatz": "Einkommen im Jahr 2025"
+    },
+    {
+     "wert": "2 449",
+     "name": "Mrd. Euro für den Konsum",
+     "zusatz": "private Konsumausgaben 2025"
+    }
+   ],
+   "fuss": "Private Haushalte einschließlich Organisationen ohne Erwerbszweck."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Volkswirtschaftliche Gesamtrechnungen, Inlandsproduktberechnung, Detaillierte Jahresergebnisse 2025, Fachserie 18 Reihe 1.4, Tabelle 2.1.7, Stand 9.11.2026 (2025 vorläufig)",
+  "Destatis: Tabelle Wichtige gesamtwirtschaftliche Größen, Sparquote",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Die privaten Haushalte in Deutschland sparten 2025 vorläufig 10,1 Prozent ihres verfügbaren Einkommens. 2024 waren es 11,0 Prozent.",
+  "Am meisten sparten sie 2020 mit 15,8 Prozent, am wenigsten 2013 mit 9,4 Prozent.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "sparen",
+  "sparquote",
+  "geld",
+  "finanzen",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

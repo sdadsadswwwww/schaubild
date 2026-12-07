@@ -63,7 +63,7 @@
   { "thema": "Unternehmensgründungen", "bereich": "Wirtschaft", "quelle": "Destatis 52311" },
   { "thema": "Paketsendungen", "bereich": "Wirtschaft", "quelle": "Bundesnetzagentur" },
   { "thema": "Bargeldumlauf", "bereich": "Finanzen", "quelle": "Deutsche Bundesbank" },
-  { "thema": "Sparquote der privaten Haushalte", "bereich": "Finanzen", "quelle": "Destatis 81000" },
+  { "thema": "Sparquote der privaten Haushalte", "bereich": "Finanzen", "quelle": "Destatis 81000", "post": "041-sparquote" },
   { "thema": "Steuereinnahmen", "bereich": "Finanzen", "quelle": "Bundesministerium der Finanzen" },
   { "thema": "Kaffeeimporte", "bereich": "Konsum", "quelle": "Destatis 51000" },
   { "thema": "Zuckerverbrauch pro Kopf", "bereich": "Konsum", "quelle": "Bundesanstalt für Landwirtschaft und Ernährung" },
