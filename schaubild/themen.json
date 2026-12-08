@@ -74,6 +74,6 @@
   { "thema": "Photovoltaik-Leistung", "bereich": "Energie", "quelle": "Bundesnetzagentur, Marktstammdatenregister", "post": "030-solarstrom" },
   { "thema": "Windkraft an Land", "bereich": "Energie", "quelle": "Bundesnetzagentur / AGEE-Stat", "post": "039-windkraft" },
   { "thema": "Gasverbrauch", "bereich": "Energie", "quelle": "AG Energiebilanzen" },
-  { "thema": "Siedlungs- und Verkehrsfläche", "bereich": "Umwelt", "quelle": "Destatis 33111" },
+  { "thema": "Siedlungs- und Verkehrsfläche", "bereich": "Umwelt", "quelle": "Destatis 33111", "post": "044-flaechenverbrauch" },
   { "thema": "Wohnfläche pro Kopf", "bereich": "Wohnen", "quelle": "Destatis 31231" }
 ]

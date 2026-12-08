@@ -1,0 +1,257 @@
+{
+ "nr": "044",
+ "titel": "Flächenverbrauch seit 2000",
+ "reel": {
+  "frage": "Um wie viel wachsen Siedlung und Straßen am Tag?",
+  "unter": "jeden Tag neu",
+  "lauf": {
+   "was": "Hektar am Tag im Schnitt",
+   "stellen": 0
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Siedlung und Verkehr",
+   "zahl": "48 Hektar",
+   "headline": "werden täglich Siedlung oder Straße",
+   "text": [
+    "Von 2022 bis 2025 kamen im Schnitt <em>48 Hektar</em> am Tag dazu, laut Destatis rund 67 Fußballfelder."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 135,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       129,
+       128,
+       123,
+       115,
+       115,
+       114,
+       113,
+       113,
+       104,
+       94,
+       87,
+       81,
+       74,
+       73,
+       69,
+       66,
+       62,
+       58,
+       56,
+       52,
+       53,
+       53,
+       49,
+       51,
+       50,
+       48
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "129",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "48",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Hektar pro Tag · 2000 bis 2025",
+   "headline": "Gut 60 Prozent weniger als 2000",
+   "text": [
+    "Seit 2019 liegt der Wert <em>um 50 Hektar</em>. Bis 2030 sollen es laut Nachhaltigkeitsstrategie unter 30 sein."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 135,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       129,
+       128,
+       123,
+       115,
+       115,
+       114,
+       113,
+       113,
+       104,
+       94,
+       87,
+       81,
+       74,
+       73,
+       69,
+       66,
+       62,
+       58,
+       56,
+       52,
+       53,
+       53,
+       49,
+       51,
+       50,
+       48
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2005,
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 30,
+      "text": "Ziel: 30"
+     },
+     {
+      "wert": 100,
+      "text": "100"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "2000: 129",
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 48",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Anstieg in Hektar pro Tag, jeweils Mittel der vier Jahre bis zum genannten Jahr."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Fläche Deutschlands 2025 nach Nutzung",
+   "headline": "Die Hälfte ist Landwirtschaft",
+   "text": [
+    "Siedlung und Verkehr nehmen zusammen <em>gut ein Siebtel</em> des Landes ein."
+   ],
+   "balken": [
+    {
+     "wert": 50.1,
+     "anzeige": "50,1 %",
+     "name": "Landwirtschaft",
+     "akzent": false
+    },
+    {
+     "wert": 29.9,
+     "anzeige": "29,9 %",
+     "name": "Wald",
+     "akzent": false
+    },
+    {
+     "wert": 9.6,
+     "anzeige": "9,6 %",
+     "name": "Siedlung",
+     "akzent": true
+    },
+    {
+     "wert": 5.1,
+     "anzeige": "5,1 %",
+     "name": "Verkehr",
+     "akzent": true
+    }
+   ],
+   "fuss": "Anteil an der Fläche Deutschlands in Prozent."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Wofür die Fläche wächst",
+   "headline": "Meist für Häuser und Gewerbe",
+   "punkte": [
+    {
+     "wert": "37 ha",
+     "name": "für Wohnbau und Gewerbe",
+     "zusatz": "und öffentliche Einrichtungen"
+    },
+    {
+     "wert": "11 ha",
+     "name": "Sport, Freizeit, Friedhof",
+     "zusatz": "2021 bis 2024: 14 Hektar"
+    },
+    {
+     "wert": "−1 ha",
+     "name": "für Verkehr",
+     "zusatz": "Verkehrsfläche fast unverändert"
+    }
+   ],
+   "fuss": "Hektar pro Tag, Mittel der Jahre 2022 bis 2025."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Flächenerhebung nach Art der tatsächlichen Nutzung, Statistik 33111, Tabellen Anstieg der Siedlungs- und Verkehrsfläche (gleitender Vierjahresdurchschnitt) und Bodenfläche insgesamt nach Nutzungsart, Stand 30.11.2026",
+  "Destatis: Pressemitteilung Nr. 416 vom 30.11.2026 (Vergleich mit Fußballfeldern, Ziel der Nachhaltigkeitsstrategie)",
+  "Umweltbundesamt: Indikator Siedlungs- und Verkehrsfläche",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Von 2022 bis 2025 wuchs die Siedlungs- und Verkehrsfläche in Deutschland im Schnitt um 48 Hektar am Tag. Laut Destatis sind das etwa 67 Fußballfelder.",
+  "Von 1997 bis 2000 waren es 129 Hektar am Tag. Ziel für 2030: unter 30 Hektar.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "flaechenverbrauch",
+  "bodenschutz",
+  "stadtentwicklung",
+  "umwelt",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
