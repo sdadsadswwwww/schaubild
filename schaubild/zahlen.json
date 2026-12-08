@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-07T06:51",
+  "stand": "2026-12-08T06:37",
   "konto": {
     "follower": 5,
-    "beitraege": 45
+    "beitraege": 47
   },
   "medien": [
     {
@@ -361,6 +361,22 @@
       "post": "023-elektroautos",
       "art": "carousel",
       "datum": "2026-12-06",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "024-zigaretten",
+      "art": "reel",
+      "datum": "2026-12-07",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "024-zigaretten",
+      "art": "carousel",
+      "datum": "2026-12-07",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
