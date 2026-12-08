@@ -1,0 +1,393 @@
+{
+ "nr": "043",
+ "titel": "Sonnenstunden seit 1951",
+ "reel": {
+  "frage": "Wie lange schien 2025 täglich die Sonne?",
+  "unter": "Stunden am Tag",
+  "lauf": {
+   "was": "Sonnenstunden im Jahr",
+   "stellen": 0
+  },
+  "figur": {
+   "ymin": 0,
+   "ymax": 2100,
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 1000,
+     "text": "1 000 h"
+    },
+    {
+     "wert": 2000,
+     "text": ""
+    }
+   ],
+   "marken": [
+    {
+     "jahr": 1951,
+     "text": "1951: 1 712",
+     "anker": "start",
+     "seite": "unten"
+    },
+    {
+     "jahr": 2025,
+     "text": "2025: 1 914",
+     "anker": "end",
+     "seite": "unten"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Sonnenschein in Deutschland",
+   "zahl": "Gut 5",
+   "headline": "Stunden schien 2025 täglich die Sonne",
+   "text": [
+    "Übers Jahr kamen 2025 <em>1 914 Sonnenstunden</em> zusammen, im Schnitt 5,2 am Tag."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 2100,
+    "reihen": [
+     {
+      "von": 1951,
+      "werte": [
+       1711.7,
+       1576.7,
+       1783.9,
+       1560.4,
+       1633.7,
+       1528.5,
+       1638.8,
+       1526.2,
+       1984.0,
+       1482.4,
+       1562.2,
+       1558.1,
+       1608.6,
+       1675.6,
+       1453.4,
+       1436.7,
+       1635.1,
+       1543.1,
+       1570.5,
+       1480.6,
+       1705.7,
+       1532.9,
+       1642.7,
+       1452.3,
+       1656.6,
+       1754.1,
+       1362.3,
+       1382.6,
+       1446.7,
+       1443.9,
+       1392.2,
+       1718.6,
+       1582.7,
+       1401.0,
+       1521.5,
+       1555.3,
+       1370.7,
+       1451.0,
+       1731.7,
+       1691.5,
+       1679.1,
+       1623.3,
+       1539.1,
+       1612.0,
+       1600.8,
+       1503.6,
+       1721.7,
+       1437.9,
+       1626.0,
+       1546.0,
+       1513.7,
+       1533.2,
+       2013.7,
+       1589.4,
+       1742.5,
+       1770.8,
+       1691.5,
+       1634.9,
+       1685.8,
+       1538.2,
+       1847.4,
+       1673.5,
+       1507.6,
+       1620.9,
+       1742.6,
+       1607.4,
+       1596.1,
+       2015.4,
+       1834.2,
+       1896.0,
+       1631.2,
+       2024.1,
+       1753.1,
+       1675.3,
+       1914.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1951,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1951,
+      "text": "1 712",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "1 914",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Sonnenstunden im Jahr · 1951 bis 2025",
+   "headline": "Vier Spitzenjahre seit 2003",
+   "text": [
+    "Unter den fünf sonnigsten Jahren liegt nur 1959 vor 2000. 2025 kam auf <em>Platz fünf</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymin": 1200,
+    "ymax": 2100,
+    "reihen": [
+     {
+      "von": 1951,
+      "werte": [
+       1711.7,
+       1576.7,
+       1783.9,
+       1560.4,
+       1633.7,
+       1528.5,
+       1638.8,
+       1526.2,
+       1984.0,
+       1482.4,
+       1562.2,
+       1558.1,
+       1608.6,
+       1675.6,
+       1453.4,
+       1436.7,
+       1635.1,
+       1543.1,
+       1570.5,
+       1480.6,
+       1705.7,
+       1532.9,
+       1642.7,
+       1452.3,
+       1656.6,
+       1754.1,
+       1362.3,
+       1382.6,
+       1446.7,
+       1443.9,
+       1392.2,
+       1718.6,
+       1582.7,
+       1401.0,
+       1521.5,
+       1555.3,
+       1370.7,
+       1451.0,
+       1731.7,
+       1691.5,
+       1679.1,
+       1623.3,
+       1539.1,
+       1612.0,
+       1600.8,
+       1503.6,
+       1721.7,
+       1437.9,
+       1626.0,
+       1546.0,
+       1513.7,
+       1533.2,
+       2013.7,
+       1589.4,
+       1742.5,
+       1770.8,
+       1691.5,
+       1634.9,
+       1685.8,
+       1538.2,
+       1847.4,
+       1673.5,
+       1507.6,
+       1620.9,
+       1742.6,
+       1607.4,
+       1596.1,
+       2015.4,
+       1834.2,
+       1896.0,
+       1631.2,
+       2024.1,
+       1753.1,
+       1675.3,
+       1914.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1951,
+     1970,
+     1990,
+     2010,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 1200,
+      "text": "1 200"
+     },
+     {
+      "wert": 1600,
+      "text": "1 600"
+     },
+     {
+      "wert": 2000,
+      "text": "2 000"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1977,
+      "text": "1977: 1 362",
+      "anker": "middle",
+      "seite": "unten"
+     },
+     {
+      "jahr": 2022,
+      "text": "2022: 2 024",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Gebietsmittel Deutschland. 1 914 : 365 Tage = 5,24 am Tag. Die Achse beginnt bei 1 200 Stunden."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Sonnenstunden Januar bis November",
+   "headline": "2026 bisher auf Platz drei",
+   "text": [
+    "Bis Ende November schien die Sonne schon länger als im <em>ganzen Jahr 2025</em>."
+   ],
+   "balken": [
+    {
+     "wert": 1990.1,
+     "anzeige": "1 990",
+     "name": "2018",
+     "akzent": false
+    },
+    {
+     "wert": 1985.6,
+     "anzeige": "1 986",
+     "name": "2022",
+     "akzent": false
+    },
+    {
+     "wert": 1971.0,
+     "anzeige": "1 971",
+     "name": "2026 (bisher)",
+     "akzent": true
+    },
+    {
+     "wert": 1957.6,
+     "anzeige": "1 958",
+     "name": "1959",
+     "akzent": false
+    },
+    {
+     "wert": 1951.2,
+     "anzeige": "1 951",
+     "name": "2003",
+     "akzent": false
+    }
+   ],
+   "fuss": "Summe Januar bis November. Werte 2026 vorläufig."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Sonnenschein 2025",
+   "headline": "Das Saarland hatte am meisten",
+   "punkte": [
+    {
+     "wert": "2 021,5",
+     "name": "Stunden im Saarland",
+     "zusatz": "sonnigstes Land 2025"
+    },
+    {
+     "wert": "1 820,6",
+     "name": "Stunden in NRW",
+     "zusatz": "am wenigsten Sonne 2025"
+    },
+    {
+     "wert": "1 544",
+     "name": "Stunden, Mittel 1961–1990",
+     "zusatz": "2025: 370 Stunden mehr"
+    }
+   ],
+   "fuss": "Gebietsmittel der Länder."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Deutscher Wetterdienst (DWD): Climate Data Center, Gebietsmittel Deutschland und Bundesländer, Sonnenscheindauer Jahressumme 1951 bis 2025 und Monatssummen bis November 2026, Stand 2.12.2026 (2026 vorläufig)",
+  "DWD: Jahrbuch 2025, Klimatologischer Rückblick auf das Jahr 2025",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "2025 schien die Sonne in Deutschland 1 914 Stunden lang, im Schnitt gut 5 Stunden am Tag. Das war Platz fünf seit 1951.",
+  "2026 lag schon Ende November darüber: 1 971 Stunden in elf Monaten.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "sonne",
+  "wetter",
+  "klima",
+  "sonnenschein",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

@@ -33,7 +33,7 @@
   { "thema": "Fahrgäste im Linienverkehr", "bereich": "Verkehr", "quelle": "Destatis 46181" },
   { "thema": "Zigarettenabsatz", "bereich": "Konsum", "quelle": "Destatis 73411", "post": "024-zigaretten" },
   { "thema": "Bevölkerung ab 65 Jahren", "bereich": "Bevölkerung", "quelle": "Destatis 12411" },
-  { "thema": "Sonnenscheindauer", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst" },
+  { "thema": "Sonnenscheindauer", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst", "post": "043-sonnenschein", "anlass": "30.12.2026: fester Tag aus dem Ideen-Pool" },
   { "thema": "Baugenehmigungen für Wohnungen", "bereich": "Wohnen", "quelle": "Destatis 31111", "post": "019-baugenehmigungen" },
   { "thema": "Exporte", "bereich": "Wirtschaft", "quelle": "Destatis 51000", "post": "021-exporte" },
   { "thema": "Krankenhausbetten", "bereich": "Gesundheit", "quelle": "Destatis 23111", "post": "020-krankenhausbetten" },
