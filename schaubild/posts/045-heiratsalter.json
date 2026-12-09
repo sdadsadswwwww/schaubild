@@ -1,0 +1,304 @@
+{
+ "nr": "045",
+ "titel": "Heiratsalter seit 1991",
+ "reel": {
+  "frage": "Um wie viel später heiraten Frauen als 1991?",
+  "unter": "mehr als 1991",
+  "lauf": {
+   "was": "Alter lediger Frauen",
+   "teiler": 1,
+   "stellen": 1,
+   "nach": "Jahre"
+  },
+  "figur": {
+   "ymin": 0,
+   "ymax": 34,
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 10,
+     "text": ""
+    },
+    {
+     "wert": 20,
+     "text": ""
+    },
+    {
+     "wert": 30,
+     "text": ""
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Heiraten in Deutschland",
+   "zahl": "6,9 Jahre",
+   "headline": "später heiraten Frauen als 1991",
+   "text": [
+    "Ledige Frauen waren 2025 bei der Hochzeit im Schnitt <em>33,0 Jahre</em> alt, 1991 erst 26,1."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 34,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       26.1,
+       26.4,
+       26.8,
+       27.1,
+       27.3,
+       27.6,
+       27.8,
+       28.0,
+       28.3,
+       28.4,
+       28.8,
+       28.8,
+       29.0,
+       29.4,
+       29.6,
+       29.6,
+       29.8,
+       30.0,
+       30.2,
+       30.3,
+       30.5,
+       30.7,
+       30.9,
+       31.0,
+       31.2,
+       31.5,
+       31.7,
+       31.9,
+       32.2,
+       32.4,
+       32.3,
+       32.6,
+       32.8,
+       32.9,
+       33.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "26,1",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "33,0",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Heiratsalter lediger Frauen · 1991 bis 2025",
+   "headline": "Fast jedes Jahr ein Stück älter",
+   "text": [
+    "Gesunken ist das Alter nur 2021, und nur leicht. 2025 erreichte es <em>den höchsten Wert</em> seit 1991."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymin": 24,
+    "ymax": 34,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       26.1,
+       26.4,
+       26.8,
+       27.1,
+       27.3,
+       27.6,
+       27.8,
+       28.0,
+       28.3,
+       28.4,
+       28.8,
+       28.8,
+       29.0,
+       29.4,
+       29.6,
+       29.6,
+       29.8,
+       30.0,
+       30.2,
+       30.3,
+       30.5,
+       30.7,
+       30.9,
+       31.0,
+       31.2,
+       31.5,
+       31.7,
+       31.9,
+       32.2,
+       32.4,
+       32.3,
+       32.6,
+       32.8,
+       32.9,
+       33.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 24,
+      "text": "24"
+     },
+     {
+      "wert": 28,
+      "text": "28"
+     },
+     {
+      "wert": 32,
+      "text": "32"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "1991: 26,1",
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 33,0",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Ledige Frauen, Alter bei der Heirat. 33,0 − 26,1 = 6,9 Jahre. Die Achse beginnt bei 24 Jahren."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Ledige Bräute 2025 nach Alter",
+   "headline": "Knapp 6 von 10 sind 25 bis 34",
+   "text": [
+    "Gut jede neunte ledige Braut war <em>jünger als 25</em>."
+   ],
+   "balken": [
+    {
+     "wert": 31702,
+     "anzeige": "31 702",
+     "name": "unter 25 Jahre",
+     "akzent": false
+    },
+    {
+     "wert": 88399,
+     "anzeige": "88 399",
+     "name": "25 bis 29 Jahre",
+     "akzent": true
+    },
+    {
+     "wert": 77538,
+     "anzeige": "77 538",
+     "name": "30 bis 34 Jahre",
+     "akzent": true
+    },
+    {
+     "wert": 38380,
+     "anzeige": "38 380",
+     "name": "35 bis 39 Jahre",
+     "akzent": false
+    },
+    {
+     "wert": 41241,
+     "anzeige": "41 241",
+     "name": "40 Jahre und älter",
+     "akzent": false
+    }
+   ],
+   "fuss": "Ledige Frauen, Alter bei der Heirat 2025."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Heiraten 2025",
+   "headline": "Männer sind gut 2 Jahre älter",
+   "punkte": [
+    {
+     "wert": "35,3",
+     "name": "Jahre: ledige Männer",
+     "zusatz": "1991 waren es 28,5"
+    },
+    {
+     "wert": "50,3",
+     "name": "Jahre: geschiedene Frauen",
+     "zusatz": "1991 waren es 38,0"
+    },
+    {
+     "wert": "71,4 %",
+     "name": "Erst-Ehen",
+     "zusatz": "beide Partner vorher ledig"
+    }
+   ],
+   "fuss": "Alter: Schnitt bei der Heirat. Erst-Ehen: Anteil bei Paaren aus Mann und Frau."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Statistischer Bericht Eheschließungen 2025, Statistik 12611, Tabellen 12611-01, 12611-03 und 12611-b02",
+  "Destatis: Tabelle Eheschließungen und durchschnittliches Heiratsalter Lediger, Stand 8.10.2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Ledige Frauen waren 2025 bei der Hochzeit im Schnitt 33,0 Jahre alt. 1991 waren sie mit 26,1 fast sieben Jahre jünger.",
+  "Ledige Männer heirateten 2025 mit 35,3 Jahren, gut zwei Jahre später als Frauen.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "hochzeit",
+  "heiraten",
+  "ehe",
+  "familie",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
