@@ -1,0 +1,279 @@
+{
+ "nr": "049",
+ "titel": "Euro-Bargeld seit 2002",
+ "reel": {
+  "frage": "Wie stark wuchs das Euro-Bargeld seit 2002?",
+  "unter": "mehr als 2002",
+  "lauf": {
+   "was": "Mrd. Euro in Scheinen"
+  },
+  "figur": {
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 500,
+     "text": ""
+    },
+    {
+     "wert": 1000,
+     "text": ""
+    }
+   ],
+   "marken": [
+    {
+     "jahr": 2010,
+     "text": "2010: 366,7",
+     "anker": "end"
+    },
+    {
+     "jahr": 2025,
+     "text": "2025: 989,9",
+     "anker": "end",
+     "seite": "unten"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "25 Jahre Euro-Bargeld",
+   "zahl": "668 %",
+   "headline": "mehr Bargeld als Ende 2002",
+   "text": [
+    "Die Bundesbank hatte Ende 2025 Scheine für <em>989,9 Mrd. Euro</em> ausgegeben, 2002 für 128,9 Mrd."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 1050,
+    "reihen": [
+     {
+      "von": 2002,
+      "werte": [
+       128.9,
+       166.0,
+       199.7,
+       228.9,
+       255.2,
+       283.3,
+       328.4,
+       348.1,
+       366.7,
+       391.8,
+       427.5,
+       461.5,
+       508.4,
+       552.6,
+       592.2,
+       634.7,
+       690.7,
+       749.5,
+       821.0,
+       884.4,
+       900.1,
+       920.7,
+       956.3,
+       989.9
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2002,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2002,
+      "text": "128,9",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "989,9",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Banknoten der Bundesbank · 2002 bis 2025",
+   "headline": "Kein Jahr ohne Zuwachs",
+   "text": [
+    "2025 kamen gut 33 Mrd. Euro hinzu, ein Plus von <em>3,5 Prozent</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 1050,
+    "reihen": [
+     {
+      "von": 2002,
+      "werte": [
+       128.9,
+       166.0,
+       199.7,
+       228.9,
+       255.2,
+       283.3,
+       328.4,
+       348.1,
+       366.7,
+       391.8,
+       427.5,
+       461.5,
+       508.4,
+       552.6,
+       592.2,
+       634.7,
+       690.7,
+       749.5,
+       821.0,
+       884.4,
+       900.1,
+       920.7,
+       956.3,
+       989.9
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2002,
+     2010,
+     2018,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 500,
+      "text": "500 Mrd."
+     },
+     {
+      "wert": 1000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2010,
+      "text": "2010: 366,7 Mrd.",
+      "anker": "end"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 989,9 Mrd.",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Ausgegebene Banknoten, netto, Jahresende. 989,9 : 128,9 = 7,68, also plus 668 %."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Wo die Scheine der Bundesbank sind",
+   "headline": "Die Hälfte ist im Ausland",
+   "text": [
+    "Vier von zehn Euro bewahren Menschen im Inland auf. Zum Bezahlen im Inland dient <em>jeder zehnte</em>."
+   ],
+   "balken": [
+    {
+     "wert": 40,
+     "anzeige": "40 %",
+     "name": "Aufbewahrung im Inland",
+     "akzent": false
+    },
+    {
+     "wert": 30,
+     "anzeige": "30 %",
+     "name": "Ausland außerhalb des Euroraums",
+     "akzent": false
+    },
+    {
+     "wert": 20,
+     "anzeige": "20 %",
+     "name": "Ausland im Euroraum",
+     "akzent": false
+    },
+    {
+     "wert": 10,
+     "anzeige": "10 %",
+     "name": "Bezahlen im Inland",
+     "akzent": true
+    }
+   ],
+   "fuss": "Schätzung der Bundesbank, Stand Ende 2023."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Scheine im Umlauf Ende 2025",
+   "headline": "Der Fünfziger ist vorn",
+   "punkte": [
+    {
+     "wert": "20,97",
+     "name": "Mrd. Banknoten",
+     "zusatz": "netto von der Bundesbank"
+    },
+    {
+     "wert": "26,6 %",
+     "name": "davon Fünfziger",
+     "zusatz": "der häufigste Schein"
+    },
+    {
+     "wert": "−46,5 %",
+     "name": "500er seit 2018",
+     "zusatz": "Ausgabe gestoppt seit 2019"
+    }
+   ],
+   "fuss": "Anzahl der Scheine, die die Bundesbank netto ausgegeben hat."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Europäische Zentralbank: Banknote Statistics (BKN), Nettoumlauf der von der Deutschen Bundesbank ausgegebenen Banknoten, Wert und Anzahl nach Stückelung, Monatsende Dezember 2002 bis 2025",
+  "Deutsche Bundesbank: Zahlen & Fakten rund ums Bargeld, Banknotenumlauf im Eurosystem und Verwendung der ausgegebenen Banknoten der Deutschen Bundesbank, Stand August 2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Ende 2025 hatte die Bundesbank Euro-Scheine für 989,9 Milliarden Euro ausgegeben. Ende 2002, im ersten Jahr des Euro-Bargelds, waren es 128,9 Milliarden.",
+  "Laut Bundesbank war Ende 2023 rund die Hälfte davon im Ausland. Der häufigste Schein ist der Fünfziger.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "bargeld",
+  "euro",
+  "geld",
+  "bundesbank",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
