@@ -70,7 +70,7 @@
   { "thema": "Zuckerverbrauch pro Kopf", "bereich": "Konsum", "quelle": "Bundesanstalt für Landwirtschaft und Ernährung" },
   { "thema": "Spargelernte", "bereich": "Landwirtschaft", "quelle": "Destatis 41212" },
   { "thema": "Ökologisch bewirtschaftete Fläche", "bereich": "Landwirtschaft", "quelle": "Destatis 41141" },
-  { "thema": "Getreideernte", "bereich": "Landwirtschaft", "quelle": "Destatis 41241" },
+  { "thema": "Getreideernte", "bereich": "Landwirtschaft", "quelle": "Destatis 41241", "post": "046-weizenernte" },
   { "thema": "Photovoltaik-Leistung", "bereich": "Energie", "quelle": "Bundesnetzagentur, Marktstammdatenregister", "post": "030-solarstrom" },
   { "thema": "Windkraft an Land", "bereich": "Energie", "quelle": "Bundesnetzagentur / AGEE-Stat", "post": "039-windkraft" },
   { "thema": "Gasverbrauch", "bereich": "Energie", "quelle": "AG Energiebilanzen" },

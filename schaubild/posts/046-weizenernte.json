@@ -1,0 +1,302 @@
+{
+ "nr": "046",
+ "titel": "Weizenernte seit 2000",
+ "reel": {
+  "frage": "Wie viel Weizen ernteten Bauern je Einwohner?",
+  "unter": "kg je Einwohner",
+  "lauf": {
+   "was": "Weizenernte im Jahr",
+   "teiler": 1000,
+   "stellen": 2,
+   "nach": "Mio. t"
+  },
+  "figur": {
+   "ymax": 34000,
+   "jahre": [
+    2000,
+    2010,
+    2025
+   ],
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 10000,
+     "text": "10 Mio. t"
+    },
+    {
+     "wert": 20000,
+     "text": ""
+    }
+   ],
+   "marken": [
+    {
+     "jahr": 2000,
+     "text": "2000: 21,62 Mio. t",
+     "anker": "start",
+     "seite": "oben"
+    },
+    {
+     "jahr": 2025,
+     "text": "2025: 23,15 Mio. t",
+     "anker": "end",
+     "seite": "oben"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Weizenernte in Deutschland",
+   "zahl": "Knapp 280",
+   "headline": "Kilo Weizen ernteten Bauern je Einwohner",
+   "text": [
+    "2025 kamen <em>23,15 Mio. Tonnen</em> Weizen vom Feld, so viel wie seit 2017 nicht mehr."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 28500,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       21621.5,
+       22837.8,
+       20817.8,
+       19259.8,
+       25427.2,
+       23692.7,
+       22427.9,
+       20828.1,
+       25988.5,
+       25190.3,
+       23782.96,
+       22782.7,
+       22409.3,
+       25019.1,
+       27784.8,
+       26549.5,
+       24463.8,
+       24481.6,
+       20263.5,
+       23062.6,
+       22172.1,
+       21459.2,
+       22587.3,
+       21535.9,
+       18526.7,
+       23152.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "21,62 Mio.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "23,15 Mio.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Weizenernte · 2000 bis 2025",
+   "headline": "Auf das Tief folgte ein Plus",
+   "text": [
+    "2024 ernteten die Bauern so wenig Weizen wie nie seit 2000. Ein Jahr später war es <em>knapp ein Viertel</em> mehr."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 28500,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       21621.5,
+       22837.8,
+       20817.8,
+       19259.8,
+       25427.2,
+       23692.7,
+       22427.9,
+       20828.1,
+       25988.5,
+       25190.3,
+       23782.96,
+       22782.7,
+       22409.3,
+       25019.1,
+       27784.8,
+       26549.5,
+       24463.8,
+       24481.6,
+       20263.5,
+       23062.6,
+       22172.1,
+       21459.2,
+       22587.3,
+       21535.9,
+       18526.7,
+       23152.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2005,
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 10000,
+      "text": "10 Mio. t"
+     },
+     {
+      "wert": 20000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2014,
+      "text": "2014: 27,8 Mio. t",
+      "anker": "end"
+     },
+     {
+      "jahr": 2024,
+      "text": "2024: 18,5 Mio. t",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Weizen und Dinkel. 23,15 Mio. t : 83,47 Mio. Einwohner = 277 kg je Kopf."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Getreideernte 2025 nach Art",
+   "headline": "Gut jede zweite Tonne ist Weizen",
+   "text": [
+    "Auf Platz zwei folgt die Gerste mit <em>knapp halb so viel</em>."
+   ],
+   "balken": [
+    {
+     "wert": 23152.0,
+     "anzeige": "23,15",
+     "name": "Weizen",
+     "akzent": true
+    },
+    {
+     "wert": 11336.6,
+     "anzeige": "11,34",
+     "name": "Gerste",
+     "akzent": false
+    },
+    {
+     "wert": 4944.8,
+     "anzeige": "4,94",
+     "name": "Körnermais",
+     "akzent": false
+    },
+    {
+     "wert": 3034.9,
+     "anzeige": "3,03",
+     "name": "Roggen und Wintermenggetreide",
+     "akzent": false
+    },
+    {
+     "wert": 1830.8,
+     "anzeige": "1,83",
+     "name": "Triticale",
+     "akzent": false
+    }
+   ],
+   "fuss": "Millionen Tonnen. Getreide insgesamt: 45,26."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Weizen auf dem Feld",
+   "headline": "Mehr Fläche, mehr Ertrag",
+   "punkte": [
+    {
+     "wert": "+13,1 %",
+     "name": "mehr Anbaufläche als 2024",
+     "zusatz": "2025: 2,96 Mio. Hektar"
+    },
+    {
+     "wert": "7,8 t",
+     "name": "Ertrag je Hektar 2025",
+     "zusatz": "2024 waren es 7,1 Tonnen"
+    },
+    {
+     "wert": "−10,1 %",
+     "name": "Ernte 2026, vorläufig",
+     "zusatz": "20,82 Mio. Tonnen erwartet"
+    }
+   ],
+   "fuss": "Weizen und Dinkel. 2026: zweites vorläufiges Ergebnis von Destatis."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Pflanzliche Erzeugnisse, Anbaufläche, Erntemenge und Ertrag, Weizen und Dinkel, Deutschland (apro_cpsh1), Stand 8.12.2026",
+  "Statistisches Bundesamt (Destatis): Anbauflächen, Hektarerträge und Erntemengen ausgewählter Anbaukulturen im Zeitvergleich, Statistik 41241, Stand 24.9.2026 (2026 vorläufig)",
+  "Destatis: Bevölkerung nach dem Gebietsstand 1990 bis 2025, 31.12.2025: 83 467 117 Einwohner",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "23,15 Millionen Tonnen Weizen ernteten die Bauern in Deutschland 2025, knapp ein Viertel mehr als 2024. Das sind knapp 280 Kilo je Einwohner.",
+  "Gut jede zweite Tonne Getreide ist Weizen. Für 2026 erwartet Destatis rund ein Zehntel weniger.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "weizen",
+  "getreide",
+  "landwirtschaft",
+  "ernte",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
