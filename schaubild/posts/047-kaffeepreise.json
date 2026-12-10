@@ -1,0 +1,268 @@
+{
+ "nr": "047",
+ "titel": "Kaffeepreise seit 1996",
+ "reel": {
+  "frage": "Um wie viel teurer wurden Kaffee, Tee und Kakao?",
+  "unter": "teurer als 2024",
+  "lauf": {
+   "was": "Preisindex, 2015 = 100"
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Kaffee, Tee und Kakao",
+   "zahl": "13,6 %",
+   "headline": "mehr kosteten Kaffee, Tee und Kakao",
+   "text": [
+    "Ihr Preisindex sprang 2025 auf <em>136,7</em> Punkte, nach 120,3 im Jahr davor."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 140,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       80.7,
+       86.3,
+       89.8,
+       84.3,
+       80.9,
+       79.1,
+       77.5,
+       76.1,
+       73.7,
+       79.7,
+       82.4,
+       82.6,
+       84.3,
+       83.9,
+       84.2,
+       92.7,
+       96.3,
+       93.4,
+       95.1,
+       100.0,
+       97.5,
+       99.8,
+       99.8,
+       98.6,
+       97.8,
+       100.8,
+       112.7,
+       118.1,
+       120.3,
+       136.7
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1996,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1996,
+      "text": "80,7",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "136,7",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Preisindex · 1996 bis 2025",
+   "headline": "Der stärkste Sprung seit 1996",
+   "text": [
+    "Bis 2021 stiegen diese Preise langsamer als die Preise insgesamt. Seitdem ziehen sie <em>deutlich</em> an."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 140,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       80.7,
+       86.3,
+       89.8,
+       84.3,
+       80.9,
+       79.1,
+       77.5,
+       76.1,
+       73.7,
+       79.7,
+       82.4,
+       82.6,
+       84.3,
+       83.9,
+       84.2,
+       92.7,
+       96.3,
+       93.4,
+       95.1,
+       100.0,
+       97.5,
+       99.8,
+       99.8,
+       98.6,
+       97.8,
+       100.8,
+       112.7,
+       118.1,
+       120.3,
+       136.7
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1996,
+     2005,
+     2015,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 50,
+      "text": "50"
+     },
+     {
+      "wert": 100,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2004,
+      "text": "2004: 73,7",
+      "anker": "middle",
+      "seite": "unten"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 136,7",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Verbraucherpreise (HVPI), 2015 = 100. 136,7 : 120,3 = 1,136, also plus 13,6 %."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Preisanstieg 2025 gegenüber 2024",
+   "headline": "Schokolade legte noch mehr zu",
+   "text": [
+    "Lebensmittel insgesamt verteuerten sich <em>viel weniger</em>."
+   ],
+   "balken": [
+    {
+     "wert": 18.1,
+     "anzeige": "+18,1 %",
+     "name": "Schokolade",
+     "akzent": false
+    },
+    {
+     "wert": 16.7,
+     "anzeige": "+16,7 %",
+     "name": "Kaffee",
+     "akzent": false
+    },
+    {
+     "wert": 13.6,
+     "anzeige": "+13,6 %",
+     "name": "Kaffee, Tee und Kakao",
+     "akzent": true
+    },
+    {
+     "wert": 2.6,
+     "anzeige": "+2,6 %",
+     "name": "Nahrungsmittel und Getränke",
+     "akzent": false
+    },
+    {
+     "wert": 2.3,
+     "anzeige": "+2,3 %",
+     "name": "alle Waren und Dienste",
+     "akzent": false
+    }
+   ],
+   "fuss": "Jahresdurchschnitt. Getränke: ohne Alkohol."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Preise im langen Vergleich",
+   "headline": "Teurer als vor zehn Jahren",
+   "punkte": [
+    {
+     "wert": "+37,9 %",
+     "name": "Kaffee seit 2015",
+     "zusatz": "Index 2025: 137,9"
+    },
+    {
+     "wert": "+70,8 %",
+     "name": "Schokolade seit 2015",
+     "zusatz": "Index 2025: 170,8"
+    },
+    {
+     "wert": "+69,4 %",
+     "name": "Kaffee, Tee, Kakao ab 1996",
+     "zusatz": "alle Preise: +74,2 %"
+    }
+   ],
+   "fuss": "Harmonisierter Verbraucherpreisindex für Deutschland."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Harmonisierter Verbraucherpreisindex (HVPI), jährliche Daten, Jahresdurchschnittsindex 2015 = 100, Kaffee, Tee und Kakao (CP0121), Kaffee (CP01211), Schokolade (CP01183), Nahrungsmittel und alkoholfreie Getränke (CP01) und Gesamtindex, Deutschland (prc_hicp_aind), Stand 6.2.2026",
+  "Eurostat: HVPI, jährliche Veränderungsrate 2025, Deutschland (prc_hicp_aind)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Kaffee, Tee und Kakao kosteten 2025 in Deutschland 13,6 Prozent mehr als 2024. So stark stiegen diese Preise seit 1996 in keinem Jahr.",
+  "Schokolade wurde um 18,1 Prozent teurer, Lebensmittel insgesamt um 2,6 Prozent.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "kaffee",
+  "preise",
+  "inflation",
+  "schokolade",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
