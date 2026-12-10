@@ -1,0 +1,268 @@
+{
+ "nr": "050",
+ "titel": "Arbeit ab 55 seit 1995",
+ "reel": {
+  "frage": "Wie viele 55- bis 64-Jährige arbeiten?",
+  "unter": "haben Arbeit",
+  "lauf": {
+   "was": "Erwerbstätigenquote in %"
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Arbeit ab 55",
+   "zahl": "3 von 4",
+   "headline": "Menschen von 55 bis 64 arbeiten",
+   "text": [
+    "2025 waren <em>75,3 Prozent</em> von ihnen erwerbstätig, knapp doppelt so viele wie 1995."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 80,
+    "reihen": [
+     {
+      "von": 1995,
+      "werte": [
+       37.8,
+       37.9,
+       38.2,
+       37.7,
+       37.8,
+       37.4,
+       37.7,
+       38.4,
+       39.4,
+       41.4,
+       45.5,
+       48.1,
+       51.3,
+       53.7,
+       56.1,
+       57.8,
+       60.0,
+       61.6,
+       63.6,
+       65.6,
+       66.2,
+       68.6,
+       70.1,
+       71.4,
+       72.7,
+       71.7,
+       71.9,
+       73.3,
+       74.5,
+       75.0,
+       75.3
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1995,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1995,
+      "text": "37,8 %",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "75,3 %",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Quote 55 bis 64 Jahre · 1995 bis 2025",
+   "headline": "Seit 2004 geht es aufwärts",
+   "text": [
+    "Davor lag die Quote fast zehn Jahre unter 40 Prozent. Danach sank sie nur 2020, und das <em>leicht</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 80,
+    "reihen": [
+     {
+      "von": 1995,
+      "werte": [
+       37.8,
+       37.9,
+       38.2,
+       37.7,
+       37.8,
+       37.4,
+       37.7,
+       38.4,
+       39.4,
+       41.4,
+       45.5,
+       48.1,
+       51.3,
+       53.7,
+       56.1,
+       57.8,
+       60.0,
+       61.6,
+       63.6,
+       65.6,
+       66.2,
+       68.6,
+       70.1,
+       71.4,
+       72.7,
+       71.7,
+       71.9,
+       73.3,
+       74.5,
+       75.0,
+       75.3
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1995,
+     2005,
+     2015,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0 %"
+     },
+     {
+      "wert": 25,
+      "text": "25 %"
+     },
+     {
+      "wert": 50,
+      "text": ""
+     },
+     {
+      "wert": 75,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "2000: 37,4 %",
+      "anker": "middle"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 75,3 %",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Erwerbstätige je 100 Menschen von 55 bis 64. Brüche in der Reihe: 2005, 2010 bis 2012, 2020."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Erwerbstätigenquote 2025 nach Alter",
+   "headline": "Ab 60 arbeiten deutlich weniger",
+   "text": [
+    "Von den 60- bis 64-Jährigen arbeiten <em>gut zwei Drittel</em>."
+   ],
+   "balken": [
+    {
+     "wert": 84.9,
+     "anzeige": "84,9 %",
+     "name": "25 bis 54 Jahre",
+     "akzent": false
+    },
+    {
+     "wert": 83.1,
+     "anzeige": "83,1 %",
+     "name": "55 bis 59 Jahre",
+     "akzent": false
+    },
+    {
+     "wert": 67.6,
+     "anzeige": "67,6 %",
+     "name": "60 bis 64 Jahre",
+     "akzent": true
+    },
+    {
+     "wert": 23.2,
+     "anzeige": "23,2 %",
+     "name": "65 bis 69 Jahre",
+     "akzent": false
+    }
+   ],
+   "fuss": "Anteil der Erwerbstätigen an der Altersgruppe."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Arbeit im Alter",
+   "headline": "Auch nach 65 arbeiten mehr",
+   "punkte": [
+    {
+     "wert": "18,0 %",
+     "name": "60 bis 64 Jahre, 1995",
+     "zusatz": "knapp jeder Fünfte"
+    },
+    {
+     "wert": "4,4 %",
+     "name": "65 bis 69 Jahre, 1995",
+     "zusatz": "heute gut fünfmal so viele"
+    },
+    {
+     "wert": "71,7 %",
+     "name": "Frauen von 55 bis 64",
+     "zusatz": "Männer: 78,9 %"
+    }
+   ],
+   "fuss": "Erwerbstätigenquoten. Frauen und Männer: 2025."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Arbeitskräfteerhebung, Erwerbstätigenquoten nach Geschlecht, Alter und Staatsangehörigkeit, Deutschland (lfsa_ergan), Stand 30.10.2026",
+  "Eurostat: Beschäftigung und Tätigkeit nach Geschlecht und Alter, jährliche Daten, 55 bis 64 Jahre (lfsi_emp_a), Stand 6.11.2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "75,3 Prozent der 55- bis 64-Jährigen waren 2025 in Deutschland erwerbstätig. 1995 waren es 37,8 Prozent.",
+  "Seit 2004 steigt die Quote fast jedes Jahr. Auch von den 65- bis 69-Jährigen arbeitet heute fast jeder Vierte.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "arbeit",
+  "rente",
+  "arbeitsmarkt",
+  "demografie",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

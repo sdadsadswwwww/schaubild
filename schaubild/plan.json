@@ -50,6 +50,7 @@
     { "datum": "2026-12-29", "post": "047-kaffeepreise", "freigabe": true, "erstellt": "2026-12-10T05:54" },
     { "datum": "2026-12-30", "post": "043-sonnenschein", "freigabe": true, "erstellt": "2026-12-08T05:49" },
     { "datum": "2026-12-31", "post": "048-haeuserpreise", "freigabe": true, "erstellt": "2026-12-10T05:57" },
-    { "datum": "2027-01-01", "post": "049-bargeld", "freigabe": true, "erstellt": "2026-12-10T06:00" }
+    { "datum": "2027-01-01", "post": "049-bargeld", "freigabe": true, "erstellt": "2026-12-10T06:00" },
+    { "datum": "2027-01-02", "post": "050-arbeit-ab-55", "freigabe": true, "erstellt": "2026-12-10T06:02" }
   ]
 }
