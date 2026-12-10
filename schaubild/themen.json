@@ -76,5 +76,6 @@
   { "thema": "Gasverbrauch", "bereich": "Energie", "quelle": "AG Energiebilanzen" },
   { "thema": "Siedlungs- und Verkehrsfläche", "bereich": "Umwelt", "quelle": "Destatis 33111", "post": "044-flaechenverbrauch" },
   { "thema": "Wohnfläche pro Kopf", "bereich": "Wohnen", "quelle": "Destatis 31231" },
-  { "thema": "Kaffeepreise", "bereich": "Preise", "quelle": "Eurostat HVPI (prc_hicp_aind)", "post": "047-kaffeepreise" }
+  { "thema": "Kaffeepreise", "bereich": "Preise", "quelle": "Eurostat HVPI (prc_hicp_aind)", "post": "047-kaffeepreise" },
+  { "thema": "Häuserpreise", "bereich": "Wohnen", "quelle": "Eurostat prc_hpi_a / Destatis 61262", "post": "048-haeuserpreise" }
 ]

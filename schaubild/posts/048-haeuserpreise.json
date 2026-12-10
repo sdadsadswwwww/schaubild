@@ -1,0 +1,323 @@
+{
+ "nr": "048",
+ "titel": "Häuserpreise seit 2010",
+ "reel": {
+  "frage": "Um wie viel teurer wurde Wohneigentum seit 2010?",
+  "unter": "mehr als 2010",
+  "lauf": {
+   "was": "Häuserpreisindex, 2015 = 100"
+  },
+  "figur": {
+   "marken": [
+    {
+     "jahr": 2010,
+     "text": "2010: 83,9",
+     "anker": "start"
+    },
+    {
+     "jahr": 2025,
+     "text": "2025: 152,7",
+     "anker": "end",
+     "seite": "unten"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Häuser und Wohnungen",
+   "zahl": "Gut 80 %",
+   "headline": "mehr kostet Wohneigentum als 2010",
+   "text": [
+    "Der Häuserpreisindex lag 2025 bei <em>152,7</em> Punkten, im Jahr 2010 bei 83,9."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 170,
+    "reihen": [
+     {
+      "von": 2010,
+      "werte": [
+       83.9,
+       86.8,
+       89.8,
+       92.6,
+       95.5,
+       100.0,
+       107.5,
+       114.1,
+       121.7,
+       128.7,
+       138.7,
+       154.7,
+       164.1,
+       150.3,
+       148.0,
+       152.7
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2010,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2010,
+      "text": "83,9",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "152,7",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Häuserpreisindex · 2010 bis 2025",
+   "headline": "Der Gipfel lag im Jahr 2022",
+   "text": [
+    "Danach fielen die Preise zwei Jahre lang. 2025 stiegen sie wieder, um <em>3,2 Prozent</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 170,
+    "reihen": [
+     {
+      "von": 2010,
+      "werte": [
+       83.9,
+       86.8,
+       89.8,
+       92.6,
+       95.5,
+       100.0,
+       107.5,
+       114.1,
+       121.7,
+       128.7,
+       138.7,
+       154.7,
+       164.1,
+       150.3,
+       148.0,
+       152.7
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 50,
+      "text": "50"
+     },
+     {
+      "wert": 100,
+      "text": ""
+     },
+     {
+      "wert": 150,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2022,
+      "text": "2022: 164,1",
+      "anker": "middle"
+     },
+     {
+      "jahr": 2010,
+      "text": "2010: 83,9",
+      "anker": "start"
+     }
+    ]
+   },
+   "fuss": "Wohnimmobilien, 2015 = 100. 152,7 : 83,9 = 1,82, also plus 82 %."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Bestand und Neubau · 2010 bis 2025",
+   "headline": "Bestand gab stärker nach",
+   "text": [
+    "2023 sanken die Preise bestehender Häuser und Wohnungen um 9,4 Prozent. Neubauten gaben <em>weniger</em> nach."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 170,
+    "reihen": [
+     {
+      "von": 2010,
+      "werte": [
+       83.9,
+       86.7,
+       89.7,
+       92.8,
+       95.6,
+       100.0,
+       107.6,
+       114.5,
+       122.2,
+       129.8,
+       140.2,
+       157.5,
+       167.0,
+       151.3,
+       148.2,
+       153.0
+      ],
+      "akzent": true,
+      "name": "Bestand",
+      "nameBei": {
+       "jahr": 2014,
+       "dy": -30
+      }
+     },
+     {
+      "von": 2010,
+      "werte": [
+       83.6,
+       87.8,
+       90.3,
+       91.4,
+       94.8,
+       100.0,
+       106.9,
+       111.8,
+       118.9,
+       122.9,
+       130.4,
+       140.0,
+       148.7,
+       145.0,
+       145.7,
+       150.0
+      ],
+      "name": "Neubau",
+      "nameBei": {
+       "jahr": 2019,
+       "dy": 40
+      }
+     }
+    ],
+    "jahre": [
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 50,
+      "text": "50"
+     },
+     {
+      "wert": 100,
+      "text": ""
+     },
+     {
+      "wert": 150,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2022,
+      "text": "167,0",
+      "anker": "middle"
+     },
+     {
+      "reihe": 1,
+      "jahr": 2025,
+      "text": "150,0",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Preisindizes, 2015 = 100. Bestand: Käufe bestehender Wohnimmobilien."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Preise für Wohneigentum",
+   "headline": "Das stärkste Plus kam 2021",
+   "punkte": [
+    {
+     "wert": "+11,6 %",
+     "name": "Anstieg im Jahr 2021",
+     "zusatz": "stärkster Anstieg ab 2006"
+    },
+    {
+     "wert": "−6,9 %",
+     "name": "unter dem Stand von 2022",
+     "zusatz": "2022: 164,1 · 2025: 152,7"
+    },
+    {
+     "wert": "+0,6 %",
+     "name": "im 2. Quartal 2026",
+     "zusatz": "zum Vorjahresquartal, vorläufig"
+    }
+   ],
+   "fuss": "Häuserpreisindex. Quartalswert 2026 laut Destatis."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Häuserpreisindex, jährliche Daten, Index 2015 = 100 und Veränderungsrate, insgesamt, bestehender und neu gebauter Wohnraum, Deutschland (prc_hpi_a), Stand 1.10.2026",
+  "Statistisches Bundesamt (Destatis): Häuserpreisindex, Jahresdurchschnitte und Vierteljahreswerte, 2025 = 100, Stand 24.9.2026 (ab 2026 vorläufig)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Wohneigentum kostete 2025 in Deutschland gut 80 Prozent mehr als 2010. Der Häuserpreisindex stieg von 83,9 auf 152,7 Punkte.",
+  "Nach dem Höchststand 2022 fielen die Preise zwei Jahre lang. 2025 legten sie wieder um 3,2 Prozent zu.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "immobilienpreise",
+  "immobilien",
+  "wohnen",
+  "eigenheim",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

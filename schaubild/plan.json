@@ -48,6 +48,7 @@
     { "datum": "2026-12-27", "post": "045-heiratsalter", "freigabe": true, "erstellt": "2026-12-09T05:50" },
     { "datum": "2026-12-28", "post": "046-weizenernte", "freigabe": true, "erstellt": "2026-12-10T05:48" },
     { "datum": "2026-12-29", "post": "047-kaffeepreise", "freigabe": true, "erstellt": "2026-12-10T05:54" },
-    { "datum": "2026-12-30", "post": "043-sonnenschein", "freigabe": true, "erstellt": "2026-12-08T05:49" }
+    { "datum": "2026-12-30", "post": "043-sonnenschein", "freigabe": true, "erstellt": "2026-12-08T05:49" },
+    { "datum": "2026-12-31", "post": "048-haeuserpreise", "freigabe": true, "erstellt": "2026-12-10T05:57" }
   ]
 }
