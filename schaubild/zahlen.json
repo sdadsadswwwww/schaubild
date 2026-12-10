@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-09T07:18",
+  "stand": "2026-12-10T07:26",
   "konto": {
     "follower": 4,
-    "beitraege": 49
+    "beitraege": 51
   },
   "medien": [
     {
@@ -393,6 +393,22 @@
       "post": "025-stromverbrauch",
       "art": "carousel",
       "datum": "2026-12-08",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "026-uebernachtungen",
+      "art": "reel",
+      "datum": "2026-12-09",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "026-uebernachtungen",
+      "art": "carousel",
+      "datum": "2026-12-09",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
