@@ -1,0 +1,298 @@
+{
+ "nr": "054",
+ "titel": "Spargel seit 2000",
+ "reel": {
+  "frage": "Wie viele Jahre in Folge sank die Spargelfläche?",
+  "unter": "Rückgang",
+  "lauf": {
+   "was": "Hektar Spargel"
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Spargel in Deutschland",
+   "zahl": "7 Jahre",
+   "headline": "in Folge schrumpfte die Spargelfläche",
+   "text": [
+    "Auf <em>19 220 Hektar</em> wuchs 2025 erntereifer Spargel, 2018 auf 23 410."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 24000,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       11600,
+       12900,
+       14200,
+       15100,
+       16700,
+       18100,
+       18410,
+       18610,
+       18440,
+       18190,
+       18790,
+       18610,
+       19330,
+       19630,
+       20120,
+       20590,
+       22270,
+       23190,
+       23410,
+       22980,
+       22410,
+       22280,
+       21270,
+       20370,
+       19760,
+       19220
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "11 600",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "19 220",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Spargelfläche · 2000 bis 2025",
+   "headline": "Von 2000 bis 2018 verdoppelt",
+   "text": [
+    "Seitdem schrumpfte die Fläche Jahr für Jahr, zusammen um <em>gut ein Sechstel</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 24000,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       11600,
+       12900,
+       14200,
+       15100,
+       16700,
+       18100,
+       18410,
+       18610,
+       18440,
+       18190,
+       18790,
+       18610,
+       19330,
+       19630,
+       20120,
+       20590,
+       22270,
+       23190,
+       23410,
+       22980,
+       22410,
+       22280,
+       21270,
+       20370,
+       19760,
+       19220
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2010,
+     2018,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 10000,
+      "text": "10 000 ha"
+     },
+     {
+      "wert": 20000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "2000: 11 600",
+      "anker": "start"
+     },
+     {
+      "jahr": 2018,
+      "text": "2018: 23 410",
+      "anker": "middle"
+     }
+    ]
+   },
+   "fuss": "Ertragsfähige Fläche in Hektar. 19 220 : 23 410 = 0,82, also minus 18 %."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Spargelernte · 2000 bis 2025",
+   "headline": "Doppelt so viel Ernte wie 2000",
+   "text": [
+    "Am meisten stachen die Betriebe 2018. Im Jahr 2025 waren es <em>knapp 104 000 Tonnen</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 140000,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       50800,
+       52200,
+       57200,
+       65300,
+       72500,
+       82800,
+       81980,
+       94290,
+       92650,
+       98190,
+       92400,
+       103460,
+       102400,
+       103110,
+       114090,
+       113610,
+       120010,
+       130880,
+       133020,
+       130560,
+       117560,
+       119270,
+       110300,
+       111900,
+       108130,
+       103920
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2010,
+     2018,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 50000,
+      "text": "50 000 t"
+     },
+     {
+      "wert": 100000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "2000: 50 800",
+      "anker": "start"
+     },
+     {
+      "jahr": 2018,
+      "text": "2018: 133 020",
+      "anker": "middle"
+     }
+    ]
+   },
+   "fuss": "Erntemenge in Tonnen."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Spargel und Erdbeeren",
+   "headline": "Auch Erdbeerfelder schrumpfen",
+   "punkte": [
+    {
+     "wert": "−34,9 %",
+     "name": "Erdbeerfläche seit 2013",
+     "zusatz": "2025: 10 140 Hektar"
+    },
+    {
+     "wert": "5,4 t",
+     "name": "Spargel je Hektar 2025",
+     "zusatz": "2000: 4,4 Tonnen"
+    },
+    {
+     "wert": "Platz 2",
+     "name": "größte Gemüsefläche",
+     "zusatz": "nach Speisezwiebeln, laut Destatis"
+    }
+   ],
+   "fuss": "Erdbeeren: Fläche insgesamt. Gemüsefläche: Freiland 2025."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Pflanzliche Erzeugnisse, Anbaufläche und Erntemenge, Spargel (V2600) und Erdbeeren (S0000), Deutschland (apro_cpsh1), Stand 10.12.2026",
+  "Statistisches Bundesamt (Destatis): Pressemitteilung Nr. 065 vom 26.2.2026, Gemüseernte 2025 (Spargel 19 220 Hektar ertragsfähige Fläche, Rang nach Anbaufläche im Freiland)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Auf 19 220 Hektar wuchs 2025 erntereifer Spargel in Deutschland. Die Fläche schrumpfte damit sieben Jahre in Folge, seit 2018 um gut ein Sechstel.",
+  "Geerntet wurden knapp 104 000 Tonnen, doppelt so viel wie im Jahr 2000.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "spargel",
+  "gemuese",
+  "landwirtschaft",
+  "ernte",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
