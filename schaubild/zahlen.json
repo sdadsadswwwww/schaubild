@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-10T07:26",
+  "stand": "2026-12-11T07:17",
   "konto": {
     "follower": 4,
-    "beitraege": 51
+    "beitraege": 53
   },
   "medien": [
     {
@@ -409,6 +409,22 @@
       "post": "026-uebernachtungen",
       "art": "carousel",
       "datum": "2026-12-09",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "027-ausbildung",
+      "art": "reel",
+      "datum": "2026-12-10",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "027-ausbildung",
+      "art": "carousel",
+      "datum": "2026-12-10",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
