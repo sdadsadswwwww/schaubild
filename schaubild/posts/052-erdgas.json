@@ -1,0 +1,292 @@
+{
+ "nr": "052",
+ "titel": "Erdgas im Haushalt",
+ "reel": {
+  "frage": "Wie viel der Energie im Haushalt ist Erdgas?",
+  "unter": "Erdgasanteil",
+  "lauf": {
+   "was": "Anteil Erdgas in %",
+   "stellen": 1
+  },
+  "figur": {
+   "marken": [
+    {
+     "jahr": 1990,
+     "text": "1990: 23,9 %",
+     "anker": "start",
+     "seite": "unten"
+    },
+    {
+     "jahr": 2025,
+     "text": "2025: 36,6 %",
+     "anker": "end",
+     "seite": "unten"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Erdgas in Deutschland",
+   "zahl": "36,6 %",
+   "headline": "der Energie im Haushalt ist Erdgas",
+   "text": [
+    "Haushalte verbrauchten 2025 <em>861 Petajoule</em> Erdgas, mehr als von jedem anderen Energieträger."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 42,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       23.9,
+       27.1,
+       29.0,
+       31.0,
+       32.1,
+       33.1,
+       36.0,
+       33.5,
+       34.8,
+       36.4,
+       36.7,
+       36.3,
+       37.3,
+       37.9,
+       38.3,
+       37.8,
+       36.1,
+       38.9,
+       35.8,
+       37.0,
+       37.8,
+       35.9,
+       36.6,
+       36.8,
+       34.7,
+       36.7,
+       37.9,
+       37.1,
+       38.3,
+       36.9,
+       36.3,
+       40.3,
+       36.6,
+       35.7,
+       35.8,
+       36.6
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1990,
+      "text": "23,9 %",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "36,6 %",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "2025 vorläufig."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Erdgasanteil im Haushalt · 1990 bis 2025",
+   "headline": "Seit 1996 immer über ein Drittel",
+   "text": [
+    "1990 war es knapp ein Viertel. Am höchsten lag der Anteil <em>2021</em> mit gut 40 Prozent."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 42,
+    "reihen": [
+     {
+      "von": 1990,
+      "werte": [
+       23.9,
+       27.1,
+       29.0,
+       31.0,
+       32.1,
+       33.1,
+       36.0,
+       33.5,
+       34.8,
+       36.4,
+       36.7,
+       36.3,
+       37.3,
+       37.9,
+       38.3,
+       37.8,
+       36.1,
+       38.9,
+       35.8,
+       37.0,
+       37.8,
+       35.9,
+       36.6,
+       36.8,
+       34.7,
+       36.7,
+       37.9,
+       37.1,
+       38.3,
+       36.9,
+       36.3,
+       40.3,
+       36.6,
+       35.7,
+       35.8,
+       36.6
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1990,
+     2000,
+     2010,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0 %"
+     },
+     {
+      "wert": 20,
+      "text": "20 %"
+     },
+     {
+      "wert": 40,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1997,
+      "text": "1997: 33,5 %",
+      "anker": "middle",
+      "seite": "unten"
+     },
+     {
+      "jahr": 2021,
+      "text": "2021: 40,3 %",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Erdgas am Endenergieverbrauch der Haushalte. 861 : 2 355 PJ = 36,6 %. 2025 vorläufig."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Energie der Haushalte 2025",
+   "headline": "Gas weit vor Strom und Öl",
+   "text": [
+    "1990 verbrauchten Haushalte mehr Mineralöl als Erdgas. 2025 war es <em>nicht einmal halb so viel</em>."
+   ],
+   "balken": [
+    {
+     "wert": 861.1,
+     "anzeige": "861 PJ",
+     "name": "Erdgas",
+     "akzent": true
+    },
+    {
+     "wert": 477.1,
+     "anzeige": "477 PJ",
+     "name": "Strom",
+     "akzent": false
+    },
+    {
+     "wert": 411.0,
+     "anzeige": "411 PJ",
+     "name": "Erneuerbare",
+     "akzent": false
+    },
+    {
+     "wert": 405.5,
+     "anzeige": "405 PJ",
+     "name": "Mineralöle",
+     "akzent": false
+    }
+   ],
+   "fuss": "Endenergieverbrauch in Petajoule, vorläufig."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Erdgas in ganz Deutschland",
+   "headline": "Das meiste Gas wird importiert",
+   "punkte": [
+    {
+     "wert": "2 804 PJ",
+     "name": "Erdgas insgesamt 2025",
+     "zusatz": "2,8 % mehr als 2024"
+    },
+    {
+     "wert": "−15,1 %",
+     "name": "weniger als 2021",
+     "zusatz": "2021: 3 303 PJ"
+    },
+    {
+     "wert": "4,6 %",
+     "name": "aus deutscher Förderung",
+     "zusatz": "der Rest: Importe"
+    }
+   ],
+   "fuss": "Primärenergieverbrauch Erdgas. 2025 vorläufig."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Arbeitsgemeinschaft Energiebilanzen (AGEB): Auswertungstabellen zur Energiebilanz Deutschland 1990 bis 2025, Tabellen 2.1 und 6.3 (EBD25p2; 2025 vorläufig)",
+  "AGEB: Primärenergieverbrauch in Deutschland 2025, Jahresbericht vom 28.8.2026 (Erdgasbilanz, Haushalte 861 PJ, inländische Förderung 4,6 %)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "36,6 Prozent der Energie, die private Haushalte 2025 verbrauchten, war Erdgas: 861 Petajoule. Kein anderer Energieträger lag höher.",
+  "Seit 1996 liegt der Anteil stets über einem Drittel. 1990 war es knapp ein Viertel.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "erdgas",
+  "heizen",
+  "energie",
+  "gas",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
