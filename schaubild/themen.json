@@ -49,7 +49,7 @@
   { "thema": "Niederschlag im Jahr", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst", "post": "029-niederschlag" },
   { "thema": "Hitzetage", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst" },
   { "thema": "Güterverkehr auf der Schiene", "bereich": "Verkehr", "quelle": "Destatis 46131" },
-  { "thema": "Fahrraddiebstähle", "bereich": "Verkehr", "quelle": "Bundeskriminalamt, Polizeiliche Kriminalstatistik" },
+  { "thema": "Fahrraddiebstähle", "bereich": "Verkehr", "quelle": "Bundeskriminalamt, Polizeiliche Kriminalstatistik", "post": "053-fahrraddiebstahl" },
   { "thema": "Verkaufte Neuwagen nach Antrieb", "bereich": "Verkehr", "quelle": "Kraftfahrt-Bundesamt, Neuzulassungen" },
   { "thema": "Ärztinnen und Ärzte je Einwohner", "bereich": "Gesundheit", "quelle": "Destatis 23621", "post": "036-aerzte" },
   { "thema": "Pflegebedürftige", "bereich": "Gesundheit", "quelle": "Destatis 22421" },
