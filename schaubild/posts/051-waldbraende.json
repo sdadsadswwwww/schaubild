@@ -1,0 +1,273 @@
+{
+ "nr": "051",
+ "titel": "Waldbrände seit 2000",
+ "reel": {
+  "frage": "Wie viel Wald verbrannte 2025 in Deutschland?",
+  "unter": "Hektar Wald",
+  "lauf": {
+   "was": "Hektar Wald verbrannt",
+   "stellen": 0
+  },
+  "stimmung": "ernst",
+  "figur": {
+   "marken": [
+    {
+     "jahr": 2003,
+     "text": "2003: 1 315",
+     "anker": "middle"
+    },
+    {
+     "jahr": 2022,
+     "text": "2022: 3 058",
+     "anker": "end"
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Waldbrände in Deutschland",
+   "zahl": "2 626",
+   "headline": "Hektar Wald verbrannten 2025",
+   "text": [
+    "Das war gut dreimal so viel wie im Schnitt der Jahre 1991 bis 2024: <em>844 Hektar</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 3100,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       581,
+       122,
+       122,
+       1315,
+       274,
+       183,
+       482,
+       256,
+       539,
+       262,
+       522,
+       214,
+       269,
+       199,
+       120,
+       526,
+       283,
+       394.78,
+       2348.81,
+       2711.1,
+       367.66,
+       147.81,
+       3057.96,
+       1240.28,
+       334.03,
+       2626.25
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "581",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "2 626",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Waldbrandfläche · 2000 bis 2025",
+   "headline": "Große Brandjahre häufen sich",
+   "text": [
+    "Die vier Jahre mit der größten Brandfläche seit 2000 liegen alle <em>nach 2017</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 3100,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       581,
+       122,
+       122,
+       1315,
+       274,
+       183,
+       482,
+       256,
+       539,
+       262,
+       522,
+       214,
+       269,
+       199,
+       120,
+       526,
+       283,
+       394.78,
+       2348.81,
+       2711.1,
+       367.66,
+       147.81,
+       3057.96,
+       1240.28,
+       334.03,
+       2626.25
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2010,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 1000,
+      "text": ""
+     },
+     {
+      "wert": 2000,
+      "text": "2 000 ha"
+     },
+     {
+      "wert": 3000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2003,
+      "text": "2003: 1 315",
+      "anker": "middle"
+     },
+     {
+      "jahr": 2022,
+      "text": "2022: 3 058",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Verbrannte Waldfläche in Hektar. 2 626 : 844 = 3,11; 844 ist der Schnitt 1991 bis 2024."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Waldbrandfläche 2025 nach Ländern",
+   "headline": "Sachsen traf es am stärksten",
+   "text": [
+    "Laut BLE lag das an einem Großbrand in der Gohrischheide. Er erfasste <em>rund 1 870 Hektar</em>."
+   ],
+   "balken": [
+    {
+     "wert": 1893.55,
+     "anzeige": "1 894 ha",
+     "name": "Sachsen",
+     "akzent": true
+    },
+    {
+     "wert": 252.26,
+     "anzeige": "252 ha",
+     "name": "Brandenburg",
+     "akzent": false
+    },
+    {
+     "wert": 224.04,
+     "anzeige": "224 ha",
+     "name": "Bayern",
+     "akzent": false
+    },
+    {
+     "wert": 85.85,
+     "anzeige": "86 ha",
+     "name": "Thüringen",
+     "akzent": false
+    }
+   ],
+   "fuss": "Einschließlich Bundeswald."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Waldbrände 2025",
+   "headline": "Im April brannte es am öftesten",
+   "punkte": [
+    {
+     "wert": "1 175",
+     "name": "Waldbrände im Jahr",
+     "zusatz": "mehr als doppelt so viele wie 2024"
+    },
+    {
+     "wert": "233",
+     "name": "Brände im April",
+     "zusatz": "mehr als in jedem anderen Monat"
+    },
+    {
+     "wert": "19 %",
+     "name": "vermutlich Brandstiftung",
+     "zusatz": "227 der 1 175 Brände"
+    }
+   ],
+   "fuss": "Anzahl der Waldbrände 2025. 2024: 563 Brände."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Bundesanstalt für Landwirtschaft und Ernährung (BLE): Waldbrandstatistik der Bundesrepublik Deutschland für das Jahr 2025, Übersichten 1 B, 2 B, 5 B und 7 A, Stand 20.7.2026",
+  "BLE: Pressemitteilung Nr. 38 vom 30.6.2026 (Mittel 1991 bis 2024: 844 Hektar, Großbrand in der Gohrischheide)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "2 626 Hektar Wald verbrannten 2025 in Deutschland, gut dreimal so viel wie im Schnitt seit 1991. Mehr war es nur 1992, 2019 und 2022.",
+  "Die Zahl der Brände verdoppelte sich auf 1 175. Ein Großbrand in Sachsen machte gut sieben Zehntel der Fläche aus.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "waldbrand",
+  "wald",
+  "waldbrandgefahr",
+  "natur",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
