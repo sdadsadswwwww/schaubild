@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-11T07:17",
+  "stand": "2026-12-12T07:08",
   "konto": {
     "follower": 4,
-    "beitraege": 53
+    "beitraege": 55
   },
   "medien": [
     {
@@ -425,6 +425,22 @@
       "post": "027-ausbildung",
       "art": "carousel",
       "datum": "2026-12-10",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "029-niederschlag",
+      "art": "reel",
+      "datum": "2026-12-11",
+      "likes": 1,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "029-niederschlag",
+      "art": "carousel",
+      "datum": "2026-12-11",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
