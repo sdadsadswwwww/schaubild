@@ -65,7 +65,7 @@
   { "thema": "Paketsendungen", "bereich": "Wirtschaft", "quelle": "Bundesnetzagentur" },
   { "thema": "Bargeldumlauf", "bereich": "Finanzen", "quelle": "Deutsche Bundesbank", "post": "049-bargeld", "anlass": "01.01.2027: 25 Jahre Euro-Bargeld" },
   { "thema": "Sparquote der privaten Haushalte", "bereich": "Finanzen", "quelle": "Destatis 81000", "post": "041-sparquote" },
-  { "thema": "Steuereinnahmen", "bereich": "Finanzen", "quelle": "Bundesministerium der Finanzen" },
+  { "thema": "Steuereinnahmen", "bereich": "Finanzen", "quelle": "Bundesministerium der Finanzen", "post": "057-steuern" },
   { "thema": "Kaffeeimporte", "bereich": "Konsum", "quelle": "Destatis 51000" },
   { "thema": "Zuckerverbrauch pro Kopf", "bereich": "Konsum", "quelle": "Bundesanstalt für Landwirtschaft und Ernährung" },
   { "thema": "Spargelernte", "bereich": "Landwirtschaft", "quelle": "Destatis 41212", "post": "054-spargel" },

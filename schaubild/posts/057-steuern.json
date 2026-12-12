@@ -1,0 +1,267 @@
+{
+ "nr": "057",
+ "titel": "Steuern seit 1995",
+ "reel": {
+  "frage": "Wie viel Steuern kamen 2025 zusammen?",
+  "unter": "Euro, Höchstwert",
+  "lauf": {
+   "was": "Steuern im Jahr",
+   "teiler": 1000000,
+   "stellen": 2,
+   "nach": "Bio. €"
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Steuereinnahmen in Deutschland",
+   "zahl": "1,05 Bio.",
+   "headline": "Euro Steuern, so viel wie nie",
+   "text": [
+    "2025 kamen <em>1 052,9 Mrd. Euro</em> Steuern zusammen, rund 12 600 Euro je Einwohner."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 1100000,
+    "reihen": [
+     {
+      "von": 1995,
+      "werte": [
+       447812.3,
+       441250.2,
+       432179.4,
+       451293.7,
+       486187.0,
+       504188.0,
+       482663.0,
+       478947.0,
+       485199.0,
+       485585.0,
+       499049.0,
+       537587.0,
+       586683.0,
+       606851.0,
+       576710.0,
+       576509.0,
+       624137.0,
+       650813.0,
+       675304.0,
+       701458.0,
+       734866.0,
+       770150.0,
+       806036.0,
+       839889.0,
+       866346.0,
+       815868.0,
+       914309.0,
+       983750.0,
+       980403.0,
+       1012663.0,
+       1052883.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1995,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1995,
+      "text": "0,45 Bio. €",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "1,05 Bio. €",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Steuereinnahmen · 1995 bis 2025",
+   "headline": "Seit 1995 mehr als verdoppelt",
+   "text": [
+    "Weniger als im Jahr davor kam zuletzt 2023 herein. Im Jahr 2020 fiel die Summe um <em>gut 50 Mrd. Euro</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 1100000,
+    "reihen": [
+     {
+      "von": 1995,
+      "werte": [
+       447812.3,
+       441250.2,
+       432179.4,
+       451293.7,
+       486187.0,
+       504188.0,
+       482663.0,
+       478947.0,
+       485199.0,
+       485585.0,
+       499049.0,
+       537587.0,
+       586683.0,
+       606851.0,
+       576710.0,
+       576509.0,
+       624137.0,
+       650813.0,
+       675304.0,
+       701458.0,
+       734866.0,
+       770150.0,
+       806036.0,
+       839889.0,
+       866346.0,
+       815868.0,
+       914309.0,
+       983750.0,
+       980403.0,
+       1012663.0,
+       1052883.0
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1995,
+     2005,
+     2015,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 500000,
+      "text": "0,5 Bio. €"
+     },
+     {
+      "wert": 1000000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1995,
+      "text": "1995: 0,45 Bio.",
+      "anker": "start"
+     },
+     {
+      "jahr": 2020,
+      "text": "2020: 0,82 Bio.",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Ab 2023 vorläufig. 1 052,9 Mrd. € : 83,47 Mio. Einwohner = 12 614 €."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Steuern 2025 nach Art",
+   "headline": "Gut die Hälfte aus Einkommen",
+   "text": [
+    "Steuern auf Löhne und Gewinne brachten <em>555 Mrd. Euro</em>. Die Mehrwertsteuer kam auf knapp 311 Mrd."
+   ],
+   "balken": [
+    {
+     "wert": 555235,
+     "anzeige": "555 Mrd. €",
+     "name": "Einkommen und Gewinne",
+     "akzent": true
+    },
+    {
+     "wert": 310694,
+     "anzeige": "311 Mrd. €",
+     "name": "Mehrwertsteuer",
+     "akzent": false
+    },
+    {
+     "wert": 114657,
+     "anzeige": "115 Mrd. €",
+     "name": "übrige Gütersteuern",
+     "akzent": false
+    },
+    {
+     "wert": 40496,
+     "anzeige": "40 Mrd. €",
+     "name": "Produktionsabgaben",
+     "akzent": false
+    }
+   ],
+   "fuss": "Ohne sonstige direkte und vermögenswirksame Steuern."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Steuern im Vergleich zum Vorjahr",
+   "headline": "Die Billion ist überschritten",
+   "punkte": [
+    {
+     "wert": "2024",
+     "name": "erstmals über 1 Billion",
+     "zusatz": "1 012,7 Mrd. Euro"
+    },
+    {
+     "wert": "+4,0 %",
+     "name": "mehr als 2024",
+     "zusatz": "in Euro, ohne Preisbereinigung"
+    },
+    {
+     "wert": "+54 %",
+     "name": "vermögenswirksame Steuern",
+     "zusatz": "2025: 15,4 Mrd. Euro"
+    }
+   ],
+   "fuss": "Alle Werte vorläufig, Steuern mit EU-Anteil."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Hauptsteueraggregate der volkswirtschaftlichen Gesamtrechnungen, Steuereinnahmen insgesamt und nach Steuerarten, Staat und Institutionen der EU, Deutschland (gov_10a_taxag), Stand 5.11.2026 (2023 bis 2025 vorläufig)",
+  "Eurostat: Staatseinnahmen, Staatsausgaben und Hauptaggregate, Sektor Staat, Deutschland (gov_10a_main), Stand 21.10.2026",
+  "Statistisches Bundesamt (Destatis): Bevölkerung nach dem Gebietsstand, 31.12.2025: 83 467 117 Einwohner",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "1 052,9 Milliarden Euro Steuern kamen 2025 in Deutschland zusammen, so viel wie nie. Das sind rund 12 600 Euro je Einwohner.",
+  "Gut die Hälfte stammt aus Steuern auf Einkommen und Gewinne. Seit 1995 hat sich die Summe mehr als verdoppelt.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "steuern",
+  "finanzen",
+  "staatshaushalt",
+  "wirtschaft",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
