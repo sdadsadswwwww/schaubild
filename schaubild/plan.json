@@ -55,6 +55,7 @@
     { "datum": "2027-01-03", "post": "052-erdgas", "freigabe": true, "erstellt": "2026-12-11T05:53" },
     { "datum": "2027-01-04", "post": "053-fahrraddiebstahl", "freigabe": true, "erstellt": "2026-12-11T05:58" },
     { "datum": "2027-01-05", "post": "054-spargel", "freigabe": true, "erstellt": "2026-12-11T06:00" },
-    { "datum": "2027-01-06", "post": "051-waldbraende", "freigabe": true, "erstellt": "2026-12-11T05:46" }
+    { "datum": "2027-01-06", "post": "051-waldbraende", "freigabe": true, "erstellt": "2026-12-11T05:46" },
+    { "datum": "2027-01-07", "post": "055-kita", "freigabe": true, "erstellt": "2026-12-12T05:45" }
   ]
 }

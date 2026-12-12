@@ -41,7 +41,7 @@
   { "thema": "Weinerzeugung", "bereich": "Landwirtschaft", "quelle": "Destatis 41255" },
   { "thema": "Mieten (Index der Nettokaltmieten)", "bereich": "Wohnen", "quelle": "Destatis 61111", "post": "032-mieten" },
   { "thema": "Pendler zur Arbeit", "bereich": "Arbeit", "quelle": "Bundesagentur für Arbeit, Pendlerstatistik" },
-  { "thema": "Kinder in Kindertagesbetreuung", "bereich": "Familie", "quelle": "Destatis 22541" },
+  { "thema": "Kinder in Kindertagesbetreuung", "bereich": "Familie", "quelle": "Destatis 22541", "post": "055-kita" },
   { "thema": "Durchschnittliches Heiratsalter", "bereich": "Bevölkerung", "quelle": "Destatis 12611", "post": "045-heiratsalter" },
   { "thema": "Bruttomonatsverdienste", "bereich": "Arbeit", "quelle": "Destatis 62111", "post": "040-verdienste" },
   { "thema": "Teilzeitquote", "bereich": "Arbeit", "quelle": "Destatis Mikrozensus 12211", "post": "031-teilzeit" },

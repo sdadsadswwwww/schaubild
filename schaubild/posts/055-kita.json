@@ -1,0 +1,257 @@
+{
+ "nr": "055",
+ "titel": "Kita-Kinder seit 2006",
+ "reel": {
+  "frage": "Wie viel mehr Kinder gehen in die Kita als 2006?",
+  "unter": "mehr als 2006",
+  "lauf": {
+   "was": "Kinder in Kitas",
+   "teiler": 1000000,
+   "stellen": 2,
+   "nach": "Mio."
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Kinder in Kitas",
+   "zahl": "Gut 30 %",
+   "headline": "mehr Kita-Kinder als 2006",
+   "text": [
+    "Am 1. März 2026 gingen <em>3 848 756</em> Kinder in eine Kita, 2006 rund 2,95 Mio."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 4100000,
+    "reihen": [
+     {
+      "von": 2006,
+      "werte": [
+       2954928,
+       2981993,
+       3017896,
+       3050916,
+       3078901,
+       3122700,
+       3163599,
+       3213165,
+       3285126,
+       3341786,
+       3413553,
+       3499206,
+       3577595,
+       3663344,
+       3752422,
+       3777855,
+       3853586,
+       3926423,
+       3937137,
+       3913417,
+       3848756
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2006,
+     2026
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2006,
+      "text": "2,95 Mio.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2026,
+      "text": "3,85 Mio.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Kinder in Kitas · 2006 bis 2026",
+   "headline": "Nach 2024 ging es abwärts",
+   "text": [
+    "Bis 2024 kamen jedes Jahr Kinder dazu. Seitdem sank die Zahl zweimal, zusammen um <em>gut 88 000</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 4100000,
+    "reihen": [
+     {
+      "von": 2006,
+      "werte": [
+       2954928,
+       2981993,
+       3017896,
+       3050916,
+       3078901,
+       3122700,
+       3163599,
+       3213165,
+       3285126,
+       3341786,
+       3413553,
+       3499206,
+       3577595,
+       3663344,
+       3752422,
+       3777855,
+       3853586,
+       3926423,
+       3937137,
+       3913417,
+       3848756
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2006,
+     2010,
+     2015,
+     2020,
+     2026
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 1000000,
+      "text": "1 Mio."
+     },
+     {
+      "wert": 2000000,
+      "text": ""
+     },
+     {
+      "wert": 3000000,
+      "text": ""
+     },
+     {
+      "wert": 4000000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2006,
+      "text": "2006: 2,95 Mio.",
+      "anker": "start"
+     },
+     {
+      "jahr": 2024,
+      "text": "2024: 3,94 Mio.",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Kinder in Kitas, Krippen und Horten am 1. März. 3 848 756 : 2 954 928 = 1,30."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Betreuungsquote unter 3 Jahren 2026",
+   "headline": "Im Osten öfter in die Krippe",
+   "text": [
+    "Im Osten samt Berlin hatte <em>mehr als die Hälfte</em> einen Platz, im Westen gut jedes dritte Kind."
+   ],
+   "balken": [
+    {
+     "wert": 58.8,
+     "anzeige": "58,8 %",
+     "name": "Mecklenburg-Vorpommern",
+     "akzent": false
+    },
+    {
+     "wert": 57.6,
+     "anzeige": "57,6 %",
+     "name": "Sachsen-Anhalt",
+     "akzent": false
+    },
+    {
+     "wert": 37.2,
+     "anzeige": "37,2 %",
+     "name": "Deutschland",
+     "akzent": true
+    },
+    {
+     "wert": 31.7,
+     "anzeige": "31,7 %",
+     "name": "Baden-Württemberg",
+     "akzent": false
+    }
+   ],
+   "fuss": "Betreute Kinder unter 3, Kita und Tagespflege, 1.3.2026."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Kitas und Personal",
+   "headline": "Erstmals weniger Kitas",
+   "punkte": [
+    {
+     "wert": "60 951",
+     "name": "Kitas am 1. März 2026",
+     "zusatz": "80 weniger als 2025, erstmals seit 2006"
+    },
+    {
+     "wert": "−5,6 %",
+     "name": "Unter 3 in Betreuung",
+     "zusatz": "drittes Minus in Folge"
+    },
+    {
+     "wert": "8,6 %",
+     "name": "Männer im Kita-Personal",
+     "zusatz": "2014 waren es 4,9 %"
+    }
+   ],
+   "fuss": "Unter 3: Kita und Tagespflege, Veränderung zum Vorjahr."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Statistik 22541, Tabelle Tageseinrichtungen, Beschäftigte, Tagespflegepersonen und betreute Kinder ab 2014, Stand 29.9.2026",
+  "Destatis: Kinder und tätige Personen in Tageseinrichtungen und in öffentlich geförderter Kindertagespflege am 01.03.2022, Zeitreihe ZR5 (Kinder in Tageseinrichtungen 2006 bis 2013)",
+  "Destatis: Tabellen Kinder in Kindertagesbetreuung nach verschiedenen Merkmalen und Betreuungsquote von Kindern unter 6 Jahren nach Bundesländern, Stichtag 1.3.2026",
+  "Destatis: Pressemitteilung Nr. 342 vom 29.9.2026, Kindertagesbetreuung 2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "3 848 756 Kinder gingen am 1. März 2026 in Deutschland in eine Kita, gut 30 Prozent mehr als 2006. Am meisten waren es 2024.",
+  "Bei den unter Dreijährigen hatte im Osten mehr als jedes zweite Kind einen Betreuungsplatz, im Westen gut jedes dritte.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "kita",
+  "kinderbetreuung",
+  "familie",
+  "eltern",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
