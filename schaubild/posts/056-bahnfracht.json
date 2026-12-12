@@ -1,0 +1,283 @@
+{
+ "nr": "056",
+ "titel": "Bahnfracht seit 1991",
+ "reel": {
+  "frage": "Wie viel Fracht fährt die Bahn je Einwohner?",
+  "unter": "je Einwohner",
+  "lauf": {
+   "was": "Bahnfracht im Jahr",
+   "teiler": 1000,
+   "stellen": 1,
+   "nach": "Mio. t"
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Güterverkehr auf der Schiene",
+   "zahl": "Knapp 4 t",
+   "headline": "Fracht je Einwohner fuhr die Bahn",
+   "text": [
+    "Die Bahn beförderte 2025 <em>327,95 Mio. Tonnen</em> Güter, 2,8 % weniger als im Jahr davor."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 430000,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       415500,
+       379900,
+       329200,
+       336830,
+       333100,
+       319479,
+       321500,
+       308704,
+       290700,
+       299100,
+       291100,
+       289205,
+       303757,
+       310261,
+       315576,
+       344270,
+       359299,
+       369525,
+       311014,
+       354328,
+       374027,
+       365036,
+       372768,
+       363975,
+       366318,
+       346741,
+       333271,
+       340626,
+       339062,
+       320306,
+       357877,
+       359026,
+       337111,
+       337515,
+       327952
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "415,5 Mio. t",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "328,0 Mio. t",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Bahnfracht · 1991 bis 2025",
+   "headline": "Seit 2005 ein Auf und Ab",
+   "text": [
+    "Nach 1991 brach die Menge ein. Seit 2005 lag sie stets zwischen <em>310 und 375 Mio. Tonnen</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 430000,
+    "reihen": [
+     {
+      "von": 1991,
+      "werte": [
+       415500,
+       379900,
+       329200,
+       336830,
+       333100,
+       319479,
+       321500,
+       308704,
+       290700,
+       299100,
+       291100,
+       289205,
+       303757,
+       310261,
+       315576,
+       344270,
+       359299,
+       369525,
+       311014,
+       354328,
+       374027,
+       365036,
+       372768,
+       363975,
+       366318,
+       346741,
+       333271,
+       340626,
+       339062,
+       320306,
+       357877,
+       359026,
+       337111,
+       337515,
+       327952
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1991,
+     2000,
+     2010,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 100000,
+      "text": "100 Mio. t"
+     },
+     {
+      "wert": 200000,
+      "text": ""
+     },
+     {
+      "wert": 300000,
+      "text": ""
+     },
+     {
+      "wert": 400000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1991,
+      "text": "1991: 415,5",
+      "anker": "start"
+     },
+     {
+      "jahr": 2002,
+      "text": "2002: 289,2",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Größere Bahnunternehmen. 327,95 Mio. t : 83,47 Mio. Einwohner = 3,93 t."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Beförderte Güter 2025",
+   "headline": "Lkw fahren gut achtmal so viel",
+   "text": [
+    "Lastwagen aus Deutschland luden <em>gut 2,8 Mrd. Tonnen</em>. Binnenschiffe kamen auf gut die Hälfte der Bahnmenge."
+   ],
+   "balken": [
+    {
+     "wert": 2804329,
+     "anzeige": "2,80 Mrd. t",
+     "name": "Lkw aus Deutschland",
+     "akzent": false
+    },
+    {
+     "wert": 327952,
+     "anzeige": "328 Mio. t",
+     "name": "Eisenbahn",
+     "akzent": true
+    },
+    {
+     "wert": 279595,
+     "anzeige": "280 Mio. t",
+     "name": "Seeschiff",
+     "akzent": false
+    },
+    {
+     "wert": 171594,
+     "anzeige": "172 Mio. t",
+     "name": "Binnenschiff",
+     "akzent": false
+    }
+   ],
+   "fuss": "Beförderungsmenge 2025. Lkw: in Deutschland zugelassen."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Wohin die Bahnfracht fährt",
+   "headline": "Zwei Drittel bleiben im Land",
+   "punkte": [
+    {
+     "wert": "66,5 %",
+     "name": "nur im Inland",
+     "zusatz": "Start und Ziel in Deutschland"
+    },
+    {
+     "wert": "−8,6 %",
+     "name": "Empfang aus dem Ausland",
+     "zusatz": "2025 im Vergleich zu 2024"
+    },
+    {
+     "wert": "5,7 %",
+     "name": "auf der Durchreise",
+     "zusatz": "Transit durch Deutschland"
+    }
+   ],
+   "fuss": "Anteile an der Beförderungsmenge 2025."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Statistisches Bundesamt (Destatis): Schienen-Güterverkehrsstatistik 46131, Monatserhebung bei größeren Unternehmen, Tabelle Güterbeförderung im Eisenbahnverkehr, Grundzahlen (Beförderungsmenge 1950 bis 2025)",
+  "Destatis: Tabelle Beförderungsmenge nach Hauptverkehrsrelationen und Verkehrsträgern 2025 (Eisenbahn, Binnenschifffahrt, Seeverkehr; Straßenverkehr inländischer Lkw: Kraftfahrt-Bundesamt)",
+  "Destatis: Bevölkerung nach dem Gebietsstand, 31.12.2025: 83 467 117 Einwohner",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Die Bahn beförderte 2025 in Deutschland 327,95 Mio. Tonnen Güter, 2,8 Prozent weniger als im Jahr davor. Das sind knapp 4 Tonnen je Einwohner.",
+  "Lastwagen aus Deutschland luden gut achtmal so viel, Binnenschiffe gut die Hälfte der Bahnmenge.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "gueterverkehr",
+  "bahn",
+  "logistik",
+  "schiene",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

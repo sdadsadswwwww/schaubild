@@ -48,7 +48,7 @@
   { "thema": "Wasserverbrauch pro Kopf", "bereich": "Umwelt", "quelle": "Destatis 32211" },
   { "thema": "Niederschlag im Jahr", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst", "post": "029-niederschlag" },
   { "thema": "Hitzetage", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst" },
-  { "thema": "Güterverkehr auf der Schiene", "bereich": "Verkehr", "quelle": "Destatis 46131" },
+  { "thema": "Güterverkehr auf der Schiene", "bereich": "Verkehr", "quelle": "Destatis 46131", "post": "056-bahnfracht" },
   { "thema": "Fahrraddiebstähle", "bereich": "Verkehr", "quelle": "Bundeskriminalamt, Polizeiliche Kriminalstatistik", "post": "053-fahrraddiebstahl" },
   { "thema": "Verkaufte Neuwagen nach Antrieb", "bereich": "Verkehr", "quelle": "Kraftfahrt-Bundesamt, Neuzulassungen" },
   { "thema": "Ärztinnen und Ärzte je Einwohner", "bereich": "Gesundheit", "quelle": "Destatis 23621", "post": "036-aerzte" },
