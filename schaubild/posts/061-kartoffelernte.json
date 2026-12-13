@@ -1,0 +1,313 @@
+{
+ "nr": "061",
+ "titel": "Kartoffelernte seit 2000",
+ "reel": {
+  "frage": "Um wie viel sank die Kartoffelernte 2026?",
+  "unter": "weniger als 2025",
+  "lauf": {
+   "was": "Kartoffelernte im Jahr",
+   "teiler": 1000,
+   "stellen": 1,
+   "nach": "Mio. t"
+  },
+  "figur": {
+   "ymin": 0,
+   "ymax": 14500,
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 5000,
+     "text": "5 Mio. t"
+    },
+    {
+     "wert": 10000,
+     "text": ""
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Kartoffeln aus Deutschland",
+   "zahl": "24,8 %",
+   "headline": "weniger Kartoffeln als im Vorjahr",
+   "text": [
+    "2026 ernteten die Betriebe voraussichtlich <em>10,4 Mio. Tonnen</em>, 2025 noch 13,9 Mio."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 14500,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       13193.0,
+       11502.8,
+       11113.9,
+       9915.7,
+       13043.6,
+       11624.3,
+       10030.6,
+       11643.8,
+       11369.0,
+       11683.1,
+       10143.09,
+       11837.2,
+       10665.6,
+       9669.7,
+       11607.3,
+       10370.2,
+       10772.1,
+       11720.0,
+       8920.8,
+       10602.2,
+       11715.1,
+       11312.1,
+       10683.4,
+       11607.3,
+       12703.3,
+       13870.7,
+       10428.5
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2026
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2000,
+      "text": "13,2",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2026,
+      "text": "10,4",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "In Mio. Tonnen, 2026 vorläufig."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Kartoffelernte · 2000 bis 2026",
+   "headline": "2025 so viel wie nie seit 2000",
+   "text": [
+    "Destatis nennt vor allem Hitze und Trockenheit im Sommer 2026 als Grund für den Einbruch."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 14500,
+    "reihen": [
+     {
+      "von": 2000,
+      "werte": [
+       13193.0,
+       11502.8,
+       11113.9,
+       9915.7,
+       13043.6,
+       11624.3,
+       10030.6,
+       11643.8,
+       11369.0,
+       11683.1,
+       10143.09,
+       11837.2,
+       10665.6,
+       9669.7,
+       11607.3,
+       10370.2,
+       10772.1,
+       11720.0,
+       8920.8,
+       10602.2,
+       11715.1,
+       11312.1,
+       10683.4,
+       11607.3,
+       12703.3,
+       13870.7,
+       10428.5
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2000,
+     2010,
+     2020,
+     2026
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 5000,
+      "text": "5 Mio. t"
+     },
+     {
+      "wert": 10000,
+      "text": "10 Mio. t"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2025,
+      "text": "2025: 13,9",
+      "anker": "end"
+     },
+     {
+      "jahr": 2018,
+      "text": "2018: 8,9",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Erntemenge in Mio. Tonnen. 2026 vorläufig."
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Ertrag je Hektar · 2010 bis 2026",
+   "headline": "Weniger Knollen je Hektar",
+   "text": [
+    "Ein Hektar brachte 2026 <em>knapp 39 Tonnen</em>. Im Jahr davor waren es rund 46."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 50,
+    "reihen": [
+     {
+      "von": 2010,
+      "werte": [
+       39.88,
+       45.76,
+       44.75,
+       39.83,
+       47.42,
+       43.81,
+       44.42,
+       46.79,
+       35.38,
+       39.03,
+       42.83,
+       43.79,
+       40.11,
+       43.85,
+       45.02,
+       45.96,
+       38.87
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2010,
+     2018,
+     2026
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 20,
+      "text": "20 t"
+     },
+     {
+      "wert": 40,
+      "text": "40 t"
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2018,
+      "text": "2018: 35,4",
+      "seite": "unten"
+     },
+     {
+      "jahr": 2026,
+      "text": "2026: 38,9",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Tonnen je Hektar. 2026 vorläufig."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Kartoffeln 2026",
+   "headline": "Im Laden wurden sie teurer",
+   "punkte": [
+    {
+     "wert": "+11,3 %",
+     "name": "Verbraucherpreis",
+     "zusatz": "September 2026 zum Vorjahresmonat"
+    },
+    {
+     "wert": "268 300",
+     "name": "Hektar Anbaufläche",
+     "zusatz": "11,1 % weniger als 2025"
+    },
+    {
+     "wert": "145 %",
+     "name": "Selbstversorgungsgrad",
+     "zusatz": "2024/25, vorläufig"
+    }
+   ],
+   "fuss": "Selbstversorgung laut BLE, Preise laut Destatis."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Pflanzliche Erzeugnisse, Anbaufläche, Erntemenge und Ertrag, Kartoffeln (R1000), Deutschland (apro_cpsh1), Stand 11.12.2026 (2026 vorläufig)",
+  "Statistisches Bundesamt (Destatis): Pressemitteilung Nr. N070 vom Oktober 2026, Niedrigere Ernte und deutliche Preisanstiege bei Kartoffeln (Ernte 2026: 10,4 Mio. t, −24,8 %; Hitze und Trockenheit; Selbstversorgungsgrad laut BLE)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "10,4 Millionen Tonnen Kartoffeln ernteten die Betriebe 2026 nach vorläufigen Zahlen, 24,8 Prozent weniger als 2025.",
+  "Laut Destatis lag das vor allem an Hitze und Trockenheit im Sommer. Im Laden kosteten Kartoffeln im September 11,3 Prozent mehr als ein Jahr zuvor.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "kartoffeln",
+  "ernte",
+  "landwirtschaft",
+  "lebensmittel",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
