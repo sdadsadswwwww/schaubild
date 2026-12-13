@@ -1,0 +1,265 @@
+{
+ "nr": "060",
+ "titel": "Strompreise seit 1996",
+ "reel": {
+  "frage": "Um wie viel teurer ist Strom als 1996?",
+  "unter": "teurer als 1996",
+  "lauf": {
+   "was": "Preisindex, 2015 = 100"
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Strompreise in Deutschland",
+   "zahl": "178 %",
+   "headline": "teurer als 1996 war Strom 2025",
+   "text": [
+    "Der Preisindex für Strom stieg von 49,5 Punkten 1996 auf <em>137,6</em> im Jahr 2025."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 155,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       49.5,
+       49.8,
+       50.3,
+       52.3,
+       49.8,
+       51.8,
+       54.1,
+       56.8,
+       59.1,
+       61.6,
+       64.0,
+       68.4,
+       73.1,
+       77.6,
+       80.1,
+       86.0,
+       88.4,
+       98.9,
+       100.8,
+       100.0,
+       100.5,
+       102.2,
+       103.4,
+       107.0,
+       110.2,
+       111.7,
+       134.1,
+       150.3,
+       140.7,
+       137.6
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1996,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1996,
+      "text": "49,5",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "137,6",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Strompreisindex · 1996 bis 2025",
+   "headline": "Seit 2023 wieder günstiger",
+   "text": [
+    "2023 lag der Index so hoch wie nie. Seitdem sank er um <em>gut 8 Prozent</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 155,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       49.5,
+       49.8,
+       50.3,
+       52.3,
+       49.8,
+       51.8,
+       54.1,
+       56.8,
+       59.1,
+       61.6,
+       64.0,
+       68.4,
+       73.1,
+       77.6,
+       80.1,
+       86.0,
+       88.4,
+       98.9,
+       100.8,
+       100.0,
+       100.5,
+       102.2,
+       103.4,
+       107.0,
+       110.2,
+       111.7,
+       134.1,
+       150.3,
+       140.7,
+       137.6
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1996,
+     2005,
+     2015,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 50,
+      "text": "50"
+     },
+     {
+      "wert": 100,
+      "text": "100"
+     },
+     {
+      "wert": 150,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1996,
+      "text": "1996: 49,5",
+      "anker": "start"
+     },
+     {
+      "jahr": 2023,
+      "text": "2023: 150,3",
+      "anker": "end"
+     }
+    ]
+   },
+   "fuss": "Verbraucherpreise (HVPI), 2015 = 100. 137,6 : 49,5 = 2,78, also plus 178 %."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Preisanstieg 1996 bis 2025",
+   "headline": "Gas legte noch stärker zu",
+   "text": [
+    "Gas kostete 2025 gut dreieinhalbmal so viel wie 1996. Das Leben insgesamt verteuerte sich um <em>knapp drei Viertel</em>."
+   ],
+   "balken": [
+    {
+     "wert": 271.8,
+     "anzeige": "+272 %",
+     "name": "Gas",
+     "akzent": false
+    },
+    {
+     "wert": 178.0,
+     "anzeige": "+178 %",
+     "name": "Strom",
+     "akzent": true
+    },
+    {
+     "wert": 122.0,
+     "anzeige": "+122 %",
+     "name": "Kraftstoffe",
+     "akzent": false
+    },
+    {
+     "wert": 74.2,
+     "anzeige": "+74 %",
+     "name": "Verbraucherpreise insgesamt",
+     "akzent": false
+    }
+   ],
+   "fuss": "Veränderung der Jahresdurchschnitte, HVPI."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Strompreise im Vergleich",
+   "headline": "2022 kam der stärkste Anstieg",
+   "punkte": [
+    {
+     "wert": "+20,0 %",
+     "name": "von 2021 auf 2022",
+     "zusatz": "größter Anstieg seit 1996"
+    },
+    {
+     "wert": "−2,2 %",
+     "name": "weniger als 2024",
+     "zusatz": "Index 2024: 140,7"
+    },
+    {
+     "wert": "+37,6 %",
+     "name": "mehr als 2015",
+     "zusatz": "Index 2015 = 100"
+    }
+   ],
+   "fuss": "Jährliche Veränderung laut Eurostat."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Eurostat: Harmonisierter Verbraucherpreisindex (HVPI), Jahresdurchschnittsindex 2015 = 100, Elektrizität (CP0451), Gas (CP0452), Kraft- und Schmierstoffe (CP0722) und Gesamtindex, Deutschland (prc_hicp_aind), Stand 6.2.2026",
+  "Eurostat: HVPI, jährliche Veränderungsrate des Jahresdurchschnitts, Elektrizität, Deutschland (prc_hicp_aind: 2022 +20,0 %, 2025 −2,2 %)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "Der Preisindex für Strom lag 2025 bei 137,6 Punkten, 178 Prozent über dem Wert von 1996. Seit dem Höchststand 2023 sinkt er wieder.",
+  "Gas verteuerte sich im selben Zeitraum noch stärker, die Verbraucherpreise insgesamt um 74 Prozent.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "strompreis",
+  "strom",
+  "energiepreise",
+  "inflation",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
