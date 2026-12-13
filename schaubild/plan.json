@@ -59,6 +59,7 @@
     { "datum": "2027-01-07", "post": "055-kita", "freigabe": true, "erstellt": "2026-12-12T05:45" },
     { "datum": "2027-01-08", "post": "056-bahnfracht", "freigabe": true, "erstellt": "2026-12-12T05:55" },
     { "datum": "2027-01-09", "post": "057-steuern", "freigabe": true, "erstellt": "2026-12-12T05:59" },
-    { "datum": "2027-01-10", "post": "058-pflegebeduerftige", "freigabe": true, "erstellt": "2026-12-13T05:44" }
+    { "datum": "2027-01-10", "post": "058-pflegebeduerftige", "freigabe": true, "erstellt": "2026-12-13T05:44" },
+    { "datum": "2027-01-11", "post": "059-rentendauer", "freigabe": true, "erstellt": "2026-12-13T05:52" }
   ]
 }

@@ -78,5 +78,6 @@
   { "thema": "Wohnfläche pro Kopf", "bereich": "Wohnen", "quelle": "Destatis 31231" },
   { "thema": "Kaffeepreise", "bereich": "Preise", "quelle": "Eurostat HVPI (prc_hicp_aind)", "post": "047-kaffeepreise" },
   { "thema": "Häuserpreise", "bereich": "Wohnen", "quelle": "Eurostat prc_hpi_a / Destatis 61262", "post": "048-haeuserpreise" },
-  { "thema": "Erwerbstätigenquote 55 bis 64", "bereich": "Arbeit", "quelle": "Eurostat lfsa_ergan", "post": "050-arbeit-ab-55" }
+  { "thema": "Erwerbstätigenquote 55 bis 64", "bereich": "Arbeit", "quelle": "Eurostat lfsa_ergan", "post": "050-arbeit-ab-55" },
+  { "thema": "Rentenbezugsdauer", "bereich": "Rente", "quelle": "Deutsche Rentenversicherung, Rentenversicherung in Zeitreihen", "post": "059-rentendauer" }
 ]

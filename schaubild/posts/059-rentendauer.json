@@ -1,0 +1,235 @@
+{
+ "nr": "059",
+ "titel": "Rentendauer seit 2010",
+ "reel": {
+  "frage": "Wie lange bekommen Rentner im Schnitt Rente?",
+  "unter": "Jahre Rente",
+  "lauf": {
+   "was": "Jahre Rente im Schnitt"
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Rente in Deutschland",
+   "zahl": "20,7",
+   "headline": "Jahre lang flossen Renten zuletzt",
+   "text": [
+    "Renten, die 2025 endeten, liefen im Schnitt <em>20,7 Jahre</em>, 2010 waren es 18,5."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 22,
+    "reihen": [
+     {
+      "von": 2010,
+      "werte": [
+       18.5,
+       18.3,
+       19.0,
+       19.3,
+       19.3,
+       19.6,
+       19.6,
+       19.9,
+       20.0,
+       19.9,
+       20.2,
+       20.5,
+       20.5,
+       20.5,
+       20.5,
+       20.7
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2010,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2010,
+      "text": "18,5",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "20,7",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Rentenbezugsdauer · 2010 bis 2025",
+   "headline": "Gut zwei Jahre länger als 2010",
+   "text": [
+    "Von 2021 bis 2024 blieb der Schnitt gleich. 2025 stieg er <em>wieder an</em>."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 22,
+    "reihen": [
+     {
+      "von": 2010,
+      "werte": [
+       18.5,
+       18.3,
+       19.0,
+       19.3,
+       19.3,
+       19.6,
+       19.6,
+       19.9,
+       20.0,
+       19.9,
+       20.2,
+       20.5,
+       20.5,
+       20.5,
+       20.5,
+       20.7
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 10,
+      "text": "10 Jahre"
+     },
+     {
+      "wert": 20,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 2010,
+      "text": "2010: 18,5",
+      "anker": "start",
+      "seite": "unten"
+     },
+     {
+      "jahr": 2025,
+      "text": "2025: 20,7",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Renten wegen Alters und Erwerbsminderung, die im jeweiligen Jahr endeten."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Rentenbezugsdauer 2025 in Jahren",
+   "headline": "Frauen im Osten am längsten",
+   "text": [
+    "Frauen in den neuen Ländern bekamen <em>knapp 25 Jahre</em> Rente. Bei Männern im Westen waren es rund 19."
+   ],
+   "balken": [
+    {
+     "wert": 24.7,
+     "anzeige": "24,7",
+     "name": "Frauen, neue Länder",
+     "akzent": true
+    },
+    {
+     "wert": 21.7,
+     "anzeige": "21,7",
+     "name": "Frauen, alte Länder",
+     "akzent": false
+    },
+    {
+     "wert": 19.2,
+     "anzeige": "19,2",
+     "name": "Männer, neue Länder",
+     "akzent": false
+    },
+    {
+     "wert": 19.0,
+     "anzeige": "19,0",
+     "name": "Männer, alte Länder",
+     "akzent": false
+    }
+   ],
+   "fuss": "Renten, die 2025 endeten, nach Gebiet laut DRV."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Wann die Rente beginnt und endet",
+   "headline": "Altersrente ab knapp 65 Jahren",
+   "punkte": [
+    {
+     "wert": "64,7",
+     "name": "Start der Altersrente",
+     "zusatz": "Alter in Jahren, Zugänge 2025"
+    },
+    {
+     "wert": "53,8",
+     "name": "Start bei Erwerbsminderung",
+     "zusatz": "Alter in Jahren, Zugänge 2025"
+    },
+    {
+     "wert": "80,9",
+     "name": "Alter beim Ende der Rente",
+     "zusatz": "Wegfälle 2025, 2010: 78,0"
+    }
+   ],
+   "fuss": "Durchschnitt in Deutschland, laut DRV."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Deutsche Rentenversicherung Bund (DRV): Rentenversicherung in Zeitreihen 2026, Durchschnittliche Rentenbezugsdauer, Versichertenrenten, Statistik Rentenwegfall (Deutschland jährlich ab 2010)",
+  "DRV: Rentenversicherung in Zahlen 2026, Stand 25.6.2026 (Rentenbezugsdauer 2025: 20,7 Jahre, Wegfallsalter, Rentenzugangsalter)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "20,7 Jahre lang wurden Renten im Schnitt gezahlt, die 2025 endeten. 2010 waren es 18,5 Jahre.",
+  "Frauen beziehen ihre Rente länger als Männer, am längsten Frauen in den neuen Ländern mit 24,7 Jahren. Die Altersrente beginnt im Schnitt mit 64,7.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "rente",
+  "altersvorsorge",
+  "rentenversicherung",
+  "ruhestand",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}
