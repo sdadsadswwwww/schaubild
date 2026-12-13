@@ -1,0 +1,270 @@
+{
+ "nr": "058",
+ "titel": "Pflegebedürftige seit 1996",
+ "reel": {
+  "frage": "Wie viele Menschen brauchen heute Pflege?",
+  "unter": "Pflegebedürftige",
+  "lauf": {
+   "was": "Pflegebedürftige",
+   "teiler": 1000000,
+   "stellen": 2,
+   "nach": "Mio."
+  },
+  "stimmung": "ernst"
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Pflege in Deutschland",
+   "zahl": "6,01 Mio.",
+   "headline": "Menschen brauchen Pflege",
+   "text": [
+    "Ende 2025 bekamen <em>6 011 267</em> Menschen Leistungen der Pflegeversicherung, so viele wie nie."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 6300000,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       1546746,
+       1659948,
+       1738118,
+       1826362,
+       1822169,
+       1839602,
+       1888969,
+       1895417,
+       1925703,
+       1951953,
+       1968505,
+       2029285,
+       2113485,
+       2235221,
+       2287799,
+       2317374,
+       2396654,
+       2479590,
+       2568936,
+       2665109,
+       2749201,
+       3301999,
+       3685389,
+       4015192,
+       4322772,
+       4606490,
+       4875337,
+       5236586,
+       5642546,
+       6011267
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1996,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1996,
+      "text": "1,55 Mio.",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "6,01 Mio.",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Pflegebedürftige · 1996 bis 2025",
+   "headline": "Seit 2001 jedes Jahr mehr",
+   "text": [
+    "1996 waren es <em>rund ein Viertel</em> so viele. 2017 lösten Pflegegrade die Pflegestufen ab."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 6300000,
+    "reihen": [
+     {
+      "von": 1996,
+      "werte": [
+       1546746,
+       1659948,
+       1738118,
+       1826362,
+       1822169,
+       1839602,
+       1888969,
+       1895417,
+       1925703,
+       1951953,
+       1968505,
+       2029285,
+       2113485,
+       2235221,
+       2287799,
+       2317374,
+       2396654,
+       2479590,
+       2568936,
+       2665109,
+       2749201,
+       3301999,
+       3685389,
+       4015192,
+       4322772,
+       4606490,
+       4875337,
+       5236586,
+       5642546,
+       6011267
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1996,
+     2005,
+     2015,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 2000000,
+      "text": "2 Mio."
+     },
+     {
+      "wert": 4000000,
+      "text": "4 Mio."
+     },
+     {
+      "wert": 6000000,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1996,
+      "text": "1996: 1,55 Mio.",
+      "anker": "start"
+     },
+     {
+      "jahr": 2016,
+      "text": "2016: 2,75 Mio.",
+      "seite": "oben"
+     }
+    ]
+   },
+   "fuss": "Jahresende, nur soziale Pflegeversicherung. 2007 bis 2009 laut BMG überzeichnet."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Pflegebedürftige Ende 2025 nach Alter",
+   "headline": "Knapp die Hälfte ab 80 Jahren",
+   "text": [
+    "<em>Knapp 2,9 Millionen</em> waren mindestens 80 Jahre alt. Auch Kinder und Jugendliche bekommen Pflegeleistungen."
+   ],
+   "balken": [
+    {
+     "wert": 2851239,
+     "anzeige": "2,85 Mio.",
+     "name": "80 Jahre und älter",
+     "akzent": true
+    },
+    {
+     "wert": 1572177,
+     "anzeige": "1,57 Mio.",
+     "name": "65 bis 79 Jahre",
+     "akzent": false
+    },
+    {
+     "wert": 1138109,
+     "anzeige": "1,14 Mio.",
+     "name": "20 bis 64 Jahre",
+     "akzent": false
+    },
+    {
+     "wert": 449742,
+     "anzeige": "0,45 Mio.",
+     "name": "unter 20 Jahre",
+     "akzent": false
+    }
+   ],
+   "fuss": "Leistungsbeziehende der sozialen Pflegeversicherung am 31.12.2025."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Wer gepflegt wird",
+   "headline": "Sechs von zehn sind Frauen",
+   "punkte": [
+    {
+     "wert": "60,5 %",
+     "name": "sind Frauen",
+     "zusatz": "3,63 Mio. Frauen, 2,38 Mio. Männer"
+    },
+    {
+     "wert": "85,9 %",
+     "name": "werden zu Hause gepflegt",
+     "zusatz": "ambulante Leistungen, nicht im Heim"
+    },
+    {
+     "wert": "+368 721",
+     "name": "mehr als Ende 2024",
+     "zusatz": "ein Plus von 6,5 Prozent"
+    }
+   ],
+   "fuss": "Alle Werte: soziale Pflegeversicherung, Ende 2025."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Bundesministerium für Gesundheit (BMG): Leistungsempfänger der sozialen Pflegeversicherung am Jahresende nach Altersgruppen, 1995 bis 2025, Stand 13.4.2026",
+  "BMG: Leistungsempfänger der sozialen Pflegeversicherung am Jahresende nach Pflegestufen und Pflegegraden, bis 2025, Stand 13.4.2026",
+  "BMG: Zahlen und Fakten zur Pflegeversicherung, Stand Juli 2026 (Leistungsbeziehende 2025: 6 011 267)",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "6 011 267 Menschen bekamen Ende 2025 Leistungen der sozialen Pflegeversicherung, so viele wie nie. Knapp die Hälfte von ihnen war 80 Jahre oder älter.",
+  "1996 waren es gut 1,5 Millionen. Seit 2001 steigt die Zahl jedes Jahr.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "pflege",
+  "pflegeversicherung",
+  "altenpflege",
+  "gesundheit",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

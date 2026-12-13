@@ -52,7 +52,7 @@
   { "thema": "Fahrraddiebstähle", "bereich": "Verkehr", "quelle": "Bundeskriminalamt, Polizeiliche Kriminalstatistik", "post": "053-fahrraddiebstahl" },
   { "thema": "Verkaufte Neuwagen nach Antrieb", "bereich": "Verkehr", "quelle": "Kraftfahrt-Bundesamt, Neuzulassungen" },
   { "thema": "Ärztinnen und Ärzte je Einwohner", "bereich": "Gesundheit", "quelle": "Destatis 23621", "post": "036-aerzte" },
-  { "thema": "Pflegebedürftige", "bereich": "Gesundheit", "quelle": "Destatis 22421" },
+  { "thema": "Pflegebedürftige", "bereich": "Gesundheit", "quelle": "Destatis 22421", "post": "058-pflegebeduerftige" },
   { "thema": "Organspenden", "bereich": "Gesundheit", "quelle": "Deutsche Stiftung Organtransplantation" },
   { "thema": "Schulabgänger ohne Abschluss", "bereich": "Bildung", "quelle": "Destatis 21111" },
   { "thema": "Abiturquote", "bereich": "Bildung", "quelle": "Destatis 21111" },
