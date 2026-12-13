@@ -1,0 +1,381 @@
+{
+ "nr": "062",
+ "titel": "Frosttage seit 1951",
+ "reel": {
+  "frage": "An wie vielen Tagen gab es 2025 Frost?",
+  "unter": "mit Frost 2025",
+  "lauf": {
+   "was": "Frosttage im Jahr",
+   "stellen": 1
+  },
+  "figur": {
+   "marken": [
+    {
+     "jahr": 1951,
+     "text": "1951: 85,6",
+     "anker": "start"
+    },
+    {
+     "jahr": 2025,
+     "text": "82,9",
+     "anker": "end",
+     "seite": "oben"
+    }
+   ],
+   "achse": [
+    {
+     "wert": 0,
+     "text": "0"
+    },
+    {
+     "wert": 50,
+     "text": "50 Tage"
+    },
+    {
+     "wert": 100,
+     "text": ""
+    }
+   ]
+  }
+ },
+ "slides": [
+  {
+   "typ": "cover",
+   "kicker": "Frost in Deutschland",
+   "zahl": "82,9 Tage",
+   "headline": "mit Frost gab es 2025",
+   "text": [
+    "Gemittelt über Deutschland fiel 2025 an <em>82,9</em> Tagen die Temperatur unter null, 1961 bis 1990 an knapp 91."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 125,
+    "reihen": [
+     {
+      "von": 1951,
+      "werte": [
+       85.57,
+       109.43,
+       94.54,
+       96.7,
+       117.22,
+       108.8,
+       83.24,
+       97.04,
+       91.91,
+       81.84,
+       72.64,
+       105.31,
+       112.49,
+       99.82,
+       100.55,
+       83.28,
+       77.05,
+       100.34,
+       115.26,
+       105.06,
+       89.62,
+       92.17,
+       100.8,
+       55.22,
+       78.47,
+       98.31,
+       71.34,
+       92.76,
+       101.19,
+       103.61,
+       99.06,
+       86.69,
+       83.11,
+       95.85,
+       107.96,
+       89.52,
+       97.81,
+       72.73,
+       70.33,
+       61.3,
+       92.48,
+       71.53,
+       88.0,
+       59.9,
+       91.57,
+       118.69,
+       88.99,
+       74.83,
+       73.08,
+       55.14,
+       86.54,
+       67.66,
+       101.43,
+       87.74,
+       93.36,
+       89.79,
+       61.2,
+       76.91,
+       84.75,
+       113.75,
+       83.31,
+       78.82,
+       98.66,
+       56.81,
+       73.65,
+       82.78,
+       76.17,
+       77.35,
+       69.74,
+       62.51,
+       89.36,
+       71.44,
+       65.49,
+       52.02,
+       82.9
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1951,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1951,
+      "text": "85,6",
+      "gross": true,
+      "anker": "start"
+     },
+     {
+      "jahr": 2025,
+      "text": "82,9",
+      "gross": true,
+      "akzent": true,
+      "anker": "end"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "diagramm",
+   "kicker": "Frosttage im Jahr · 1951 bis 2025",
+   "headline": "Ab 1991 gut 9 Tage weniger",
+   "text": [
+    "Am wenigsten Frost gab es 2024 mit <em>rund 52 Tagen</em>. Am meisten fror es 1996."
+   ],
+   "figur": {
+    "fn": "linie",
+    "ymax": 125,
+    "reihen": [
+     {
+      "von": 1951,
+      "werte": [
+       85.57,
+       109.43,
+       94.54,
+       96.7,
+       117.22,
+       108.8,
+       83.24,
+       97.04,
+       91.91,
+       81.84,
+       72.64,
+       105.31,
+       112.49,
+       99.82,
+       100.55,
+       83.28,
+       77.05,
+       100.34,
+       115.26,
+       105.06,
+       89.62,
+       92.17,
+       100.8,
+       55.22,
+       78.47,
+       98.31,
+       71.34,
+       92.76,
+       101.19,
+       103.61,
+       99.06,
+       86.69,
+       83.11,
+       95.85,
+       107.96,
+       89.52,
+       97.81,
+       72.73,
+       70.33,
+       61.3,
+       92.48,
+       71.53,
+       88.0,
+       59.9,
+       91.57,
+       118.69,
+       88.99,
+       74.83,
+       73.08,
+       55.14,
+       86.54,
+       67.66,
+       101.43,
+       87.74,
+       93.36,
+       89.79,
+       61.2,
+       76.91,
+       84.75,
+       113.75,
+       83.31,
+       78.82,
+       98.66,
+       56.81,
+       73.65,
+       82.78,
+       76.17,
+       77.35,
+       69.74,
+       62.51,
+       89.36,
+       71.44,
+       65.49,
+       52.02,
+       82.9
+      ],
+      "akzent": true,
+      "flaeche": true
+     }
+    ],
+    "jahre": [
+     1951,
+     1970,
+     1990,
+     2010,
+     2025
+    ],
+    "achse": [
+     {
+      "wert": 0,
+      "text": "0"
+     },
+     {
+      "wert": 50,
+      "text": "50 Tage"
+     },
+     {
+      "wert": 100,
+      "text": ""
+     }
+    ],
+    "marken": [
+     {
+      "jahr": 1996,
+      "text": "1996: 118,7"
+     },
+     {
+      "jahr": 2024,
+      "text": "2024: 52,0",
+      "anker": "end",
+      "seite": "unten"
+     }
+    ]
+   },
+   "fuss": "Tiefstwert unter 0 Grad, Gebietsmittel. Schnitt 1961–1990: 90,7, 1991–2020: 81,2."
+  },
+  {
+   "typ": "balken",
+   "kicker": "Frosttage 2025 nach Ländern",
+   "headline": "In Bayern fror es am öftesten",
+   "text": [
+    "Bayern kam 2025 auf <em>gut 106</em> Frosttage. In Schleswig-Holstein waren es rund 59."
+   ],
+   "balken": [
+    {
+     "wert": 106.48,
+     "anzeige": "106,5",
+     "name": "Bayern",
+     "akzent": true
+    },
+    {
+     "wert": 94.05,
+     "anzeige": "94,1",
+     "name": "Sachsen",
+     "akzent": false
+    },
+    {
+     "wert": 93.87,
+     "anzeige": "93,9",
+     "name": "Thüringen",
+     "akzent": false
+    },
+    {
+     "wert": 59.02,
+     "anzeige": "59,0",
+     "name": "Schleswig-Holstein",
+     "akzent": false
+    }
+   ],
+   "fuss": "Gebietsmittel je Land."
+  },
+  {
+   "typ": "punkte",
+   "kicker": "Frost früher und heute",
+   "headline": "Dauerfrost ist selten geworden",
+   "punkte": [
+    {
+     "wert": "9,2",
+     "name": "Eistage 2025",
+     "zusatz": "ganztags unter 0 Grad"
+    },
+    {
+     "wert": "26,3",
+     "name": "Eistage 1961 bis 1990",
+     "zusatz": "Mittel der Jahre"
+    },
+    {
+     "wert": "73,0",
+     "name": "Frosttage 2016 bis 2025",
+     "zusatz": "Mittel der letzten zehn Jahre"
+    }
+   ],
+   "fuss": "Gebietsmittel Deutschland, im Schnitt je Jahr."
+  },
+  {
+   "typ": "outro",
+   "headline": "Deutschland in Grafiken",
+   "text": [
+    "Eine Zahl, ein Schaubild, eine Quelle. Jeden Tag."
+   ]
+  }
+ ],
+ "quellen": [
+  "Deutscher Wetterdienst (DWD): Climate Data Center, Gebietsmittel Deutschland und Bundesländer, Frosttage (Tagesminimum unter 0 Grad) und Eistage (Tagesmaximum unter 0 Grad), Jahreswerte 1951 bis 2025, Stand 2.11.2026",
+  "Abruf 12/2026"
+ ],
+ "caption": [
+  "An 82,9 Tagen fiel die Temperatur 2025 im Mittel über Deutschland unter null. Von 1961 bis 1990 waren es im Schnitt knapp 91 Frosttage im Jahr.",
+  "Am wenigsten Frost gab es 2024. Tage mit Dauerfrost sind selten geworden.",
+  "Welche Zahl sollen wir als Nächstes zeichnen?"
+ ],
+ "hashtags": [
+  "frost",
+  "winter",
+  "klimawandel",
+  "wetter",
+  "deutschland",
+  "statistik",
+  "datenvisualisierung",
+  "infografik",
+  "zahlen",
+  "wissen"
+ ]
+}

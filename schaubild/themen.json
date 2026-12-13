@@ -81,5 +81,6 @@
   { "thema": "Erwerbstätigenquote 55 bis 64", "bereich": "Arbeit", "quelle": "Eurostat lfsa_ergan", "post": "050-arbeit-ab-55" },
   { "thema": "Rentenbezugsdauer", "bereich": "Rente", "quelle": "Deutsche Rentenversicherung, Rentenversicherung in Zeitreihen", "post": "059-rentendauer" },
   { "thema": "Strompreise", "bereich": "Energie", "quelle": "Eurostat HVPI (prc_hicp_aind), Elektrizität", "post": "060-strompreise" },
-  { "thema": "Kartoffelernte", "bereich": "Landwirtschaft", "quelle": "Eurostat apro_cpsh1 / Destatis 41241", "post": "061-kartoffelernte" }
+  { "thema": "Kartoffelernte", "bereich": "Landwirtschaft", "quelle": "Eurostat apro_cpsh1 / Destatis 41241", "post": "061-kartoffelernte" },
+  { "thema": "Frosttage", "bereich": "Umwelt", "quelle": "Deutscher Wetterdienst, Gebietsmittel", "post": "062-frosttage" }
 ]
