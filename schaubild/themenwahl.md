@@ -28,11 +28,11 @@ Stand 13.12.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook 
 Ist die Reihe abgearbeitet, gilt wieder die Themenliste.
 <!-- ideen-pool ende -->
 
-Stand: 06.12.2026 (Wochenbericht)
+Stand: 13.12.2026 (Wochenbericht)
 
 Noch keine belastbaren Hinweise für die Themenwahl.
 
-- Grundlage: 22 Themen (001 bis 022), 5 Follower (unverändert seit 22.11.2026). Reichweite, gespeichert und geteilt fehlen weiter („Application does not have permission“); verfügbar sind nur Likes und Kommentare.
-- Likes 016 bis 022 (14 Beiträge): 2 Likes und 1 Kommentar insgesamt (018 Insolvenzen und 020 Klinikbetten je 1 Like beim Reel, 020 dazu 1 Kommentar). Zu wenig, um Themen oder Aufmacher zu vergleichen.
+- Grundlage: 29 Themen (001 bis 029), 4 Follower (06.12.2026: 5). Reichweite, gespeichert und geteilt fehlen weiter („Application does not have permission“); verfügbar sind nur Likes und Kommentare.
+- Likes 023 bis 029 (14 Beiträge): 1 Like insgesamt (029 Niederschlag, Reel), keine Kommentare. Seit 016 fast überall 0; damit lässt sich kein Thema, Bereich oder Aufmacher vergleichen.
 - Themen mit festem Tag: noch keines erschienen; das erste ist 19.12.2026 (Fluggäste), danach 30.12.2026 (Sonnenscheindauer); Vergleich aktuell gegen zeitlos danach.
 - Bis auf Weiteres: Reihenfolge aus dem Ideen-Pool, danach die Themenliste; Bereiche mischen, neue amtliche Zahlen auf ihren Tag legen, unter gleichwertigen Themen das mit Alltagsbezug wählen.
