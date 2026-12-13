@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-12T07:08",
+  "stand": "2026-12-13T20:29",
   "konto": {
     "follower": 4,
-    "beitraege": 55
+    "beitraege": 57
   },
   "medien": [
     {
@@ -441,6 +441,22 @@
       "post": "029-niederschlag",
       "art": "carousel",
       "datum": "2026-12-11",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "028-durchschnittsalter",
+      "art": "reel",
+      "datum": "2026-12-12",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "028-durchschnittsalter",
+      "art": "carousel",
+      "datum": "2026-12-12",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
