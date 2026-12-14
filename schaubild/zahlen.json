@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-13T20:29",
+  "stand": "2026-12-14T22:34",
   "konto": {
     "follower": 4,
-    "beitraege": 57
+    "beitraege": 58
   },
   "medien": [
     {
@@ -457,7 +457,7 @@
       "post": "028-durchschnittsalter",
       "art": "carousel",
       "datum": "2026-12-12",
-      "likes": 0,
+      "likes": 1,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
     }
