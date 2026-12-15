@@ -164,7 +164,8 @@ def reel_lauf(args, config, plan, protokoll, jetzt, heute):
         print('Nicht freigegeben ("freigabe": false in plan.json). Nichts veröffentlicht.')
         return
     uhrzeit = eintrag.get('reel_uhrzeit', plan.get('reel_uhrzeit', '12:30'))
-    if not (args.probelauf or args.reel_test) and jetzt.strftime('%H:%M') < uhrzeit:
+    # Die Uhrzeit gilt nur am geplanten Tag; ein überfälliger Post von einem früheren Tag darf sofort raus.
+    if not (args.probelauf or args.reel_test) and eintrag['datum'] >= heute and jetzt.strftime('%H:%M') < uhrzeit:
         print(f'Es ist {jetzt:%H:%M} Uhr, geplant ist {uhrzeit} Uhr. Der nächste Lauf übernimmt.')
         return
 
@@ -373,7 +374,7 @@ def main(argv=None):
         return
     # Ein Eintrag kann eine eigene Uhrzeit tragen, etwa "00:00" für einen Post, der sofort raus soll.
     uhrzeit = eintrag.get('uhrzeit', plan['uhrzeit'])
-    if not args.probelauf and jetzt.strftime('%H:%M') < uhrzeit:
+    if not args.probelauf and eintrag['datum'] >= heute and jetzt.strftime('%H:%M') < uhrzeit:
         print(f'Es ist {jetzt:%H:%M} Uhr, geplant ist {uhrzeit} Uhr. Der nächste Lauf übernimmt.')
         return
 

@@ -12,6 +12,8 @@ Regeln (Playbook vom 14.11.2026, gleich für alle Kanäle des Betreibers):
   kein Beitrag zweimal in 90 Tagen, die mit den besten Zahlen zuerst (zahlen.json), sonst die ältesten.
   Gibt es keinen solchen Beitrag, bleibt der Tag leer.
 - GitHub startet Läufe verspätet. Der Workflow startet deshalb eine Stunde vor der Uhrzeit und wartet (--warten).
+- GitHub lässt geplante Läufe auch ganz ausfallen (zuletzt 14.12.2026). Ein freigegebener Post der letzten NACHHOLEN_TAGE
+  Tage, dessen Reel oder Carousel fehlt, wird deshalb im nächsten Lauf nachgeholt: je Lauf einer, der älteste zuerst.
 
 Dieselbe Datei liegt in allen Kanälen; Unterschiede der Kanäle stecken in tools/publish.py.
 """
@@ -32,6 +34,7 @@ WARTEN_HOECHSTENS = 75 * 60      # Sekunden
 STORY_ABSTAND = 5 * 60           # Sekunden zwischen Carousel und Story
 WIEDERHOLEN_AB_TAGEN = 30
 WIEDERHOLEN_SPERRE_TAGE = 90
+NACHHOLEN_TAGE = 3               # so weit zurück wird ein ausgefallener Post noch nachgeholt
 
 
 def lies(pfad):
@@ -206,6 +209,34 @@ def wiederholung(plan, jetzt, heute, probelauf):
     return True
 
 
+def nachholen(plan, heute, probelauf):
+    """Holt den ältesten ausgefallenen Post der letzten NACHHOLEN_TAGE Tage nach (Reel und Carousel, keine Story).
+    Liefert False bei einem Fehler."""
+    protokoll = lies(publish.PROTOKOLL)
+    modus = reel_modus(plan)
+    grenze = (dt.date.fromisoformat(heute) - dt.timedelta(days=NACHHOLEN_TAGE)).isoformat()
+
+    def fehlt(e):
+        reel = modus != 'aus' and not erschienen(protokoll, e['post'], 'reel')
+        carousel = modus != 'statt' and not erschienen(protokoll, e['post'], None)
+        return reel, carousel
+
+    offen = sorted((e for e in plan['posts'] if grenze <= e['datum'] < heute and e.get('freigabe') and any(fehlt(e))),
+                   key=lambda e: e['datum'])
+    if not offen:
+        return True
+    eintrag = offen[0]
+    reel, carousel = fehlt(eintrag)
+    print(f'Nachholen: {eintrag["post"]} vom {eintrag["datum"]}' + (f' (danach noch {len(offen) - 1})' if len(offen) > 1 else ''))
+    zusatz = ['--post', eintrag['post']] + (['--probelauf'] if probelauf else [])
+    in_ordnung = True
+    if reel:
+        in_ordnung = rufe_publish(['--reel'] + zusatz) and in_ordnung
+    if carousel:
+        in_ordnung = rufe_publish(zusatz) and in_ordnung
+    return in_ordnung
+
+
 def warten(plan, jetzt, heute):
     protokoll = lies(publish.PROTOKOLL)
     eintrag = next((e for e in plan['posts'] if e['datum'] == heute), None)
@@ -254,6 +285,8 @@ def main(argv=None):
     eintrag = next((e for e in plan['posts'] if e['datum'] == heute), None)
     in_ordnung = True
     try:
+        if not (args.datum or args.uhrzeit):
+            in_ordnung = nachholen(plan, heute, args.probelauf) and in_ordnung
         if eintrag:
             if args.datum or args.uhrzeit:
                 print(f'Geplant für {heute}: {eintrag["post"]}. Reel und Carousel prüft tools/publish.py --probelauf.')

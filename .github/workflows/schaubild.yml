@@ -10,6 +10,9 @@ on:
     - cron: '45 10 * * *'
     - cron: '30 15 * * *'
     - cron: '30 16 * * *'
+    # Seit 15.12.2026: alle zwei Stunden tagsüber (08:50 bis 22:50 Uhr Winterzeit). GitHub lässt geplante Läufe zeitweise
+    # ganz ausfallen; jeder dieser Läufe holt dann Ausgefallenes nach (tools/zeitplan.py, nachholen) und tut sonst nichts.
+    - cron: '50 7-21/2 * * *'
     # Reserve am Abend, falls ein Lauf scheitert oder ein Post erst spät fertig wird
     - cron: '0 18 * * *'
     - cron: '0 21 * * *'
