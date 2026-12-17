@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-16T16:37",
+  "stand": "2026-12-17T12:14",
   "konto": {
     "follower": 5,
-    "beitraege": 65
+    "beitraege": 66
   },
   "medien": [
     {
@@ -520,6 +520,14 @@
     {
       "post": "033-milchkuehe",
       "art": "reel",
+      "datum": "2026-12-16",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "033-milchkuehe",
+      "art": "carousel",
       "datum": "2026-12-16",
       "likes": 0,
       "kommentare": 0,
