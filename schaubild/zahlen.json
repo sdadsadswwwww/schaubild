@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-17T12:14",
+  "stand": "2026-12-18T11:47",
   "konto": {
     "follower": 5,
-    "beitraege": 66
+    "beitraege": 68
   },
   "medien": [
     {
@@ -497,7 +497,7 @@
       "post": "030-solarstrom",
       "art": "reel",
       "datum": "2026-12-15",
-      "likes": 0,
+      "likes": 1,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
     },
@@ -505,7 +505,7 @@
       "post": "030-solarstrom",
       "art": "carousel",
       "datum": "2026-12-15",
-      "likes": 0,
+      "likes": 1,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
     },
@@ -513,7 +513,7 @@
       "post": "002-oekostrom",
       "art": "carousel",
       "datum": "2026-12-15",
-      "likes": 0,
+      "likes": 1,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
     },
@@ -521,7 +521,7 @@
       "post": "033-milchkuehe",
       "art": "reel",
       "datum": "2026-12-16",
-      "likes": 0,
+      "likes": 1,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
     },
@@ -529,7 +529,23 @@
       "post": "033-milchkuehe",
       "art": "carousel",
       "datum": "2026-12-16",
-      "likes": 0,
+      "likes": 1,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "036-aerzte",
+      "art": "reel",
+      "datum": "2026-12-17",
+      "likes": 1,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "036-aerzte",
+      "art": "carousel",
+      "datum": "2026-12-17",
+      "likes": 1,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
     }
