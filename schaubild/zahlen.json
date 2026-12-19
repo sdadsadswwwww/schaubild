@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-18T11:47",
+  "stand": "2026-12-19T11:17",
   "konto": {
     "follower": 5,
-    "beitraege": 68
+    "beitraege": 70
   },
   "medien": [
     {
@@ -546,6 +546,22 @@
       "art": "carousel",
       "datum": "2026-12-17",
       "likes": 1,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "037-kino",
+      "art": "reel",
+      "datum": "2026-12-18",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "037-kino",
+      "art": "carousel",
+      "datum": "2026-12-18",
+      "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
     }
