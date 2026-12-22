@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-21T13:19",
+  "stand": "2026-12-22T13:03",
   "konto": {
     "follower": 5,
-    "beitraege": 75
+    "beitraege": 77
   },
   "medien": [
     {
@@ -601,6 +601,22 @@
       "post": "038-auslandsgaeste",
       "art": "reel",
       "datum": "2026-12-21",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "038-auslandsgaeste",
+      "art": "carousel",
+      "datum": "2026-12-21",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "039-windkraft",
+      "art": "reel",
+      "datum": "2026-12-22",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
