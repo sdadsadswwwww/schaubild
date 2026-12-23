@@ -3,18 +3,18 @@
 <!-- ideen-pool anfang: wird von ideen.py geschrieben, nicht von Hand ändern -->
 ## Reihenfolge aus dem Ideen-Pool
 
-Stand 22.12.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
+Stand 23.12.2026 04:21. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
 
 **Als Nächstes, in dieser Reihenfolge** (für freie Tage ohne festes Thema):
 
 1. **Fahrgäste im Linienverkehr**: Wie viele Fahrten Busse und Bahnen im Jahr zählen, und was das Deutschlandticket daran geändert hat
-2. **Landwirtschaftliche Betriebe**: Nur noch ein Bruchteil der Höfe von früher
-3. **Paketsendungen**: Wie viele Pakete in Deutschland im Jahr verschickt werden, und wie stark die Zahl seit 2010 gestiegen ist
-4. **Wohnfläche pro Kopf**: Wie viel Quadratmeter Wohnfläche jede Person in Deutschland im Schnitt hat, verglichen mit 2006
-5. **Weinerzeugung**: Wie viel Wein in Deutschland gekeltert wird, und wie stark die Ernte von Jahr zu Jahr schwankt
-6. **Schulabgänger ohne Abschluss**: Wie viele Jugendliche die Schule ohne Hauptschulabschluss verlassen, und ob es weniger werden
-7. **Zuckerverbrauch pro Kopf**: Wie viel Zucker jede Person in Deutschland im Jahr verbraucht, und ob es weniger wird
-8. **Pendler zur Arbeit**: Wie viele Beschäftigte zur Arbeit in eine andere Gemeinde pendeln, und wie weit die Wege geworden sind
+2. **Paketsendungen**: Wie viele Pakete in Deutschland im Jahr verschickt werden, und wie stark die Zahl seit 2010 gestiegen ist
+3. **Wohnfläche pro Kopf**: Wie viel Quadratmeter Wohnfläche jede Person in Deutschland im Schnitt hat, verglichen mit 2006
+4. **Landwirtschaftliche Betriebe**: Nur noch ein Bruchteil der Höfe von früher
+5. **Schulabgänger ohne Abschluss**: Wie viele Jugendliche die Schule ohne Hauptschulabschluss verlassen, und ob es weniger werden
+6. **Zuckerverbrauch pro Kopf**: Wie viel Zucker jede Person in Deutschland im Jahr verbraucht, und ob es weniger wird
+7. **Pendler zur Arbeit**: Wie viele Beschäftigte zur Arbeit in eine andere Gemeinde pendeln, und wie weit die Wege geworden sind
+8. **Weinerzeugung**: Wie viel Wein in Deutschland gekeltert wird, und wie stark die Ernte von Jahr zu Jahr schwankt
 
 **Jetzt nicht nehmen** (auch nicht, wenn die Liste sie vorschlägt):
 
