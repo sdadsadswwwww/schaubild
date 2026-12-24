@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-23T12:48",
+  "stand": "2026-12-24T12:56",
   "konto": {
     "follower": 5,
-    "beitraege": 78
+    "beitraege": 81
   },
   "medien": [
     {
@@ -625,6 +625,30 @@
       "post": "039-windkraft",
       "art": "carousel",
       "datum": "2026-12-22",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "040-verdienste",
+      "art": "reel",
+      "datum": "2026-12-23",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "040-verdienste",
+      "art": "carousel",
+      "datum": "2026-12-23",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "041-sparquote",
+      "art": "reel",
+      "datum": "2026-12-24",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
