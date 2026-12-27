@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-26T12:15",
+  "stand": "2026-12-27T12:25",
   "konto": {
     "follower": 5,
-    "beitraege": 84
+    "beitraege": 86
   },
   "medien": [
     {
@@ -673,6 +673,22 @@
       "post": "042-hochschulabschluesse",
       "art": "carousel",
       "datum": "2026-12-25",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "044-flaechenverbrauch",
+      "art": "reel",
+      "datum": "2026-12-26",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "044-flaechenverbrauch",
+      "art": "carousel",
+      "datum": "2026-12-26",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
