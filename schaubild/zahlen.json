@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-27T12:25",
+  "stand": "2026-12-28T14:40",
   "konto": {
     "follower": 5,
-    "beitraege": 86
+    "beitraege": 89
   },
   "medien": [
     {
@@ -689,6 +689,30 @@
       "post": "044-flaechenverbrauch",
       "art": "carousel",
       "datum": "2026-12-26",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "045-heiratsalter",
+      "art": "reel",
+      "datum": "2026-12-27",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "045-heiratsalter",
+      "art": "carousel",
+      "datum": "2026-12-27",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "046-weizenernte",
+      "art": "reel",
+      "datum": "2026-12-28",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
