@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-28T14:40",
+  "stand": "2026-12-29T14:01",
   "konto": {
     "follower": 5,
-    "beitraege": 89
+    "beitraege": 91
   },
   "medien": [
     {
@@ -713,6 +713,22 @@
       "post": "046-weizenernte",
       "art": "reel",
       "datum": "2026-12-28",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "046-weizenernte",
+      "art": "carousel",
+      "datum": "2026-12-28",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "047-kaffeepreise",
+      "art": "reel",
+      "datum": "2026-12-29",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
