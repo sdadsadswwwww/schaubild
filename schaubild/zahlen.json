@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-30T13:15",
+  "stand": "2026-12-31T13:42",
   "konto": {
     "follower": 6,
-    "beitraege": 93
+    "beitraege": 95
   },
   "medien": [
     {
@@ -745,6 +745,22 @@
       "post": "043-sonnenschein",
       "art": "reel",
       "datum": "2026-12-30",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "043-sonnenschein",
+      "art": "carousel",
+      "datum": "2026-12-30",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "048-haeuserpreise",
+      "art": "reel",
+      "datum": "2026-12-31",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
