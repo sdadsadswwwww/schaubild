@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-31T13:42",
+  "stand": "2027-01-01T14:10",
   "konto": {
     "follower": 6,
-    "beitraege": 95
+    "beitraege": 97
   },
   "medien": [
     {
@@ -761,6 +761,22 @@
       "post": "048-haeuserpreise",
       "art": "reel",
       "datum": "2026-12-31",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "048-haeuserpreise",
+      "art": "carousel",
+      "datum": "2026-12-31",
+      "likes": 0,
+      "kommentare": 0,
+      "fehler": "(#10) Application does not have permission for this action"
+    },
+    {
+      "post": "049-bargeld",
+      "art": "reel",
+      "datum": "2027-01-01",
       "likes": 0,
       "kommentare": 0,
       "fehler": "(#10) Application does not have permission for this action"
